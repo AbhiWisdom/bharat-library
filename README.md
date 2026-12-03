@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src=".github/social-preview.png" alt="Bharat Library" width="720">
+
 # 📚 Bharat Library
 
 ### सर्वं ज्ञानं सर्वेभ्यः
