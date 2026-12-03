@@ -121,7 +121,7 @@ Every text is a **pack** — two plain files anyone can read and fix:
 ## Run it locally
 
 ```bash
-git clone https://github.com/AbhiWisdom/bharat-library && cd bharat-library
+git clone https://github.com/abhibotsx/bharat-library && cd bharat-library
 
 # check every pack
 python3 tools/check_packs.py
