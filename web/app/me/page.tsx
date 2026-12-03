@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import MyLibrary from '@/components/me/MyLibrary';
+import MyBooks from '@/components/books/MyBooks';
 import '../home.css';
 
 export const metadata: Metadata = { title: 'My library — Bharat Library' };
@@ -13,6 +14,7 @@ export default function MePage() {
         <p className="lead">Saved on this device. Sign in (top right) to keep it in sync on your phone, iPad and laptop.</p>
       </section>
       <MyLibrary />
+      <MyBooks />
     </>
   );
 }

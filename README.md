@@ -51,6 +51,7 @@ What we believe:
 | ▶️ **Play mode** | A chapter plays like a calm film, verse after verse |
 | 🔎 **Search** | Find a text by its English, IAST or original-script name |
 | ⭐ **Your library** | Save texts and chapters and continue where you stopped (optional Google sign-in syncs devices) |
+| 📚 **My Books** | Add your own EPUB or audiobook — private to you, with read-aloud and resume |
 | 📱 **Installable** | Works as an app on phone, tablet and laptop |
 
 ## The shelves
@@ -99,6 +100,7 @@ Every text is a **pack** — two plain files anyone can read and fix:
 - [x] 268 whole texts · 4,37,889 verses · 9 traditions, each on its shelf
 - [x] Reader, Play mode, background sound, every verse can be heard
 - [x] Installable app, search, save & continue reading, optional sign-in, feedback
+- [x] My Books — read your own EPUBs and listen to your own audiobooks, privately
 
 **Next — fill the shelves**
 - [ ] Sri Guru Granth Sahib (Gurmukhi) · Ramcharitmanas · Thirukkural (Tamil)
@@ -109,7 +111,6 @@ Every text is a **pack** — two plain files anyone can read and fix:
 **Study tools**
 - [ ] Highlights and margin notes on verses
 - [ ] A notebook, with Apple Pencil ink
-- [ ] My Books — read and listen to your own EPUB and audiobooks, privately
 
 **Exams wing**
 - [ ] NEET first: every NCERT chapter, notes, audio summaries, 30 practice questions each

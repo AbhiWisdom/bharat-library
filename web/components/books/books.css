@@ -1,0 +1,53 @@
+/* My Books: the reader's own EPUBs + audiobooks (light, calm, same tokens as the site). */
+.mb { margin-top: 36px; }
+.mb-note { max-width: 640px; }
+.mb-btn { border: 0; background: var(--ink); color: #fff; border-radius: 999px; padding: 10px 20px; font: inherit;
+  font-size: 14px; cursor: pointer; }
+.mb-btn:disabled { opacity: 0.6; cursor: default; }
+.mb-upload { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 14px 0 18px; }
+.mb-hint { color: var(--soft); font-size: 13px; }
+.mb-bar { flex-basis: 100%; height: 4px; background: var(--line); border-radius: 4px; overflow: hidden; }
+.mb-bar i { display: block; height: 100%; background: var(--accent); transition: width 0.2s; }
+.mb-msg { flex-basis: 100%; margin: 0; font-size: 14px; color: var(--soft); }
+.mb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; }
+.mb-card { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.mb-open { display: flex; flex-direction: column; gap: 4px; padding: 16px; color: inherit; text-decoration: none; min-height: 130px; }
+.mb-open:hover { border-color: var(--ink); }
+.mb-icon { font-size: 26px; }
+.mb-open b { font-size: 15px; line-height: 1.3; }
+.mb-author { color: var(--soft); font-size: 13px; margin: 0; }
+.mb-meta { margin-top: auto; color: var(--soft); font-size: 12px; }
+.mb-x { position: absolute; top: 8px; right: 8px; border: 0; background: none; color: var(--soft); font-size: 18px;
+  cursor: pointer; width: 28px; height: 28px; border-radius: 50%; }
+.mb-x:hover { background: var(--bg); color: var(--ink); }
+.mb-space { color: var(--soft); font-size: 13px; margin-top: 10px; }
+.mb-gate { text-align: center; padding: 80px 20px; }
+
+/* EPUB reader */
+.er { display: flex; flex-direction: column; height: calc(100vh - 70px); height: calc(100dvh - 70px); }
+.er-bar { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.er-bar button { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 6px 12px;
+  font: inherit; font-size: 13px; cursor: pointer; }
+.er-bar button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.er-back { font-size: 14px; color: var(--soft); white-space: nowrap; }
+.er-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; }
+.er-title span { color: var(--soft); font-weight: 400; }
+.er-status { text-align: center; color: var(--soft); padding: 40px 0; }
+.er-page { flex: 1; display: flex; align-items: stretch; min-height: 0; }
+.er-host { flex: 1; min-width: 0; background: var(--card); }
+.er-nav { width: 44px; border: 0; background: none; font-size: 30px; color: var(--soft); cursor: pointer; }
+.er-nav:hover { color: var(--ink); }
+@media (max-width: 640px) {
+  .er-nav { width: 28px; font-size: 24px; }
+  .er-back { display: none; }
+}
+
+/* Audiobook */
+.ab { max-width: 560px; margin: 40px auto; text-align: center; }
+.ab-cover { font-size: 64px; width: 140px; height: 140px; margin: 0 auto 16px; display: grid; place-items: center;
+  background: var(--card); border: 1px solid var(--line); border-radius: 24px; }
+.ab h1 { font-size: 26px; letter-spacing: -0.02em; margin: 0 0 4px; }
+.ab-audio { width: 100%; margin: 22px 0 12px; }
+.ab-row { display: flex; justify-content: center; gap: 10px; margin-bottom: 14px; }
+.ab-row button, .ab-row select { border: 1px solid var(--line); background: var(--card); border-radius: 999px;
+  padding: 8px 16px; font: inherit; font-size: 14px; cursor: pointer; }

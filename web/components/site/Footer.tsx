@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { WINGS } from '@/lib/wings';
 import Visits from '../Visits';
 
-export const REPO = 'https://github.com/AbhiWisdom/bharat-library';
+export const REPO = 'https://github.com/abhibotsx/bharat-library';
 
 export default function Footer() {
   return (
