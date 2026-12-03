@@ -1,0 +1,193 @@
+{
+ "id": "sd-sita",
+ "title": "Sita stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1701,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "jAnakIjIvanAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "jAnakIstutiH"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "sItAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 59,
+   "name": "jAnakIaShTottarashatanAmastotram"
+  },
+  {
+   "key": "5",
+   "count": 18,
+   "name": "sItAShTottarashatanAmastotram2"
+  },
+  {
+   "key": "6",
+   "count": 17,
+   "name": "sItAShTottarashatanAmastotram4"
+  },
+  {
+   "key": "11",
+   "count": 21,
+   "name": "jAnakIdvAdashanAmastotram"
+  },
+  {
+   "key": "12",
+   "count": 4,
+   "name": "stotram"
+  },
+  {
+   "key": "16",
+   "count": 16,
+   "name": "sItAlakShmIstotram"
+  },
+  {
+   "key": "17",
+   "count": 110,
+   "name": "sItAmangalamAlA"
+  },
+  {
+   "key": "18",
+   "count": 5,
+   "name": "jAnakIcharamasharaNAgatamantra"
+  },
+  {
+   "key": "22",
+   "count": 5,
+   "name": "jAnakIpanchakam"
+  },
+  {
+   "key": "23",
+   "count": 5,
+   "name": "sItAlakShmIpanchakam"
+  },
+  {
+   "key": "24",
+   "count": 28,
+   "name": "sItArAmastava"
+  },
+  {
+   "key": "25",
+   "count": 20,
+   "name": "sItArAmaviMshatinamaHshatakam"
+  },
+  {
+   "key": "26",
+   "count": 191,
+   "name": "jAnakIsahasranAmastotram"
+  },
+  {
+   "key": "28",
+   "count": 136,
+   "name": "jAnakIsahasranAmastotram2"
+  },
+  {
+   "key": "29",
+   "count": 160,
+   "name": "sItAsahasranAmastotramadbhutarAmAyaNa"
+  },
+  {
+   "key": "31",
+   "count": 208,
+   "name": "sItAsahasranAmastotram3sakArAdi"
+  },
+  {
+   "key": "32",
+   "count": 16,
+   "name": "jAnakIjayatistotram"
+  },
+  {
+   "key": "33",
+   "count": 74,
+   "name": "jAnakIstavarAjaH"
+  },
+  {
+   "key": "34",
+   "count": 23,
+   "name": "yamakRitAjAnakIstutiH"
+  },
+  {
+   "key": "35",
+   "count": 6,
+   "name": "jAnakIstotram"
+  },
+  {
+   "key": "36",
+   "count": 284,
+   "name": "mithilAmAhAmtyam"
+  },
+  {
+   "key": "37",
+   "count": 12,
+   "name": "maithilImahopaniShat"
+  },
+  {
+   "key": "38",
+   "count": 19,
+   "name": "sItAkripAkaTAkShastotram"
+  },
+  {
+   "key": "39",
+   "count": 52,
+   "name": "sItAjanmotsavastutiH"
+  },
+  {
+   "key": "40",
+   "count": 23,
+   "name": "shukadevakRitaMsItAtattvavarNanam"
+  },
+  {
+   "key": "41",
+   "count": 7,
+   "name": "sItApanchAyatanastotram"
+  },
+  {
+   "key": "42",
+   "count": 13,
+   "name": "sItArAmastotra"
+  },
+  {
+   "key": "43",
+   "count": 13,
+   "name": "sItAShTAkSharastotram"
+  },
+  {
+   "key": "45",
+   "count": 29,
+   "name": "indrakRitAsItAstutiH"
+  },
+  {
+   "key": "47",
+   "count": 36,
+   "name": "nirRitikRitAsItAstutiH"
+  },
+  {
+   "key": "48",
+   "count": 32,
+   "name": "varuNadevakRitAsItAstutiH"
+  },
+  {
+   "key": "49",
+   "count": 34,
+   "name": "shivakRitAsItAstutiH"
+  }
+ ]
+}

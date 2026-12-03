@@ -1,0 +1,283 @@
+{
+ "id": "sd-panchaka",
+ "title": "Panchaka stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 311,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 5,
+   "name": "praNatipanchakam"
+  },
+  {
+   "key": "2",
+   "count": 5,
+   "name": "nRRisiMhapanchakam"
+  },
+  {
+   "key": "3",
+   "count": 6,
+   "name": "gurupAdukApanchaka"
+  },
+  {
+   "key": "4",
+   "count": 5,
+   "name": "gurupAdukApanchakam2"
+  },
+  {
+   "key": "5",
+   "count": 5,
+   "name": "gurupAdukAstotram3"
+  },
+  {
+   "key": "6",
+   "count": 5,
+   "name": "chandrashekharendrasarasvatIgurustutipanchakam"
+  },
+  {
+   "key": "7",
+   "count": 6,
+   "name": "chandrashekharendrasarasvatIpAdukApanchakam"
+  },
+  {
+   "key": "8",
+   "count": 5,
+   "name": "jayendragurupAdukApanchakam"
+  },
+  {
+   "key": "9",
+   "count": 5,
+   "name": "dayAnandapanchakam"
+  },
+  {
+   "key": "10",
+   "count": 5,
+   "name": "devagurupUjAmantrANi"
+  },
+  {
+   "key": "11",
+   "count": 5,
+   "name": "nAradastutiH2"
+  },
+  {
+   "key": "12",
+   "count": 8,
+   "name": "nikhileshvarAnandapanchakam"
+  },
+  {
+   "key": "13",
+   "count": 1,
+   "name": "devataa5pujaa"
+  },
+  {
+   "key": "14",
+   "count": 7,
+   "name": "pAdukApanchakamshivoktam"
+  },
+  {
+   "key": "15",
+   "count": 6,
+   "name": "mAtripanchakam2"
+  },
+  {
+   "key": "16",
+   "count": 5,
+   "name": "yatIndrapanchakam"
+  },
+  {
+   "key": "17",
+   "count": 5,
+   "name": "rAmAnandapanchakam"
+  },
+  {
+   "key": "18",
+   "count": 5,
+   "name": "aNuvAyustutiHkalyANI"
+  },
+  {
+   "key": "19",
+   "count": 5,
+   "name": "vijayendragurupAdukApanchakam"
+  },
+  {
+   "key": "20",
+   "count": 5,
+   "name": "shrIpAdarAjapanchakam"
+  },
+  {
+   "key": "21",
+   "count": 6,
+   "name": "satyavIratIrthastutiH"
+  },
+  {
+   "key": "22",
+   "count": 5,
+   "name": "gaNapatistotram2"
+  },
+  {
+   "key": "24",
+   "count": 4,
+   "name": "gaNeshapanchakastotraMkAshirAjakRRitam"
+  },
+  {
+   "key": "25",
+   "count": 15,
+   "name": "dhUmravarNabhaktipanchakastotramahaMkRRitaM"
+  },
+  {
+   "key": "26",
+   "count": 5,
+   "name": "panchashlokigaNeshapurANa"
+  },
+  {
+   "key": "27",
+   "count": 6,
+   "name": "mahAgaNapatipanchashlokI"
+  },
+  {
+   "key": "28",
+   "count": 5,
+   "name": "mahAgaNapatistotrapanchakam"
+  },
+  {
+   "key": "29",
+   "count": 6,
+   "name": "shrIkRRiShNastutiHvishveshatIrtha"
+  },
+  {
+   "key": "31",
+   "count": 5,
+   "name": "ambAnnapUrNAstutipanchakam"
+  },
+  {
+   "key": "32",
+   "count": 23,
+   "name": "arthapanchakam"
+  },
+  {
+   "key": "33",
+   "count": 5,
+   "name": "kArtikeyakarAvalambastotram"
+  },
+  {
+   "key": "34",
+   "count": 5,
+   "name": "chandramaulipanchakam1"
+  },
+  {
+   "key": "35",
+   "count": 5,
+   "name": "chandramaulipanchakam2"
+  },
+  {
+   "key": "36",
+   "count": 5,
+   "name": "janmadivasapanchakam"
+  },
+  {
+   "key": "37",
+   "count": 5,
+   "name": "nirvRRitipanchakam"
+  },
+  {
+   "key": "38",
+   "count": 5,
+   "name": "pancharatnam"
+  },
+  {
+   "key": "39",
+   "count": 5,
+   "name": "panchalingastotram"
+  },
+  {
+   "key": "40",
+   "count": 5,
+   "name": "panchavaktrashivastutiHdevIkRRitA"
+  },
+  {
+   "key": "41",
+   "count": 5,
+   "name": "panchashlokI2"
+  },
+  {
+   "key": "42",
+   "count": 6,
+   "name": "paratvAdipanchakam"
+  },
+  {
+   "key": "44",
+   "count": 5,
+   "name": "priyaMbhAratam"
+  },
+  {
+   "key": "45",
+   "count": 5,
+   "name": "bhUstutiH2"
+  },
+  {
+   "key": "46",
+   "count": 5,
+   "name": "mahAkAlamaheshvarastutiHdevaiHkRRitA"
+  },
+  {
+   "key": "47",
+   "count": 5,
+   "name": "mAtripanchakamSachidananda"
+  },
+  {
+   "key": "48",
+   "count": 5,
+   "name": "ranganAthapanchakam"
+  },
+  {
+   "key": "49",
+   "count": 15,
+   "name": "shivapanchAnanastotram"
+  },
+  {
+   "key": "50",
+   "count": 5,
+   "name": "brahmakRRitaM08shivastotram"
+  },
+  {
+   "key": "51",
+   "count": 5,
+   "name": "shivotkarShasAkShipanchakam"
+  },
+  {
+   "key": "52",
+   "count": 5,
+   "name": "satIpanchakam"
+  },
+  {
+   "key": "53",
+   "count": 5,
+   "name": "siddhalingamahAsvAmistutipanchakam"
+  },
+  {
+   "key": "54",
+   "count": 6,
+   "name": "skandapanchakamgItam"
+  },
+  {
+   "key": "55",
+   "count": 4,
+   "name": "hayagrIvapanchakam"
+  },
+  {
+   "key": "56",
+   "count": 6,
+   "name": "haryaShTaprAsapanchakam"
+  }
+ ]
+}

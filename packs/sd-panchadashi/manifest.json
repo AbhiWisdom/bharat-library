@@ -1,0 +1,103 @@
+{
+ "id": "sd-panchadashi",
+ "title": "Panchadashi",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 329,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 66,
+   "name": "lalitAlakArAdishatanAmastotram"
+  },
+  {
+   "key": "3",
+   "count": 18,
+   "name": "kalpAndRRiShTipUjAstutistotram"
+  },
+  {
+   "key": "4",
+   "count": 16,
+   "name": "tripurasundarIchakrarAjastotram"
+  },
+  {
+   "key": "5",
+   "count": 16,
+   "name": "tripurasundarIpuShpAnjalistavaH"
+  },
+  {
+   "key": "6",
+   "count": 16,
+   "name": "tripurasundarIprAtaHsmaraNam"
+  },
+  {
+   "key": "7",
+   "count": 16,
+   "name": "tripurasundarIvijayastava"
+  },
+  {
+   "key": "8",
+   "count": 17,
+   "name": "tripurasundarIvedasArastavaH"
+  },
+  {
+   "key": "9",
+   "count": 16,
+   "name": "tripurasundarIShoDashopachArapUjA"
+  },
+  {
+   "key": "10",
+   "count": 16,
+   "name": "tripurasundarIsAnnidhyastavaH"
+  },
+  {
+   "key": "11",
+   "count": 15,
+   "name": "tripurAtilakam"
+  },
+  {
+   "key": "12",
+   "count": 16,
+   "name": "dharmasaMvardhanIstotram2"
+  },
+  {
+   "key": "13",
+   "count": 19,
+   "name": "panchadashAkSharIguptinartanalIlAstutiH"
+  },
+  {
+   "key": "15",
+   "count": 16,
+   "name": "similar"
+  },
+  {
+   "key": "16",
+   "count": 15,
+   "name": "lalitAmbAparameshvarastavaH"
+  },
+  {
+   "key": "17",
+   "count": 16,
+   "name": "lalitAmbAparameshvarastutiH"
+  },
+  {
+   "key": "18",
+   "count": 17,
+   "name": "upadeshapanchadashI"
+  },
+  {
+   "key": "20",
+   "count": 18,
+   "name": "chakrarAjavarNanam"
+  }
+ ]
+}

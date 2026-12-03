@@ -1,0 +1,338 @@
+{
+ "id": "sd-durga",
+ "title": "Durga stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1802,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "AryAdurgAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 10,
+   "name": "chandika8"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "chaNDikAstutiH"
+  },
+  {
+   "key": "4",
+   "count": 13,
+   "name": "durga-a8"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "durgAprasAdAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "durgaa8"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "durgAShTakam2"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "durgAShTakam3"
+  },
+  {
+   "key": "9",
+   "count": 18,
+   "name": "durgAShTakam5"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "mahiShamardinIgItiH"
+  },
+  {
+   "key": "11",
+   "count": 8,
+   "name": "mAndhAtRishaileshvarI8"
+  },
+  {
+   "key": "12",
+   "count": 21,
+   "name": "chAmuNDeshvarI108stotra"
+  },
+  {
+   "key": "13",
+   "count": 21,
+   "name": "durga108"
+  },
+  {
+   "key": "14",
+   "count": 14,
+   "name": "durgAShTottarashatanAmastotram2"
+  },
+  {
+   "key": "15",
+   "count": 12,
+   "name": "mantrasiddhipradamahAdurgAShTottarashatanAmastotram"
+  },
+  {
+   "key": "33",
+   "count": 35,
+   "name": "jayadurgAstotramBVP"
+  },
+  {
+   "key": "34",
+   "count": 59,
+   "name": "durgAstotramparashurAmaBVP"
+  },
+  {
+   "key": "35",
+   "count": 33,
+   "name": "durgAstotramBVP"
+  },
+  {
+   "key": "36",
+   "count": 46,
+   "name": "aparAjitAstotra"
+  },
+  {
+   "key": "37",
+   "count": 27,
+   "name": "argalaastotra"
+  },
+  {
+   "key": "38",
+   "count": 8,
+   "name": "kAtyAyanIstutiHpANDavAHkRRitA"
+  },
+  {
+   "key": "39",
+   "count": 11,
+   "name": "kinkiNIstotram"
+  },
+  {
+   "key": "40",
+   "count": 16,
+   "name": "kiilakastotra"
+  },
+  {
+   "key": "41",
+   "count": 16,
+   "name": "siddhakunjikaa"
+  },
+  {
+   "key": "42",
+   "count": 44,
+   "name": "kumArIkavacha"
+  },
+  {
+   "key": "43",
+   "count": 185,
+   "name": "shrIkumArIsahasranAmastotram"
+  },
+  {
+   "key": "44",
+   "count": 55,
+   "name": "chaNDiikavacham"
+  },
+  {
+   "key": "45",
+   "count": 31,
+   "name": "chaNDIdhvajastotra"
+  },
+  {
+   "key": "48",
+   "count": 41,
+   "name": "chAmuNDAstotram"
+  },
+  {
+   "key": "49",
+   "count": 14,
+   "name": "chAmuNDAstotram2"
+  },
+  {
+   "key": "50",
+   "count": 35,
+   "name": "chAmuNDeshvarImangalam"
+  },
+  {
+   "key": "51",
+   "count": 29,
+   "name": "dAkShAyaNIstotram"
+  },
+  {
+   "key": "52",
+   "count": 34,
+   "name": "dIpadurgAkavacham"
+  },
+  {
+   "key": "53",
+   "count": 10,
+   "name": "durgAkavach"
+  },
+  {
+   "key": "54",
+   "count": 19,
+   "name": "durgaakavach2"
+  },
+  {
+   "key": "55",
+   "count": 18,
+   "name": "durgAkavacham3"
+  },
+  {
+   "key": "56",
+   "count": 12,
+   "name": "durgAkavacham4"
+  },
+  {
+   "key": "57",
+   "count": 21,
+   "name": "vanshavRiddhikaradurgAkavacha"
+  },
+  {
+   "key": "58",
+   "count": 10,
+   "name": "durgAcharaNasmaraNam"
+  },
+  {
+   "key": "60",
+   "count": 14,
+   "name": "durgaa32"
+  },
+  {
+   "key": "61",
+   "count": 36,
+   "name": "durgAnakshatramAlikAstuti"
+  },
+  {
+   "key": "62",
+   "count": 11,
+   "name": "durgApanjarastotram"
+  },
+  {
+   "key": "63",
+   "count": 8,
+   "name": "durgArchanAgItiH"
+  },
+  {
+   "key": "64",
+   "count": 7,
+   "name": "durga7"
+  },
+  {
+   "key": "65",
+   "count": 175,
+   "name": "stotram"
+  },
+  {
+   "key": "66",
+   "count": 141,
+   "name": "durgAsahasranAmastotramtantrarAja"
+  },
+  {
+   "key": "68",
+   "count": 17,
+   "name": "nAmAvaliH"
+  },
+  {
+   "key": "69",
+   "count": 20,
+   "name": "durgAstutimahAbhArata"
+  },
+  {
+   "key": "70",
+   "count": 18,
+   "name": "durgAstuti"
+  },
+  {
+   "key": "71",
+   "count": 19,
+   "name": "durgAstotramrudrayAmala"
+  },
+  {
+   "key": "72",
+   "count": 21,
+   "name": "durgastotram"
+  },
+  {
+   "key": "74",
+   "count": 21,
+   "name": "durgAstotramBM"
+  },
+  {
+   "key": "75",
+   "count": 56,
+   "name": "dkavach"
+  },
+  {
+   "key": "76",
+   "count": 43,
+   "name": "devIstutiHshakrAdaya"
+  },
+  {
+   "key": "77",
+   "count": 8,
+   "name": "devIkShamApanastotram"
+  },
+  {
+   "key": "79",
+   "count": 33,
+   "name": "mahiShamardinIkavacham"
+  },
+  {
+   "key": "81",
+   "count": 15,
+   "name": "shAntAdurgAdevipraNatistotram"
+  },
+  {
+   "key": "82",
+   "count": 5,
+   "name": "shAntAdurgApraNAmamantraH"
+  },
+  {
+   "key": "83",
+   "count": 10,
+   "name": "shAntAdurgAstotram"
+  },
+  {
+   "key": "84",
+   "count": 48,
+   "name": "shUlinIdurgAsumukhIkaraNastotram"
+  },
+  {
+   "key": "85",
+   "count": 27,
+   "name": "shailaputrIstutiHhimAlaya"
+  },
+  {
+   "key": "86",
+   "count": 10,
+   "name": "siddhichaNDikAsahasrAkSharImahAvidyAmantraH"
+  },
+  {
+   "key": "87",
+   "count": 46,
+   "name": "suvarNamuktAvalIstutiH"
+  },
+  {
+   "key": "88",
+   "count": 6,
+   "name": "shatruvidhvaMsinIstotram"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "sd-chandrashekharabharati",
+ "title": "Chandrashekharabharati",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 238,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "shAradAvarNamAlAstavaH"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "subrabhujanga4"
+  },
+  {
+   "key": "3",
+   "count": 47,
+   "name": "shAradAbhujangamchandra"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "ShaNmukhabhujangastutiH"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "AchAryapadAvalambanastutiH"
+  },
+  {
+   "key": "6",
+   "count": 6,
+   "name": "AchAryendrastavaH"
+  },
+  {
+   "key": "7",
+   "count": 14,
+   "name": "gaNeshamAnasapUjAstotram"
+  },
+  {
+   "key": "8",
+   "count": 22,
+   "name": "gaNeshastutimanjarI"
+  },
+  {
+   "key": "9",
+   "count": 12,
+   "name": "guruprArthanAstotram"
+  },
+  {
+   "key": "10",
+   "count": 21,
+   "name": "gurusuvarNamAlAstotram2"
+  },
+  {
+   "key": "11",
+   "count": 7,
+   "name": "tANDaveshvarastotram"
+  },
+  {
+   "key": "12",
+   "count": 22,
+   "name": "toTakastotram"
+  },
+  {
+   "key": "13",
+   "count": 10,
+   "name": "dattanavaratnamAlikA"
+  },
+  {
+   "key": "14",
+   "count": 16,
+   "name": "deshikotkarShamanjarI"
+  },
+  {
+   "key": "15",
+   "count": 9,
+   "name": "navaratnamAlA"
+  },
+  {
+   "key": "16",
+   "count": 13,
+   "name": "pAdAvalambanastutiH"
+  },
+  {
+   "key": "17",
+   "count": 5,
+   "name": "ShaNmukhapancharatnastutiH"
+  },
+  {
+   "key": "18",
+   "count": 1,
+   "name": "sachchidAnandashivAbhinavanRRisiMhabhAratIstotram"
+  }
+ ]
+}

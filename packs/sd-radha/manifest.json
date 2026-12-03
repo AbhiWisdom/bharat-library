@@ -1,0 +1,243 @@
+{
+ "id": "sd-radha",
+ "title": "Radha stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1296,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "yugalAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "rAdhAvinodavihAritattvAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "rAdhikAShTakamshrIkRRiShNadAsakavi"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "rAdhikAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 11,
+   "name": "rAdhAstotramvyAsa"
+  },
+  {
+   "key": "9",
+   "count": 15,
+   "name": "kRRiShNastotramrAdhA"
+  },
+  {
+   "key": "10",
+   "count": 20,
+   "name": "rAdhAguNavarNanam"
+  },
+  {
+   "key": "11",
+   "count": 13,
+   "name": "rAdhAparIhArastotram"
+  },
+  {
+   "key": "12",
+   "count": 13,
+   "name": "rAdhApUjAvidhivarNanam"
+  },
+  {
+   "key": "13",
+   "count": 14,
+   "name": "rAdhAparIhAra"
+  },
+  {
+   "key": "15",
+   "count": 31,
+   "name": "rAdhAuddhavaStr"
+  },
+  {
+   "key": "16",
+   "count": 23,
+   "name": "brahmakRRitaMrAdhikAstotram"
+  },
+  {
+   "key": "17",
+   "count": 18,
+   "name": "gaNeshakRRitaMshrIrAdhAstotram09"
+  },
+  {
+   "key": "18",
+   "count": 214,
+   "name": "rAdhAkRishNasahasra"
+  },
+  {
+   "key": "20",
+   "count": 12,
+   "name": "rAdhikAtrailokyamangalakavacham"
+  },
+  {
+   "key": "21",
+   "count": 29,
+   "name": "raadhaakavach"
+  },
+  {
+   "key": "22",
+   "count": 22,
+   "name": "rAdhAkavachambrahmayAmala"
+  },
+  {
+   "key": "23",
+   "count": 12,
+   "name": "paramAnandasandohakavacham"
+  },
+  {
+   "key": "24",
+   "count": 6,
+   "name": "rAdhAsammohanakavacham"
+  },
+  {
+   "key": "25",
+   "count": 29,
+   "name": "rAdhAsAyujyadAyinIkavacham"
+  },
+  {
+   "key": "26",
+   "count": 12,
+   "name": "yugalatilakamantraH"
+  },
+  {
+   "key": "27",
+   "count": 52,
+   "name": "rAdhAkRRiShNaprAdurbhAvaH"
+  },
+  {
+   "key": "29",
+   "count": 1,
+   "name": "rAdhAkRRiShNastutiH"
+  },
+  {
+   "key": "32",
+   "count": 7,
+   "name": "UrdhvapuNDramantrAH"
+  },
+  {
+   "key": "33",
+   "count": 1,
+   "name": "yugmatilakamantra"
+  },
+  {
+   "key": "36",
+   "count": 6,
+   "name": "rAdhAprAtaHsmaraNastotram"
+  },
+  {
+   "key": "37",
+   "count": 43,
+   "name": "devIpUjAvidhAnam"
+  },
+  {
+   "key": "38",
+   "count": 101,
+   "name": "rAdhAkalyANam"
+  },
+  {
+   "key": "39",
+   "count": 12,
+   "name": "rAdhAkRRipAstotramgItam"
+  },
+  {
+   "key": "40",
+   "count": 42,
+   "name": "rAdhAkRRiShNakavacham"
+  },
+  {
+   "key": "41",
+   "count": 11,
+   "name": "rAdhAkRRiShNasuprabhAtam"
+  },
+  {
+   "key": "43",
+   "count": 1,
+   "name": "rAdhAtApinIstutiH"
+  },
+  {
+   "key": "44",
+   "count": 28,
+   "name": "raadhaarigvediiya"
+  },
+  {
+   "key": "46",
+   "count": 19,
+   "name": "rAdhApaTalastotram"
+  },
+  {
+   "key": "47",
+   "count": 5,
+   "name": "rAdhAuddhava"
+  },
+  {
+   "key": "48",
+   "count": 84,
+   "name": "rAdhAvarNamAlAstutiHKrishnaYamala"
+  },
+  {
+   "key": "49",
+   "count": 39,
+   "name": "rAdhAShTasakhIstotram"
+  },
+  {
+   "key": "52",
+   "count": 208,
+   "name": "rAdhikAsahasranAmastotra"
+  },
+  {
+   "key": "53",
+   "count": 18,
+   "name": "rAdhAgaNesha"
+  },
+  {
+   "key": "55",
+   "count": 23,
+   "name": "raadhaabrahma"
+  },
+  {
+   "key": "56",
+   "count": 10,
+   "name": "raadhaabrahmashesha"
+  },
+  {
+   "key": "57",
+   "count": 18,
+   "name": "raadhaaganesha"
+  },
+  {
+   "key": "58",
+   "count": 29,
+   "name": "raadhaakrishnakrit"
+  },
+  {
+   "key": "59",
+   "count": 8,
+   "name": "rAdhAstotram"
+  },
+  {
+   "key": "60",
+   "count": 1,
+   "name": "rAdhikAshrutiH"
+  }
+ ]
+}

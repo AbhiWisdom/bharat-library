@@ -1,0 +1,93 @@
+{
+ "id": "sd-abhinavagupta",
+ "title": "Abhinavagupta",
+ "title_dev": "",
+ "group": "Tantra & Agama",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 387,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "anuttarAShTikA"
+  },
+  {
+   "key": "2",
+   "count": 4,
+   "name": "anubhavanivedanam"
+  },
+  {
+   "key": "3",
+   "count": 30,
+   "name": "kramastotram"
+  },
+  {
+   "key": "4",
+   "count": 101,
+   "name": "tantravaTadhAnikA"
+  },
+  {
+   "key": "5",
+   "count": 16,
+   "name": "dehasthadevatAchakrastotram"
+  },
+  {
+   "key": "6",
+   "count": 5,
+   "name": "panchashlokI"
+  },
+  {
+   "key": "7",
+   "count": 13,
+   "name": "paramAdvayadvAdashikA"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "paramArthacharchA"
+  },
+  {
+   "key": "9",
+   "count": 104,
+   "name": "paramArthasAraabhinavagupta"
+  },
+  {
+   "key": "10",
+   "count": 23,
+   "name": "bimbapratibimbavAdaH"
+  },
+  {
+   "key": "11",
+   "count": 15,
+   "name": "bodhapanchadashikA"
+  },
+  {
+   "key": "12",
+   "count": 11,
+   "name": "bhairavastavaH"
+  },
+  {
+   "key": "13",
+   "count": 20,
+   "name": "mahopadeshaviMshatikam"
+  },
+  {
+   "key": "14",
+   "count": 16,
+   "name": "rahasyapanchadashikA"
+  },
+  {
+   "key": "15",
+   "count": 13,
+   "name": "ShoDaSharudrabIjAmRRitavandanA"
+  }
+ ]
+}

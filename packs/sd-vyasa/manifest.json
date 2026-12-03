@@ -1,0 +1,213 @@
+{
+ "id": "sd-vyasa",
+ "title": "Vyasa stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 13474,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 569,
+   "name": "adhyaatmaRamkiShkindhA"
+  },
+  {
+   "key": "2",
+   "count": 331,
+   "name": "adhyaatmaRamsundara"
+  },
+  {
+   "key": "3",
+   "count": 1130,
+   "name": "adhyaatmaRamyuddha"
+  },
+  {
+   "key": "4",
+   "count": 620,
+   "name": "adhyaatmaRamuttara"
+  },
+  {
+   "key": "5",
+   "count": 19,
+   "name": "mahaalakshmyashhTakaM"
+  },
+  {
+   "key": "6",
+   "count": 11,
+   "name": "mRityvaShTakam"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "raamaashhTaka3"
+  },
+  {
+   "key": "8",
+   "count": 12,
+   "name": "varAhastotram"
+  },
+  {
+   "key": "10",
+   "count": 12,
+   "name": "indramahaalaxmiikavach"
+  },
+  {
+   "key": "11",
+   "count": 22,
+   "name": "indrakrishnastotra"
+  },
+  {
+   "key": "12",
+   "count": 30,
+   "name": "dharmamahimA"
+  },
+  {
+   "key": "13",
+   "count": 79,
+   "name": "navagrahastavaHvyAsakRRitaH"
+  },
+  {
+   "key": "14",
+   "count": 19,
+   "name": "pitRRistotraMvyAsakRRitam"
+  },
+  {
+   "key": "16",
+   "count": 15,
+   "name": "mAtRRistotraMvyAsakRRitam"
+  },
+  {
+   "key": "17",
+   "count": 13,
+   "name": "kUrmastotram"
+  },
+  {
+   "key": "18",
+   "count": 4,
+   "name": "matsyastotram"
+  },
+  {
+   "key": "19",
+   "count": 48,
+   "name": "pitRistotram"
+  },
+  {
+   "key": "20",
+   "count": 32,
+   "name": "indralaxmistotra"
+  },
+  {
+   "key": "21",
+   "count": 66,
+   "name": "achyutastotramgaruDapurANa"
+  },
+  {
+   "key": "22",
+   "count": 11,
+   "name": "brahmakrishnastotra"
+  },
+  {
+   "key": "23",
+   "count": 510,
+   "name": "bhagpur-00-mahatmyam"
+  },
+  {
+   "key": "24",
+   "count": 825,
+   "name": "bhagpur-01"
+  },
+  {
+   "key": "25",
+   "count": 401,
+   "name": "bhagpur-02"
+  },
+  {
+   "key": "26",
+   "count": 1444,
+   "name": "bhagpur-03"
+  },
+  {
+   "key": "27",
+   "count": 1475,
+   "name": "bhagpur-04"
+  },
+  {
+   "key": "29",
+   "count": 870,
+   "name": "bhagpur-06"
+  },
+  {
+   "key": "30",
+   "count": 764,
+   "name": "bhagpur-07"
+  },
+  {
+   "key": "31",
+   "count": 955,
+   "name": "bhagpur-08"
+  },
+  {
+   "key": "32",
+   "count": 988,
+   "name": "bhagpur-09"
+  },
+  {
+   "key": "35",
+   "count": 1398,
+   "name": "bhagpur-11"
+  },
+  {
+   "key": "36",
+   "count": 580,
+   "name": "bhagpur-12"
+  },
+  {
+   "key": "37",
+   "count": 133,
+   "name": "yaxa"
+  },
+  {
+   "key": "39",
+   "count": 7,
+   "name": "sanatsujAtIya"
+  },
+  {
+   "key": "41",
+   "count": 6,
+   "name": "bhagavatiistotra"
+  },
+  {
+   "key": "42",
+   "count": 12,
+   "name": "bhiishhmastuti"
+  },
+  {
+   "key": "45",
+   "count": 16,
+   "name": "2"
+  },
+  {
+   "key": "46",
+   "count": 20,
+   "name": "sarasvatIstotraIndrarachitam"
+  },
+  {
+   "key": "47",
+   "count": 9,
+   "name": "brahmaraamastuti"
+  },
+  {
+   "key": "48",
+   "count": 9,
+   "name": "indraraamastotra"
+  }
+ ]
+}

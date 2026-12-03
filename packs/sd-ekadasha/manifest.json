@@ -1,0 +1,73 @@
+{
+ "id": "sd-ekadasha",
+ "title": "Ekadasha stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 159,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 14,
+   "name": "ekadantastutiHnAradamunikRRitA2"
+  },
+  {
+   "key": "2",
+   "count": 1,
+   "name": "ekAdashAkSharashrIkRRiShNamantraH"
+  },
+  {
+   "key": "3",
+   "count": 17,
+   "name": "gajAnanastutiHdaNDakAraNyamkRRitA"
+  },
+  {
+   "key": "4",
+   "count": 11,
+   "name": "gaNAdhIshastutiHshrImahAkAlImahAlakShmImahAsarasvatIkRRitA"
+  },
+  {
+   "key": "5",
+   "count": 14,
+   "name": "gaNeshastutiHnandikeshakRRitA"
+  },
+  {
+   "key": "6",
+   "count": 19,
+   "name": "gaNeshastutiHprajApatikRRitA"
+  },
+  {
+   "key": "7",
+   "count": 14,
+   "name": "gaNeshastutiHbhAnukRRitA"
+  },
+  {
+   "key": "8",
+   "count": 24,
+   "name": "gaNeshastutiHyamakRRitA"
+  },
+  {
+   "key": "9",
+   "count": 11,
+   "name": "dhUmravarNastutiHbrahmANyakRRitA"
+  },
+  {
+   "key": "10",
+   "count": 19,
+   "name": "vakratuNDastutiHsadevarShibrahmakRRitA"
+  },
+  {
+   "key": "11",
+   "count": 15,
+   "name": "vighnarAjastutiHsakShetrAdevAkRRitA"
+  }
+ ]
+}

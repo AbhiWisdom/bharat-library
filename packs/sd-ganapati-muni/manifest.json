@@ -1,0 +1,48 @@
+{
+ "id": "sd-ganapati-muni",
+ "title": "Ganapati Muni stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 513,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 115,
+   "name": "text"
+  },
+  {
+   "key": "3",
+   "count": 18,
+   "name": "ishabhashyaGM"
+  },
+  {
+   "key": "5",
+   "count": 300,
+   "name": "prachaNDachaNDItrishatI"
+  },
+  {
+   "key": "6",
+   "count": 30,
+   "name": "mrtyusanjiivana"
+  },
+  {
+   "key": "7",
+   "count": 6,
+   "name": "reNukAShaTkam"
+  },
+  {
+   "key": "8",
+   "count": 44,
+   "name": "saddarshanam"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "sd-dakshinamurti",
+ "title": "Dakshinamurti stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 372,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "dakShiNAmUrtyaShTakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "dakShiNAmUrtyaShTakam2"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "dakShiNAmUrtyaShTakam3"
+  },
+  {
+   "key": "4",
+   "count": 19,
+   "name": "dakshina108str"
+  },
+  {
+   "key": "5",
+   "count": 32,
+   "name": "dakShiNAmUrtyaShTottarashatanAmastotram"
+  },
+  {
+   "key": "9",
+   "count": 42,
+   "name": "gokarNeshamIshvaraMshivastutirevaMdakShiNAmUrtirUpasyaprAkaTyammunibhiHkRRitA"
+  },
+  {
+   "key": "10",
+   "count": 10,
+   "name": "dakShiNAmUrtidashakam"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "daksh9"
+  },
+  {
+   "key": "12",
+   "count": 82,
+   "name": "dakShiNAmUrtinAvasiShThAdibhyojnAnopadeshavarNanam"
+  },
+  {
+   "key": "13",
+   "count": 26,
+   "name": "dakShiNAmUrtimanusuvarNamAlAstavaH"
+  },
+  {
+   "key": "19",
+   "count": 19,
+   "name": "dakshina2"
+  },
+  {
+   "key": "20",
+   "count": 13,
+   "name": "dakShiNAmUrtistotraSutasamhita"
+  },
+  {
+   "key": "21",
+   "count": 9,
+   "name": "dakShiNAmUrtistotram4"
+  },
+  {
+   "key": "22",
+   "count": 9,
+   "name": "dakShiNAmUrtistotram5"
+  },
+  {
+   "key": "23",
+   "count": 9,
+   "name": "meanings"
+  },
+  {
+   "key": "24",
+   "count": 24,
+   "name": "medhAdakShiNAmUrtimantravarNapadastutiH"
+  },
+  {
+   "key": "25",
+   "count": 10,
+   "name": "medhAdakShiNAmUrtimAnasapUjAstotram"
+  },
+  {
+   "key": "27",
+   "count": 11,
+   "name": "medhAdakShiNAmUrtisahasranAmAvalI1"
+  },
+  {
+   "key": "29",
+   "count": 23,
+   "name": "laghutattvasudhA stotravyAkhyA"
+  }
+ ]
+}

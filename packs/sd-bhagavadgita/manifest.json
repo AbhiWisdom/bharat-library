@@ -1,0 +1,48 @@
+{
+ "id": "sd-bhagavadgita",
+ "title": "Bhagavadgita",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 148,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "4",
+   "count": 18,
+   "name": "bhagvadnew"
+  },
+  {
+   "key": "5",
+   "count": 37,
+   "name": "bgmahat"
+  },
+  {
+   "key": "6",
+   "count": 32,
+   "name": "gitaarthasangraha"
+  },
+  {
+   "key": "9",
+   "count": 18,
+   "name": "gItAshAMkarabhAShya"
+  },
+  {
+   "key": "12",
+   "count": 30,
+   "name": "shrImadgItAsAra"
+  },
+  {
+   "key": "13",
+   "count": 13,
+   "name": "harigita"
+  }
+ ]
+}

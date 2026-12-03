@@ -1,0 +1,108 @@
+{
+ "id": "sd-panjara",
+ "title": "Panjara stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 413,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 43,
+   "name": "trailokyamohanavajrapanjararAmakavacham"
+  },
+  {
+   "key": "3",
+   "count": 5,
+   "name": "bagalApanjaranyAsastotram"
+  },
+  {
+   "key": "4",
+   "count": 24,
+   "name": "bagalApanjarastotram"
+  },
+  {
+   "key": "5",
+   "count": 16,
+   "name": "bhuvaneshvarIpanjarastotram"
+  },
+  {
+   "key": "6",
+   "count": 18,
+   "name": "nRRisiMhapanjaramantraH"
+  },
+  {
+   "key": "8",
+   "count": 7,
+   "name": "pArshvanAthavajrapanjarastotram"
+  },
+  {
+   "key": "9",
+   "count": 16,
+   "name": "gaNeshavajrapanjarastotramshrIshivakRRitaM"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "dvAdashanAmapanjarastotram"
+  },
+  {
+   "key": "11",
+   "count": 15,
+   "name": "venkaTeshvaradvAdashapanjarikA"
+  },
+  {
+   "key": "12",
+   "count": 27,
+   "name": "gaNeshavajrapanjarastotramgaNeshaproktam"
+  },
+  {
+   "key": "13",
+   "count": 19,
+   "name": "mahAgaNapativajrapanjarakavacham"
+  },
+  {
+   "key": "14",
+   "count": 15,
+   "name": "vaiShNavapanjarastotram"
+  },
+  {
+   "key": "15",
+   "count": 78,
+   "name": "sAvitrIpanjarastotram"
+  },
+  {
+   "key": "16",
+   "count": 54,
+   "name": "hanumatpanjarastotram"
+  },
+  {
+   "key": "17",
+   "count": 22,
+   "name": "bhairavapanjarakavacham"
+  },
+  {
+   "key": "18",
+   "count": 9,
+   "name": "rAdhApanjarakavacham"
+  },
+  {
+   "key": "20",
+   "count": 20,
+   "name": "baTukabhairavapanjara"
+  },
+  {
+   "key": "21",
+   "count": 17,
+   "name": "hayagrIvapanjaram1"
+  }
+ ]
+}

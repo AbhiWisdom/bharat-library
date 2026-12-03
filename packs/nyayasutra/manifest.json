@@ -1,0 +1,59 @@
+{
+ "id": "nyayasutra",
+ "title": "Nyāyasūtra",
+ "group": "Darshana",
+ "format": "dcs",
+ "title_dev": "न्यायसूत्र",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 535,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1.1",
+   "count": 41
+  },
+  {
+   "key": "1.2",
+   "count": 20
+  },
+  {
+   "key": "2.1",
+   "count": 69
+  },
+  {
+   "key": "2.2",
+   "count": 71
+  },
+  {
+   "key": "3.1",
+   "count": 73
+  },
+  {
+   "key": "3.2",
+   "count": 72
+  },
+  {
+   "key": "4.1",
+   "count": 68
+  },
+  {
+   "key": "4.2",
+   "count": 51
+  },
+  {
+   "key": "5.1",
+   "count": 45
+  },
+  {
+   "key": "5.2",
+   "count": 25
+  }
+ ],
+ "complete": true
+}

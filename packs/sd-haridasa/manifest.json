@@ -1,0 +1,83 @@
+{
+ "id": "sd-haridasa",
+ "title": "Haridasa stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 146,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "kRRiShNasharaNAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "dainyAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "navanItapriyAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 12,
+   "name": "ruchirAShTakam2"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "vallabhabhAvAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "smaraNAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "svasvAmiyugalAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 6,
+   "name": "vallabhacharaNavijnaptiH"
+  },
+  {
+   "key": "9",
+   "count": 8,
+   "name": "vallabhapanchAkSharastotram"
+  },
+  {
+   "key": "10",
+   "count": 10,
+   "name": "svaprabhuvijnaptiH"
+  },
+  {
+   "key": "11",
+   "count": 31,
+   "name": "kAmAkhyadoShavivaraNam"
+  },
+  {
+   "key": "12",
+   "count": 20,
+   "name": "puShTimArgalakShaNAni"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "yamunAvijnaptiH"
+  }
+ ]
+}

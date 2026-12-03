@@ -1,0 +1,23 @@
+{
+ "id": "sd-bauddhastotrasangraha",
+ "title": "Bauddhastotrasangraha",
+ "title_dev": "",
+ "group": "Bauddha & Jaina",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 153,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 153,
+   "name": "adhyardhashataka"
+  }
+ ]
+}

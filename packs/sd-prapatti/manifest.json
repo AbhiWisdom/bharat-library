@@ -1,0 +1,158 @@
+{
+ "id": "sd-prapatti",
+ "title": "Prapatti stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 798,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "rAmakRRiShNaprapattiH"
+  },
+  {
+   "key": "2",
+   "count": 11,
+   "name": "nimbAdrIlakShmInRRisiMhaprapattiH"
+  },
+  {
+   "key": "4",
+   "count": 14,
+   "name": "AchAryaprapattiH"
+  },
+  {
+   "key": "5",
+   "count": 136,
+   "name": "chandrashekharendrasarasvatIguruprapattiH"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "chandrashekharendrasarasvatIprapattiH"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "balarAmasvAmIprapattiH"
+  },
+  {
+   "key": "8",
+   "count": 16,
+   "name": "rAmAnujaprapattiH"
+  },
+  {
+   "key": "9",
+   "count": 12,
+   "name": "rohiNIprapannAchAryaprapattiH"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "jagannAthAchAryaprapattiH"
+  },
+  {
+   "key": "11",
+   "count": 17,
+   "name": "lakShmInRRisiMhaprapattiH"
+  },
+  {
+   "key": "12",
+   "count": 15,
+   "name": "lakShmInRRisiMhaprapattiH2"
+  },
+  {
+   "key": "13",
+   "count": 6,
+   "name": "prapattipanchakammangalAchAryamahAmunIndra"
+  },
+  {
+   "key": "14",
+   "count": 10,
+   "name": "prapattyangapanchakaMbhagavannArAyaNAchArya"
+  },
+  {
+   "key": "15",
+   "count": 5,
+   "name": "hayavadanaprapattiH"
+  },
+  {
+   "key": "16",
+   "count": 11,
+   "name": "kalpakAmbikAprapattistotram"
+  },
+  {
+   "key": "17",
+   "count": 22,
+   "name": "janakajAprapattisArastotram"
+  },
+  {
+   "key": "18",
+   "count": 22,
+   "name": "janakajAprapattisArastotraMkhojIdevAchArya"
+  },
+  {
+   "key": "19",
+   "count": 16,
+   "name": "dakShiNasheShAchaleshashrInivAsabhagavatprapattiH"
+  },
+  {
+   "key": "20",
+   "count": 16,
+   "name": "devanAthaprapattiH"
+  },
+  {
+   "key": "21",
+   "count": 16,
+   "name": "prapattikusumAnjaliHsAketanivAsAchArya"
+  },
+  {
+   "key": "22",
+   "count": 227,
+   "name": "prapattidarshanasUtrANi"
+  },
+  {
+   "key": "23",
+   "count": 7,
+   "name": "mallikArjunaprapattiH"
+  },
+  {
+   "key": "24",
+   "count": 109,
+   "name": "rAmaprapattishatakam"
+  },
+  {
+   "key": "25",
+   "count": 12,
+   "name": "lakShmIhayagrIvaprapatti"
+  },
+  {
+   "key": "26",
+   "count": 12,
+   "name": "lakShmIhayavadanaprapattiH"
+  },
+  {
+   "key": "27",
+   "count": 12,
+   "name": "vIrarAghavaprapattiH"
+  },
+  {
+   "key": "28",
+   "count": 19,
+   "name": "shankaraprapattistotram"
+  },
+  {
+   "key": "29",
+   "count": 22,
+   "name": "shrIrAmaprapattiHagradevAchArya"
+  }
+ ]
+}

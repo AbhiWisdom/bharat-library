@@ -1,0 +1,83 @@
+{
+ "id": "sd-dandaka",
+ "title": "Dandaka stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 127,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "chaNDikAdaNDakastotram"
+  },
+  {
+   "key": "2",
+   "count": 6,
+   "name": "akhilANDanAyikAdaNDakaH"
+  },
+  {
+   "key": "3",
+   "count": 4,
+   "name": "gusAInjIkRRitadaNDakaH"
+  },
+  {
+   "key": "4",
+   "count": 46,
+   "name": "naTeshvaradaNDakastutiH"
+  },
+  {
+   "key": "5",
+   "count": 5,
+   "name": "mahAlakShmIdaNDakaH"
+  },
+  {
+   "key": "6",
+   "count": 29,
+   "name": "rAmadaNDakam"
+  },
+  {
+   "key": "7",
+   "count": 1,
+   "name": "vIrabhadradaNDakam1"
+  },
+  {
+   "key": "8",
+   "count": 6,
+   "name": "shivakAmasundarIdaNDakaM"
+  },
+  {
+   "key": "9",
+   "count": 4,
+   "name": "shivakAmasundaryambAdaNDakaH"
+  },
+  {
+   "key": "10",
+   "count": 4,
+   "name": "shivadaNDakam"
+  },
+  {
+   "key": "12",
+   "count": 4,
+   "name": "kRRiShNadaNDakam"
+  },
+  {
+   "key": "13",
+   "count": 8,
+   "name": "ShaDAnanadaNDakam"
+  },
+  {
+   "key": "15",
+   "count": 1,
+   "name": "skandadaNDakam"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "sd-ramana-maharshi",
+ "title": "Ramana Maharshi",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1348,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 10,
+   "name": "abhayAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "dayAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 10,
+   "name": "prapattyaShTakam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "mAtRRibhUteshvarAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 5,
+   "name": "shrIgurustutiH"
+  },
+  {
+   "key": "7",
+   "count": 29,
+   "name": "tArAvalistutiH"
+  },
+  {
+   "key": "8",
+   "count": 40,
+   "name": "ramaNachatvAriMshatGM"
+  },
+  {
+   "key": "9",
+   "count": 77,
+   "name": "ramaNachatvAriMshatGMmean"
+  },
+  {
+   "key": "10",
+   "count": 698,
+   "name": "ramaNaparavidyopanishad"
+  },
+  {
+   "key": "12",
+   "count": 6,
+   "name": "ramaNaprAtassmaraNastotram"
+  },
+  {
+   "key": "13",
+   "count": 23,
+   "name": "ramaNasahasranAmAvalI"
+  },
+  {
+   "key": "14",
+   "count": 52,
+   "name": "ramaNalaharI"
+  },
+  {
+   "key": "15",
+   "count": 26,
+   "name": "ramaNasuprabhAtam"
+  },
+  {
+   "key": "16",
+   "count": 86,
+   "name": "ramaNahRidayam"
+  },
+  {
+   "key": "17",
+   "count": 38,
+   "name": "umAtrishatievamnAmAvalI"
+  },
+  {
+   "key": "18",
+   "count": 100,
+   "name": "umAshatakam1"
+  },
+  {
+   "key": "20",
+   "count": 40,
+   "name": "herambopasthAnam"
+  },
+  {
+   "key": "23",
+   "count": 30,
+   "name": "upadeshasAram"
+  },
+  {
+   "key": "24",
+   "count": 60,
+   "name": "upadeshasAram1"
+  }
+ ]
+}

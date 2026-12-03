@@ -1,0 +1,78 @@
+{
+ "id": "sd-koridevishvanathasharma",
+ "title": "Koridevishvanathasharma stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 283,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "veNugopAlamaNgalAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 12,
+   "name": "hanumatmangalAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 41,
+   "name": "domakoNDAchAmuNDEshvarIsuprabhAtam"
+  },
+  {
+   "key": "4",
+   "count": 31,
+   "name": "dharmapurIgodAvarIvarNanam"
+  },
+  {
+   "key": "5",
+   "count": 11,
+   "name": "dharmapurInaraharIstutI"
+  },
+  {
+   "key": "6",
+   "count": 17,
+   "name": "dharmapurIrAmaliNgeshvaramaNgalashAsanam"
+  },
+  {
+   "key": "7",
+   "count": 4,
+   "name": "dharmapurIrAmaliNgeshvaramangalastotram"
+  },
+  {
+   "key": "8",
+   "count": 60,
+   "name": "dharmapurIrAmaliNgeshvarasuprabhAtam"
+  },
+  {
+   "key": "9",
+   "count": 11,
+   "name": "dharmapurIlakShmInarasiMhagItikAH"
+  },
+  {
+   "key": "10",
+   "count": 50,
+   "name": "dharmapurIvarNanam2"
+  },
+  {
+   "key": "11",
+   "count": 5,
+   "name": "dharmapurIvarNanam"
+  },
+  {
+   "key": "12",
+   "count": 33,
+   "name": "peddApuramlakShmIyoganArasiMhasvAmisuprabhAtam"
+  }
+ ]
+}

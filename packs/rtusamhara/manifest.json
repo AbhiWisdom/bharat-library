@@ -1,0 +1,43 @@
+{
+ "id": "rtusamhara",
+ "title": "Ṛtusaṃhāra",
+ "group": "Kavya & Katha",
+ "format": "dcs",
+ "title_dev": "ऋतुसंहार",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 158,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "Prathamaḥ-sargaḥ",
+   "count": 28
+  },
+  {
+   "key": "Dvitīyaḥ-sargaḥ",
+   "count": 29
+  },
+  {
+   "key": "Tṛtīyaḥ-sargaḥ",
+   "count": 28
+  },
+  {
+   "key": "Caturthaḥ-sargaḥ",
+   "count": 19
+  },
+  {
+   "key": "Pañcamaḥ-sargaḥ",
+   "count": 16
+  },
+  {
+   "key": "Ṣaṣṭhaḥ-sargaḥ",
+   "count": 38
+  }
+ ],
+ "complete": true
+}

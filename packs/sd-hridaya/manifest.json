@@ -1,0 +1,173 @@
+{
+ "id": "sd-hridaya",
+ "title": "Hridaya stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1085,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 1,
+   "name": "prajnApAramitAhRRidayam"
+  },
+  {
+   "key": "4",
+   "count": 23,
+   "name": "ugratArAhRidayastotram"
+  },
+  {
+   "key": "5",
+   "count": 37,
+   "name": "kAlikAhRidayam"
+  },
+  {
+   "key": "6",
+   "count": 21,
+   "name": "chhinnamastaahridayam"
+  },
+  {
+   "key": "7",
+   "count": 59,
+   "name": "tripurasundarIhRRidayastotram"
+  },
+  {
+   "key": "8",
+   "count": 35,
+   "name": "dhUmAvatIhRidayam"
+  },
+  {
+   "key": "9",
+   "count": 25,
+   "name": "bagalAmukhIhRidayam"
+  },
+  {
+   "key": "11",
+   "count": 32,
+   "name": "bAlAhRRidayam2"
+  },
+  {
+   "key": "12",
+   "count": 102,
+   "name": "lekhinIhRRidayam"
+  },
+  {
+   "key": "13",
+   "count": 22,
+   "name": "bhuvaneshvarIhRidayam"
+  },
+  {
+   "key": "14",
+   "count": 16,
+   "name": "bhairavIhRidaya"
+  },
+  {
+   "key": "15",
+   "count": 18,
+   "name": "mAtangIhRidayam"
+  },
+  {
+   "key": "16",
+   "count": 15,
+   "name": "nRRisiMhahRRidayam"
+  },
+  {
+   "key": "17",
+   "count": 46,
+   "name": "lakShmInRRisimhahRRidayastotram"
+  },
+  {
+   "key": "18",
+   "count": 29,
+   "name": "dattAtreyahRRidaya"
+  },
+  {
+   "key": "19",
+   "count": 27,
+   "name": "dattAtreyahRRidayam"
+  },
+  {
+   "key": "20",
+   "count": 35,
+   "name": "rAghavendrahRRidayam"
+  },
+  {
+   "key": "21",
+   "count": 6,
+   "name": "shrIdharahRRidayapanchakam"
+  },
+  {
+   "key": "24",
+   "count": 88,
+   "name": "gaNeshahRRidayastotram"
+  },
+  {
+   "key": "25",
+   "count": 26,
+   "name": "vallabheshahRRidayam"
+  },
+  {
+   "key": "26",
+   "count": 21,
+   "name": "panchamukhahanumathRidayam"
+  },
+  {
+   "key": "28",
+   "count": 62,
+   "name": "adityahriday"
+  },
+  {
+   "key": "30",
+   "count": 8,
+   "name": "gopaalahriday"
+  },
+  {
+   "key": "31",
+   "count": 107,
+   "name": "parivrADahRRidayam"
+  },
+  {
+   "key": "32",
+   "count": 19,
+   "name": "baTukabhairavahRidayastotram"
+  },
+  {
+   "key": "33",
+   "count": 20,
+   "name": "mallArihRRidayam"
+  },
+  {
+   "key": "36",
+   "count": 9,
+   "name": "raamahriday"
+  },
+  {
+   "key": "37",
+   "count": 108,
+   "name": "lakShmIhRidayam"
+  },
+  {
+   "key": "39",
+   "count": 13,
+   "name": "vidyAdAnavAksarasvatIhRidayastotra"
+  },
+  {
+   "key": "41",
+   "count": 38,
+   "name": "subrahridayastotra"
+  },
+  {
+   "key": "42",
+   "count": 17,
+   "name": "vyAsaproktaMsUryahRRidayastotram"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "sd-panchashati",
+ "title": "Panchashati stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 639,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 131,
+   "name": "stotram"
+  },
+  {
+   "key": "4",
+   "count": 508,
+   "name": "shrImUka500"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "id": "sd-deities-misc",
+ "title": "Deities Misc stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 697,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 6,
+   "name": "ramAdevIkRRitaMkAmadevastotram"
+  },
+  {
+   "key": "4",
+   "count": 10,
+   "name": "indrasyaShaTchatvAriMshanAmastotram"
+  },
+  {
+   "key": "5",
+   "count": 10,
+   "name": "mohinikRRitaMkAmadevastotram"
+  },
+  {
+   "key": "6",
+   "count": 5,
+   "name": "vahnikRRitaMsvAhAstotram"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "bRRihaspatikRRitaMagnistotram"
+  },
+  {
+   "key": "9",
+   "count": 7,
+   "name": "brahmakRRitaMagnistotram"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "mandapAlakRRitaMagnistotram"
+  },
+  {
+   "key": "11",
+   "count": 44,
+   "name": "agnistotram"
+  },
+  {
+   "key": "12",
+   "count": 15,
+   "name": "shAntidharmakRRitaMagnistotram"
+  },
+  {
+   "key": "13",
+   "count": 4,
+   "name": "sahadevakRRitaMagnistotram"
+  },
+  {
+   "key": "15",
+   "count": 30,
+   "name": "ashvatthastotram"
+  },
+  {
+   "key": "16",
+   "count": 18,
+   "name": "vyAsaproktaMashvashirAstotram"
+  },
+  {
+   "key": "17",
+   "count": 12,
+   "name": "ashvinIkumArastotram"
+  },
+  {
+   "key": "18",
+   "count": 8,
+   "name": "aShTadikpAlakastutiH"
+  },
+  {
+   "key": "19",
+   "count": 8,
+   "name": "aShTadikpAlakastotram"
+  },
+  {
+   "key": "20",
+   "count": 11,
+   "name": "kadrukRRitaMindrastotram"
+  },
+  {
+   "key": "21",
+   "count": 6,
+   "name": "nAradakRRitaMindrastotram"
+  },
+  {
+   "key": "23",
+   "count": 16,
+   "name": "RRiShistutiH2"
+  },
+  {
+   "key": "24",
+   "count": 15,
+   "name": "puruShottamaproktaMkAmadevaratistotram"
+  },
+  {
+   "key": "25",
+   "count": 1,
+   "name": "garuDapurANa"
+  },
+  {
+   "key": "27",
+   "count": 6,
+   "name": "tAratamyastotrakalyANI"
+  },
+  {
+   "key": "28",
+   "count": 6,
+   "name": "dakShastotramdevaiHkRRitaM"
+  },
+  {
+   "key": "29",
+   "count": 14,
+   "name": "devaiHkRRitaMdharmastotram"
+  },
+  {
+   "key": "30",
+   "count": 20,
+   "name": "natopadeshastotram"
+  },
+  {
+   "key": "31",
+   "count": 31,
+   "name": "narakottAraNastotram"
+  },
+  {
+   "key": "33",
+   "count": 21,
+   "name": "nAgashAntistotram"
+  },
+  {
+   "key": "34",
+   "count": 9,
+   "name": "uttangakRRitaMnAgastotram"
+  },
+  {
+   "key": "35",
+   "count": 19,
+   "name": "nIlastotra"
+  },
+  {
+   "key": "36",
+   "count": 15,
+   "name": "palAshamahimAstotram"
+  },
+  {
+   "key": "37",
+   "count": 46,
+   "name": "ruchikRRitaMpitRRistotram"
+  },
+  {
+   "key": "38",
+   "count": 11,
+   "name": "prahlAdateparamapUtapadaMnamAmi"
+  },
+  {
+   "key": "40",
+   "count": 6,
+   "name": "balarAmastotram"
+  },
+  {
+   "key": "41",
+   "count": 13,
+   "name": "buddhacharita"
+  },
+  {
+   "key": "42",
+   "count": 6,
+   "name": "rudrakRRitaMbrahmaNasstotram"
+  },
+  {
+   "key": "46",
+   "count": 4,
+   "name": "nachiketakRRitaMyamastotram"
+  },
+  {
+   "key": "47",
+   "count": 1,
+   "name": "vishvakarmastotram"
+  },
+  {
+   "key": "49",
+   "count": 4,
+   "name": "vyAsastotram"
+  },
+  {
+   "key": "50",
+   "count": 9,
+   "name": "vyAsastotram2"
+  },
+  {
+   "key": "52",
+   "count": 21,
+   "name": "puruShottamaproktaMsarvadevAdistotram"
+  },
+  {
+   "key": "54",
+   "count": 11,
+   "name": "brahmakRRitaM2subhadrAstotram"
+  },
+  {
+   "key": "55",
+   "count": 182,
+   "name": "tstotra"
+  }
+ ]
+}

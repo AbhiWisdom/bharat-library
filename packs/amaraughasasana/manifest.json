@@ -1,0 +1,23 @@
+{
+ "id": "amaraughasasana",
+ "title": "Amaraughaśāsana",
+ "group": "Yoga",
+ "format": "dcs",
+ "title_dev": "अमरौघशासन",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 80,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 80
+  }
+ ],
+ "complete": true
+}

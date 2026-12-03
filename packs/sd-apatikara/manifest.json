@@ -1,0 +1,93 @@
+{
+ "id": "sd-apatikara",
+ "title": "Apatikara stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 171,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 14,
+   "name": "kRRiShNacharitam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "kailAsashailashikharAdhipatistavaH"
+  },
+  {
+   "key": "3",
+   "count": 10,
+   "name": "gaNeshAShTakamApaTIkara"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "dattagurustavaH"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "bhavAnIstavaH"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "mandAkinIstotram"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "rAmachandrastavaH"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "lakShmIstutiH2"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "vichitracharitastotram"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "shAradAstavaH4"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "shAradAstavanam2"
+  },
+  {
+   "key": "12",
+   "count": 41,
+   "name": "shivanAmAvalI"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "shivavibhaktistotram"
+  },
+  {
+   "key": "14",
+   "count": 8,
+   "name": "saptasaptisaptakam"
+  },
+  {
+   "key": "15",
+   "count": 9,
+   "name": "hanUmatsaMstavaH"
+  }
+ ]
+}

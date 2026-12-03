@@ -1,0 +1,38 @@
+{
+ "id": "sd-panchashata",
+ "title": "Panchashata stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 127,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 55,
+   "name": "chandrashekharendrasarasvatIpanchapanchAshatkastotram"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "gaNeshapanchAshatnAmastotram"
+  },
+  {
+   "key": "3",
+   "count": 56,
+   "name": "hanUmatpanchAshat"
+  },
+  {
+   "key": "4",
+   "count": 7,
+   "name": "skandapanchAshatanAmastotram"
+  }
+ ]
+}

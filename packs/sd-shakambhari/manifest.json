@@ -1,0 +1,48 @@
+{
+ "id": "sd-shakambhari",
+ "title": "Shakambhari stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 329,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "3",
+   "count": 5,
+   "name": "shAkambharIAratI3"
+  },
+  {
+   "key": "7",
+   "count": 6,
+   "name": "shAkambharIdhyAnam"
+  },
+  {
+   "key": "8",
+   "count": 17,
+   "name": "shAkambharIkavacham"
+  },
+  {
+   "key": "9",
+   "count": 84,
+   "name": "shAkambharIshatAkShImAhAtmya"
+  },
+  {
+   "key": "10",
+   "count": 211,
+   "name": "shAkambharIvanashaNkarIsahasranAmastotra"
+  },
+  {
+   "key": "11",
+   "count": 6,
+   "name": "shAkambharIprAtaHsmaraNastotram"
+  }
+ ]
+}

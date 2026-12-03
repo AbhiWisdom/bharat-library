@@ -1,0 +1,38 @@
+{
+ "id": "sd-vyakhya",
+ "title": "Vyakhya",
+ "title_dev": "",
+ "group": "Darshana",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 748,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 179,
+   "name": "rAmatApinITIkA"
+  },
+  {
+   "key": "6",
+   "count": 33,
+   "name": "hayagrIvastotramvyAkhyAnam"
+  },
+  {
+   "key": "7",
+   "count": 399,
+   "name": "yogasudhAkaraH"
+  },
+  {
+   "key": "9",
+   "count": 137,
+   "name": "vAstusUtropaniShat_savyAkhyA"
+  }
+ ]
+}

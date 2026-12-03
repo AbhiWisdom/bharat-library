@@ -1,0 +1,243 @@
+{
+ "id": "sd-hanumana",
+ "title": "Hanuman stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 752,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "AnjaneyamangalashlokAH"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "AnjaneyamangalAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "pavanajAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "bhogApureshAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "yantroddhArakamangalAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "sankatamochana"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "hanumajjAgaraNastutiH"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "hanumadaShTakam"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "hanumadaShTakaM"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "hanumAnAShTakaTulasidas"
+  },
+  {
+   "key": "11",
+   "count": 22,
+   "name": "hanuman108str"
+  },
+  {
+   "key": "12",
+   "count": 36,
+   "name": "hanumadaShTottarashatanAmastotram1"
+  },
+  {
+   "key": "19",
+   "count": 32,
+   "name": "hanumadaShTottarashatanAmastotram8"
+  },
+  {
+   "key": "21",
+   "count": 21,
+   "name": "hanumadaShTottarashatanAmastotram10"
+  },
+  {
+   "key": "33",
+   "count": 24,
+   "name": "ghaTikAchalahanumatstotram1"
+  },
+  {
+   "key": "38",
+   "count": 46,
+   "name": "ekamukhIhanumatavacha"
+  },
+  {
+   "key": "39",
+   "count": 27,
+   "name": "ekaadashamukha"
+  },
+  {
+   "key": "40",
+   "count": 5,
+   "name": "ekAdashamukhihanumatkavacham1"
+  },
+  {
+   "key": "41",
+   "count": 9,
+   "name": "ghaTikAchalahanumatstotram2"
+  },
+  {
+   "key": "43",
+   "count": 11,
+   "name": "nIlameghastuti"
+  },
+  {
+   "key": "44",
+   "count": 6,
+   "name": "panchamukhihanumatkavacham"
+  },
+  {
+   "key": "46",
+   "count": 10,
+   "name": "bhogApureshahanumatstotram"
+  },
+  {
+   "key": "47",
+   "count": 25,
+   "name": "mantrAtmakammArutistotram"
+  },
+  {
+   "key": "48",
+   "count": 58,
+   "name": "mArutistavaH"
+  },
+  {
+   "key": "49",
+   "count": 9,
+   "name": "mArutIstotram"
+  },
+  {
+   "key": "51",
+   "count": 77,
+   "name": "sundarakANDamchampUrAmAyaNa"
+  },
+  {
+   "key": "54",
+   "count": 31,
+   "name": "hanumatkalpatantrasAra"
+  },
+  {
+   "key": "56",
+   "count": 28,
+   "name": "hanumatkavacham"
+  },
+  {
+   "key": "58",
+   "count": 10,
+   "name": "hanumattANDavastotram"
+  },
+  {
+   "key": "60",
+   "count": 16,
+   "name": "hanumatprasAdastotram"
+  },
+  {
+   "key": "65",
+   "count": 6,
+   "name": "hanumatstava"
+  },
+  {
+   "key": "66",
+   "count": 8,
+   "name": "hanumatstotraMvyAsatIrtha"
+  },
+  {
+   "key": "67",
+   "count": 6,
+   "name": "vipraiHkRRitaM1hanumatstotram"
+  },
+  {
+   "key": "68",
+   "count": 24,
+   "name": "hanumatstotramvibhishanam"
+  },
+  {
+   "key": "69",
+   "count": 13,
+   "name": "hanumatstotramsvaramAlA"
+  },
+  {
+   "key": "71",
+   "count": 9,
+   "name": "hanumadgItam"
+  },
+  {
+   "key": "74",
+   "count": 10,
+   "name": "hanumadvratam"
+  },
+  {
+   "key": "75",
+   "count": 7,
+   "name": "hanunamaskaar"
+  },
+  {
+   "key": "78",
+   "count": 24,
+   "name": "hanumanmahAmantrastotram"
+  },
+  {
+   "key": "80",
+   "count": 9,
+   "name": "hanumatpanchachamara"
+  },
+  {
+   "key": "81",
+   "count": 4,
+   "name": "hanumatstuti"
+  },
+  {
+   "key": "82",
+   "count": 8,
+   "name": "hanUmatstotram1"
+  },
+  {
+   "key": "83",
+   "count": 9,
+   "name": "hanUmatstotram2"
+  },
+  {
+   "key": "84",
+   "count": 15,
+   "name": "hanUmatstotram3"
+  },
+  {
+   "key": "85",
+   "count": 12,
+   "name": "ApaduddhArakahanUmatstotram"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "sd-veda",
+ "title": "Veda",
+ "title_dev": "",
+ "group": "Veda",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 655,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 50,
+   "name": "vedastutibhAgavatam"
+  },
+  {
+   "key": "2",
+   "count": 224,
+   "name": "sasvara"
+  },
+  {
+   "key": "3",
+   "count": 224,
+   "name": "rudrAShTAdhyAyIshuklayajurvedIya"
+  },
+  {
+   "key": "5",
+   "count": 16,
+   "name": "mantrapushpa"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "mantrapushhpa"
+  },
+  {
+   "key": "9",
+   "count": 72,
+   "name": "rudram"
+  },
+  {
+   "key": "10",
+   "count": 48,
+   "name": "rudrapanchakam"
+  },
+  {
+   "key": "15",
+   "count": 9,
+   "name": "taitsamhita1"
+  },
+  {
+   "key": "19",
+   "count": 4,
+   "name": "shuklayajurvedIyasandhyA"
+  }
+ ]
+}

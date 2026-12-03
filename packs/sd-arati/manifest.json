@@ -1,0 +1,218 @@
+{
+ "id": "sd-arati",
+ "title": "Arati stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 343,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 5,
+   "name": "amba"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "AratIbhagavAnagangAdhara"
+  },
+  {
+   "key": "5",
+   "count": 11,
+   "name": "AratIbhagavAnamahAdeva"
+  },
+  {
+   "key": "10",
+   "count": 14,
+   "name": "ArAtrikamatharvavedaparishiShTa"
+  },
+  {
+   "key": "11",
+   "count": 5,
+   "name": "devaiHkRRitaMkArtikeyastotram"
+  },
+  {
+   "key": "12",
+   "count": 5,
+   "name": "giribhiHkRRitaMkArtikeyastotram"
+  },
+  {
+   "key": "13",
+   "count": 12,
+   "name": "kRRiShNakarpUrastotram"
+  },
+  {
+   "key": "15",
+   "count": 5,
+   "name": "gajAnanArAtrikA"
+  },
+  {
+   "key": "16",
+   "count": 5,
+   "name": "gurugItArAtrikA"
+  },
+  {
+   "key": "17",
+   "count": 8,
+   "name": "jayajagadIshaAratI"
+  },
+  {
+   "key": "19",
+   "count": 25,
+   "name": "tArAkarpUrastotram"
+  },
+  {
+   "key": "21",
+   "count": 5,
+   "name": "dattAtreyArAtrikA"
+  },
+  {
+   "key": "22",
+   "count": 5,
+   "name": "devInIrAjanam"
+  },
+  {
+   "key": "23",
+   "count": 4,
+   "name": "devyAArAtrikam"
+  },
+  {
+   "key": "24",
+   "count": 5,
+   "name": "devyArAtrikA"
+  },
+  {
+   "key": "25",
+   "count": 12,
+   "name": "narasiMhaAratImarAThI"
+  },
+  {
+   "key": "26",
+   "count": 5,
+   "name": "nRRisimhArAtrikam"
+  },
+  {
+   "key": "30",
+   "count": 4,
+   "name": "parashurAmArAtrikA"
+  },
+  {
+   "key": "31",
+   "count": 10,
+   "name": "bAlAnIrAjanam"
+  },
+  {
+   "key": "32",
+   "count": 7,
+   "name": "rAmachandrAyajanaka"
+  },
+  {
+   "key": "33",
+   "count": 5,
+   "name": "bhagavata"
+  },
+  {
+   "key": "34",
+   "count": 4,
+   "name": "yogeshvarIAratImarAThI1"
+  },
+  {
+   "key": "35",
+   "count": 5,
+   "name": "yogeshvarIAratImarAThI2"
+  },
+  {
+   "key": "36",
+   "count": 12,
+   "name": "rAmakRRiShNArAtrikam"
+  },
+  {
+   "key": "37",
+   "count": 5,
+   "name": "rAmArAtrikA"
+  },
+  {
+   "key": "39",
+   "count": 18,
+   "name": "lakShmInRRisiMhArAtrikA"
+  },
+  {
+   "key": "41",
+   "count": 8,
+   "name": "vishveshvaranIrAjanam"
+  },
+  {
+   "key": "42",
+   "count": 6,
+   "name": "viShNornIrAjanam"
+  },
+  {
+   "key": "44",
+   "count": 4,
+   "name": "shankarAchAryArAtrikA"
+  },
+  {
+   "key": "45",
+   "count": 4,
+   "name": "shayanArArtikAryA"
+  },
+  {
+   "key": "46",
+   "count": 9,
+   "name": "shivAratI"
+  },
+  {
+   "key": "47",
+   "count": 11,
+   "name": "shivakarpUrastotram"
+  },
+  {
+   "key": "48",
+   "count": 12,
+   "name": "shivanIrAjanastotram"
+  },
+  {
+   "key": "49",
+   "count": 11,
+   "name": "shivanIrAjana"
+  },
+  {
+   "key": "50",
+   "count": 16,
+   "name": "stotram"
+  },
+  {
+   "key": "52",
+   "count": 6,
+   "name": "saMsArataraNopAyArthashivArchanopadesham"
+  },
+  {
+   "key": "53",
+   "count": 16,
+   "name": "shrIsthaladevIAratI"
+  },
+  {
+   "key": "55",
+   "count": 8,
+   "name": "sanskrit8"
+  },
+  {
+   "key": "56",
+   "count": 8,
+   "name": "samartharAmadAsArAtrikA"
+  },
+  {
+   "key": "57",
+   "count": 14,
+   "name": "harinIrAjanastrotram"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "bodhicaryavatara",
+ "title": "Bodhicaryāvatāra",
+ "group": "Bauddha & Jaina",
+ "format": "dcs",
+ "title_dev": "बोधिचर्यावतार",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 913,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 36
+  },
+  {
+   "key": "2",
+   "count": 66
+  },
+  {
+   "key": "3",
+   "count": 33
+  },
+  {
+   "key": "4",
+   "count": 48
+  },
+  {
+   "key": "5",
+   "count": 109
+  },
+  {
+   "key": "6",
+   "count": 134
+  },
+  {
+   "key": "7",
+   "count": 75
+  },
+  {
+   "key": "8",
+   "count": 186
+  },
+  {
+   "key": "9",
+   "count": 168
+  },
+  {
+   "key": "10",
+   "count": 58
+  }
+ ],
+ "complete": true
+}

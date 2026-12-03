@@ -1,0 +1,58 @@
+{
+ "id": "sd-sarvabhaumabhattacharya",
+ "title": "Sarvabhaumabhattacharya stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 94,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "advaitAShTakam2"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "advaitAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "gaurAngAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "shachItanayAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "shachIsutAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 22,
+   "name": "gaurAngAShTottarashatanAmastotram"
+  },
+  {
+   "key": "7",
+   "count": 27,
+   "name": "nityAnandAShTottarashatanAmastotram"
+  },
+  {
+   "key": "10",
+   "count": 4,
+   "name": "nityAnandadvAdashanAmastotram"
+  }
+ ]
+}

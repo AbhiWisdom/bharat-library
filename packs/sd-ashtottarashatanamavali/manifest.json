@@ -1,0 +1,53 @@
+{
+ "id": "sd-ashtottarashatanamavali",
+ "title": "Ashtottarashatanamavali stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 157,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "49",
+   "count": 15,
+   "name": "gurvaShTottarashatanAmAvalistotramgItAsAra"
+  },
+  {
+   "key": "58",
+   "count": 15,
+   "name": "chidambareshvarIchidambareshvarasammelanAShTottarashatanAma"
+  },
+  {
+   "key": "61",
+   "count": 16,
+   "name": "jayendra108"
+  },
+  {
+   "key": "88",
+   "count": 1,
+   "name": "bagalAShTottarashatanAmAvaliH3"
+  },
+  {
+   "key": "171",
+   "count": 1,
+   "name": "shivanirvANastotram"
+  },
+  {
+   "key": "190",
+   "count": 1,
+   "name": "shoNAchalashivanAmAvalI"
+  },
+  {
+   "key": "198",
+   "count": 108,
+   "name": "siddhalingAShTottarashatamAlA"
+  }
+ ]
+}

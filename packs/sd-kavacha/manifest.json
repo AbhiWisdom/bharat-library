@@ -1,0 +1,793 @@
+{
+ "id": "sd-kavacha",
+ "title": "Kavachas",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 4116,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 8,
+   "name": "anaghAkavachAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 82,
+   "name": "aShTakavachAnishivaproktAni"
+  },
+  {
+   "key": "4",
+   "count": 28,
+   "name": "nArAyaNaproktaMgaNeshakavacham"
+  },
+  {
+   "key": "5",
+   "count": 20,
+   "name": "mohinIkavacham"
+  },
+  {
+   "key": "6",
+   "count": 22,
+   "name": "gangAkavacham"
+  },
+  {
+   "key": "9",
+   "count": 21,
+   "name": "nArAyaNaproktaMdurgatinAshinIkavacham"
+  },
+  {
+   "key": "10",
+   "count": 16,
+   "name": "bANeshvarakavachaBVP"
+  },
+  {
+   "key": "12",
+   "count": 27,
+   "name": "yoganidroktakavachanyAsaH"
+  },
+  {
+   "key": "13",
+   "count": 40,
+   "name": "brahmANDavijayashivakavachamBVP"
+  },
+  {
+   "key": "14",
+   "count": 19,
+   "name": "saMsAramohanagaNeshakavacham"
+  },
+  {
+   "key": "15",
+   "count": 137,
+   "name": "kArtavIryakavachakathanam"
+  },
+  {
+   "key": "16",
+   "count": 13,
+   "name": "shriikamalaakavach"
+  },
+  {
+   "key": "17",
+   "count": 30,
+   "name": "kaalikaakavach"
+  },
+  {
+   "key": "18",
+   "count": 12,
+   "name": "kAlikAkavacham2"
+  },
+  {
+   "key": "19",
+   "count": 36,
+   "name": "kAlikAkavacham3"
+  },
+  {
+   "key": "20",
+   "count": 9,
+   "name": "vajrapanjarAkhyakAlIkavacham"
+  },
+  {
+   "key": "22",
+   "count": 28,
+   "name": "kAlIkavachamvairinAshanam"
+  },
+  {
+   "key": "23",
+   "count": 15,
+   "name": "kAlIkavacham"
+  },
+  {
+   "key": "24",
+   "count": 33,
+   "name": "chhinnamastaakavach"
+  },
+  {
+   "key": "25",
+   "count": 59,
+   "name": "taaraakavach"
+  },
+  {
+   "key": "26",
+   "count": 15,
+   "name": "tArApratyangirA"
+  },
+  {
+   "key": "28",
+   "count": 43,
+   "name": "tripurAkavachamshivaproktaM"
+  },
+  {
+   "key": "29",
+   "count": 63,
+   "name": "trailokyamohanakaaliikavacham"
+  },
+  {
+   "key": "30",
+   "count": 14,
+   "name": "dashamahAvidyAkavacham"
+  },
+  {
+   "key": "31",
+   "count": 10,
+   "name": "dhUmAvatIkavacham"
+  },
+  {
+   "key": "32",
+   "count": 23,
+   "name": "dhUmAvatIkavacham2"
+  },
+  {
+   "key": "33",
+   "count": 20,
+   "name": "nityAkavachamtantrarAja"
+  },
+  {
+   "key": "34",
+   "count": 32,
+   "name": "parayonIkavacham"
+  },
+  {
+   "key": "36",
+   "count": 53,
+   "name": "parAshaktikavacham"
+  },
+  {
+   "key": "37",
+   "count": 1,
+   "name": "bagalAmukhIkavacham"
+  },
+  {
+   "key": "38",
+   "count": 42,
+   "name": "bagalAmukhIkavacham2"
+  },
+  {
+   "key": "39",
+   "count": 24,
+   "name": "bagalAmukhIkavacham3"
+  },
+  {
+   "key": "40",
+   "count": 14,
+   "name": "bagalAmukhIvarNakavach"
+  },
+  {
+   "key": "41",
+   "count": 11,
+   "name": "bagalAmukhIshatruvinAshakakavacham"
+  },
+  {
+   "key": "42",
+   "count": 9,
+   "name": "bAlAkavacham1"
+  },
+  {
+   "key": "43",
+   "count": 20,
+   "name": "bAlAkavacham2"
+  },
+  {
+   "key": "44",
+   "count": 15,
+   "name": "bAlAkavacham3"
+  },
+  {
+   "key": "45",
+   "count": 11,
+   "name": "bAlAduHsvapnanAshakakavacham4"
+  },
+  {
+   "key": "46",
+   "count": 51,
+   "name": "bAlAtrailokyavijayakavacham"
+  },
+  {
+   "key": "47",
+   "count": 62,
+   "name": "brahmalekhinIkavacham"
+  },
+  {
+   "key": "48",
+   "count": 39,
+   "name": "bhadrakAlIkavacham2"
+  },
+  {
+   "key": "49",
+   "count": 30,
+   "name": "bhuvaneshvariikavacham"
+  },
+  {
+   "key": "50",
+   "count": 30,
+   "name": "bhuvaneshvarItrailokyamohanakavacham"
+  },
+  {
+   "key": "51",
+   "count": 30,
+   "name": "bhairaviikavacham"
+  },
+  {
+   "key": "52",
+   "count": 51,
+   "name": "bhairavIkavacham"
+  },
+  {
+   "key": "53",
+   "count": 30,
+   "name": "mahAvidyAkavacham2"
+  },
+  {
+   "key": "54",
+   "count": 8,
+   "name": "mahAvidyAkavacham"
+  },
+  {
+   "key": "55",
+   "count": 79,
+   "name": "mahAvidyAvaiShNavIkavachastotram"
+  },
+  {
+   "key": "56",
+   "count": 25,
+   "name": "mAtanginIkavacham"
+  },
+  {
+   "key": "57",
+   "count": 18,
+   "name": "mAtangIkavacha"
+  },
+  {
+   "key": "58",
+   "count": 19,
+   "name": "sumukhiikavacham"
+  },
+  {
+   "key": "60",
+   "count": 17,
+   "name": "shriividyaakavach"
+  },
+  {
+   "key": "61",
+   "count": 17,
+   "name": "ShoDashIkavacham"
+  },
+  {
+   "key": "63",
+   "count": 81,
+   "name": "alternate"
+  },
+  {
+   "key": "64",
+   "count": 27,
+   "name": "akkalakoTasvAmIkavacha"
+  },
+  {
+   "key": "65",
+   "count": 43,
+   "name": "AshugaruDakavacham"
+  },
+  {
+   "key": "66",
+   "count": 10,
+   "name": "garuDakavacham"
+  },
+  {
+   "key": "67",
+   "count": 25,
+   "name": "gurukavacham"
+  },
+  {
+   "key": "68",
+   "count": 14,
+   "name": "gurukavachaMkankAlamAlinItantra"
+  },
+  {
+   "key": "69",
+   "count": 5,
+   "name": "nAgarAjakavacham"
+  },
+  {
+   "key": "70",
+   "count": 10,
+   "name": "nikhileshvarAnandakavacham"
+  },
+  {
+   "key": "71",
+   "count": 12,
+   "name": "balarAmakavacha"
+  },
+  {
+   "key": "72",
+   "count": 9,
+   "name": "brahmakavacham"
+  },
+  {
+   "key": "74",
+   "count": 51,
+   "name": "rAghavendrakavacham"
+  },
+  {
+   "key": "75",
+   "count": 28,
+   "name": "rAghavendrabandhamochanakavacham"
+  },
+  {
+   "key": "76",
+   "count": 26,
+   "name": "vishvakarmAkavacham"
+  },
+  {
+   "key": "77",
+   "count": 24,
+   "name": "lomashaproktaMshrIsvAmikavacham"
+  },
+  {
+   "key": "78",
+   "count": 8,
+   "name": "vIraughagurukavacham"
+  },
+  {
+   "key": "79",
+   "count": 37,
+   "name": "sundararAjakavachastotram"
+  },
+  {
+   "key": "80",
+   "count": 48,
+   "name": "strIgurustutikavachagItA"
+  },
+  {
+   "key": "81",
+   "count": 61,
+   "name": "uchChiShTagaNeshakavacham"
+  },
+  {
+   "key": "82",
+   "count": 37,
+   "name": "ekAkSharagaNapatikavacham"
+  },
+  {
+   "key": "83",
+   "count": 25,
+   "name": "gaNeshakavachaMmudgalakRRitam"
+  },
+  {
+   "key": "84",
+   "count": 27,
+   "name": "ganeshakavach"
+  },
+  {
+   "key": "86",
+   "count": 24,
+   "name": "gaNapatitrailokyamohanakavacham"
+  },
+  {
+   "key": "87",
+   "count": 42,
+   "name": "mahAgaNapatikavacham"
+  },
+  {
+   "key": "88",
+   "count": 22,
+   "name": "varadagaNeshakavacham"
+  },
+  {
+   "key": "89",
+   "count": 22,
+   "name": "shAradeshakavacham"
+  },
+  {
+   "key": "90",
+   "count": 14,
+   "name": "haridrAgaNeshakavach"
+  },
+  {
+   "key": "91",
+   "count": 29,
+   "name": "vaiShNavakavachastotramgaruDapurANa"
+  },
+  {
+   "key": "93",
+   "count": 1,
+   "name": "anAhateshvarasammohanakavacham"
+  },
+  {
+   "key": "94",
+   "count": 41,
+   "name": "indrAkShIkavacham"
+  },
+  {
+   "key": "95",
+   "count": 13,
+   "name": "viShNunAparashurAmAyaproktaMkavacham"
+  },
+  {
+   "key": "96",
+   "count": 55,
+   "name": "kAmeshvarakavacham"
+  },
+  {
+   "key": "97",
+   "count": 56,
+   "name": "krishnakavacham"
+  },
+  {
+   "key": "98",
+   "count": 1,
+   "name": "kRRiShNastavanakavacham"
+  },
+  {
+   "key": "99",
+   "count": 14,
+   "name": "kedArakavacham"
+  },
+  {
+   "key": "100",
+   "count": 44,
+   "name": "gangAkavacham2"
+  },
+  {
+   "key": "101",
+   "count": 7,
+   "name": "gangAkavacham4"
+  },
+  {
+   "key": "102",
+   "count": 16,
+   "name": "gangAsAmrAjyakavacham"
+  },
+  {
+   "key": "103",
+   "count": 16,
+   "name": "gopAlakavacham"
+  },
+  {
+   "key": "104",
+   "count": 15,
+   "name": "gopaalaakshayakavacha"
+  },
+  {
+   "key": "105",
+   "count": 7,
+   "name": "jagannAthakavacham"
+  },
+  {
+   "key": "106",
+   "count": 16,
+   "name": "turajAbhavAnIkavacham"
+  },
+  {
+   "key": "107",
+   "count": 39,
+   "name": "trailokyamohanashrIrAmakavacham"
+  },
+  {
+   "key": "109",
+   "count": 40,
+   "name": "dakShiNakAlikAkavacham1"
+  },
+  {
+   "key": "110",
+   "count": 50,
+   "name": "dakShiNakAlikAkavacham2"
+  },
+  {
+   "key": "111",
+   "count": 15,
+   "name": "dakShiNakAlikAkavacham3"
+  },
+  {
+   "key": "112",
+   "count": 16,
+   "name": "dakShiNakAlikAyAHsarvasiddhidaMkavacham"
+  },
+  {
+   "key": "114",
+   "count": 36,
+   "name": "padmAvatIkavacham"
+  },
+  {
+   "key": "115",
+   "count": 1,
+   "name": "paranAthakavacham"
+  },
+  {
+   "key": "116",
+   "count": 14,
+   "name": "paramakRRiShNakavacham"
+  },
+  {
+   "key": "117",
+   "count": 35,
+   "name": "puruShottamakavacham"
+  },
+  {
+   "key": "118",
+   "count": 22,
+   "name": "pratyangirAkavacham"
+  },
+  {
+   "key": "119",
+   "count": 21,
+   "name": "baTukabhairavakavacham"
+  },
+  {
+   "key": "120",
+   "count": 10,
+   "name": "baTukabhairavakavachaM"
+  },
+  {
+   "key": "121",
+   "count": 22,
+   "name": "baTukabhairavakavacham2"
+  },
+  {
+   "key": "122",
+   "count": 6,
+   "name": "aishvaryadAyakaMbaTukabhairavakavacham"
+  },
+  {
+   "key": "123",
+   "count": 34,
+   "name": "baTukabhairavabrahmakavacham"
+  },
+  {
+   "key": "125",
+   "count": 11,
+   "name": "lomashamuniproktaMbAlakRRiShNakavacham"
+  },
+  {
+   "key": "126",
+   "count": 10,
+   "name": "mallArIkavacham"
+  },
+  {
+   "key": "127",
+   "count": 26,
+   "name": "mahAkAlakavacham"
+  },
+  {
+   "key": "128",
+   "count": 31,
+   "name": "mahAkAlabhairavakavacham2"
+  },
+  {
+   "key": "129",
+   "count": 31,
+   "name": "mahAkAlabhairavakavacham"
+  },
+  {
+   "key": "130",
+   "count": 26,
+   "name": "mahaamRikavacha"
+  },
+  {
+   "key": "132",
+   "count": 13,
+   "name": "mahiShamardinIkavacham2"
+  },
+  {
+   "key": "133",
+   "count": 34,
+   "name": "mAheshvarakavacham"
+  },
+  {
+   "key": "135",
+   "count": 19,
+   "name": "mRRityurakShAkArakakavacham"
+  },
+  {
+   "key": "136",
+   "count": 14,
+   "name": "mohanakavacham"
+  },
+  {
+   "key": "137",
+   "count": 14,
+   "name": "yamunAkavachaMgargasamhitA"
+  },
+  {
+   "key": "138",
+   "count": 22,
+   "name": "yogeshvarIkavacham"
+  },
+  {
+   "key": "139",
+   "count": 14,
+   "name": "yonikavacham"
+  },
+  {
+   "key": "140",
+   "count": 23,
+   "name": "rAdhAgopAlakavacham"
+  },
+  {
+   "key": "141",
+   "count": 15,
+   "name": "shrIrAmadurgastotram"
+  },
+  {
+   "key": "142",
+   "count": 6,
+   "name": "shrIrAmadurgastotram2"
+  },
+  {
+   "key": "143",
+   "count": 39,
+   "name": "rAjnIkavacham"
+  },
+  {
+   "key": "144",
+   "count": 21,
+   "name": "rukmiNIkavacham"
+  },
+  {
+   "key": "145",
+   "count": 12,
+   "name": "rudrakavacham2"
+  },
+  {
+   "key": "146",
+   "count": 17,
+   "name": "rudrakavach"
+  },
+  {
+   "key": "147",
+   "count": 15,
+   "name": "rudrachaNDIkavacham"
+  },
+  {
+   "key": "148",
+   "count": 65,
+   "name": "rudrachaNDItrailokyamaMgalakavacham"
+  },
+  {
+   "key": "149",
+   "count": 7,
+   "name": "vaMshalAbhAkhyakavacham"
+  },
+  {
+   "key": "150",
+   "count": 11,
+   "name": "vashyavArAhIstotram"
+  },
+  {
+   "key": "151",
+   "count": 24,
+   "name": "vAmadevakavacham"
+  },
+  {
+   "key": "152",
+   "count": 14,
+   "name": "vArAhIkavacham"
+  },
+  {
+   "key": "153",
+   "count": 14,
+   "name": "viThThalakavacham"
+  },
+  {
+   "key": "155",
+   "count": 13,
+   "name": "vIrabhadrakavacham"
+  },
+  {
+   "key": "156",
+   "count": 21,
+   "name": "vyADeshvarakRRipAkavacham"
+  },
+  {
+   "key": "158",
+   "count": 18,
+   "name": "shatrumardanamShaTkarmaNAMkavacham"
+  },
+  {
+   "key": "159",
+   "count": 117,
+   "name": "sharabheshvarakavacham"
+  },
+  {
+   "key": "162",
+   "count": 27,
+   "name": "RRiShidadhIchiproktaMshivakavacham"
+  },
+  {
+   "key": "163",
+   "count": 19,
+   "name": "sarvarakShAkarakavacham"
+  },
+  {
+   "key": "164",
+   "count": 38,
+   "name": "shItalAkavacham"
+  },
+  {
+   "key": "165",
+   "count": 38,
+   "name": "shUlinIkavacham"
+  },
+  {
+   "key": "166",
+   "count": 16,
+   "name": "kRRiShNakavacham"
+  },
+  {
+   "key": "167",
+   "count": 135,
+   "name": "kRRiShNakavacham2"
+  },
+  {
+   "key": "168",
+   "count": 9,
+   "name": "kRiShNarakShAkavachamgargasamhitA"
+  },
+  {
+   "key": "169",
+   "count": 9,
+   "name": "shrIrAmasarvasvastotram"
+  },
+  {
+   "key": "170",
+   "count": 5,
+   "name": "sangrAmavijayavidyA"
+  },
+  {
+   "key": "171",
+   "count": 1,
+   "name": "sadAshivakavacham"
+  },
+  {
+   "key": "172",
+   "count": 21,
+   "name": "sadAshivakavachastotram"
+  },
+  {
+   "key": "173",
+   "count": 15,
+   "name": "sudarshanakavacha"
+  },
+  {
+   "key": "175",
+   "count": 23,
+   "name": "sudarshanakavacham5"
+  },
+  {
+   "key": "176",
+   "count": 20,
+   "name": "hayagrIvakavacham2"
+  },
+  {
+   "key": "177",
+   "count": 18,
+   "name": "hayagrIvakavacham"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "id": "sd-shataka",
+ "title": "Shataka stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 4128,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 111,
+   "name": "bhaktishatakam"
+  },
+  {
+   "key": "2",
+   "count": 101,
+   "name": "lokeshvarashatakam"
+  },
+  {
+   "key": "3",
+   "count": 101,
+   "name": "divyamangalAdhyAnam"
+  },
+  {
+   "key": "4",
+   "count": 101,
+   "name": "ghaTikAdrinAthashatakam"
+  },
+  {
+   "key": "6",
+   "count": 115,
+   "name": "shatashlokInRRisiMhadhyAnam"
+  },
+  {
+   "key": "7",
+   "count": 103,
+   "name": "nRRisiMhashatakam"
+  },
+  {
+   "key": "8",
+   "count": 120,
+   "name": "gurustutishatakam"
+  },
+  {
+   "key": "9",
+   "count": 100,
+   "name": "yatipatiShaNNavatiH"
+  },
+  {
+   "key": "10",
+   "count": 100,
+   "name": "rAmakRRiShNasuprabhAtam3"
+  },
+  {
+   "key": "12",
+   "count": 100,
+   "name": "sushlokachaitanyashatakam"
+  },
+  {
+   "key": "17",
+   "count": 126,
+   "name": "gopAlashatakam"
+  },
+  {
+   "key": "19",
+   "count": 106,
+   "name": "lakShmIshatakam"
+  },
+  {
+   "key": "21",
+   "count": 102,
+   "name": "upadeshashatakam"
+  },
+  {
+   "key": "22",
+   "count": 110,
+   "name": "niiti"
+  },
+  {
+   "key": "23",
+   "count": 101,
+   "name": "bhAratashatakam"
+  },
+  {
+   "key": "25",
+   "count": 39,
+   "name": "vijnAnashatakamPathakSequence"
+  },
+  {
+   "key": "26",
+   "count": 100,
+   "name": "vairagya"
+  },
+  {
+   "key": "27",
+   "count": 101,
+   "name": "vairagya_mean"
+  },
+  {
+   "key": "29",
+   "count": 110,
+   "name": "rAghavendramangalamAlA"
+  },
+  {
+   "key": "30",
+   "count": 101,
+   "name": "mahAkAlashanimRityunjayastotra"
+  },
+  {
+   "key": "32",
+   "count": 101,
+   "name": "sUryashataka"
+  },
+  {
+   "key": "34",
+   "count": 111,
+   "name": "prabodharatnamAlAkubAchArya"
+  },
+  {
+   "key": "35",
+   "count": 109,
+   "name": "shrIrAmAnandavedAntasAraHsAketanivAsAchArya"
+  },
+  {
+   "key": "36",
+   "count": 100,
+   "name": "shAradAshatashlokIstavaH"
+  },
+  {
+   "key": "38",
+   "count": 101,
+   "name": "AryAshatakam"
+  },
+  {
+   "key": "41",
+   "count": 112,
+   "name": "shivarAmakRRiShNasudhIkRRitaMjalakaNTheshvarashatakam"
+  },
+  {
+   "key": "42",
+   "count": 50,
+   "name": "turagashatakam"
+  },
+  {
+   "key": "43",
+   "count": 102,
+   "name": "devIgItishatakam"
+  },
+  {
+   "key": "44",
+   "count": 104,
+   "name": "devIshatakam"
+  },
+  {
+   "key": "46",
+   "count": 101,
+   "name": "niroShThyamindirAshatakam"
+  },
+  {
+   "key": "48",
+   "count": 99,
+   "name": "padmanAbhashatakam"
+  },
+  {
+   "key": "49",
+   "count": 101,
+   "name": "brihadamba100"
+  },
+  {
+   "key": "51",
+   "count": 106,
+   "name": "bhadrAdrirAmashatakam"
+  },
+  {
+   "key": "53",
+   "count": 107,
+   "name": "raghunAthashatakam"
+  },
+  {
+   "key": "56",
+   "count": 113,
+   "name": "rAmashatakam"
+  },
+  {
+   "key": "58",
+   "count": 101,
+   "name": "vyAghrAlayeshashatakam"
+  },
+  {
+   "key": "60",
+   "count": 102,
+   "name": "shivashatakam2"
+  },
+  {
+   "key": "61",
+   "count": 101,
+   "name": "shivashatakamrAmapANivAda"
+  },
+  {
+   "key": "62",
+   "count": 105,
+   "name": "shivashatakam4"
+  },
+  {
+   "key": "63",
+   "count": 101,
+   "name": "hariharastotram"
+  },
+  {
+   "key": "64",
+   "count": 53,
+   "name": "kShamAstotram"
+  }
+ ]
+}

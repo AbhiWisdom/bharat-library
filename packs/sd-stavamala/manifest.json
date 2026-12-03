@@ -1,0 +1,68 @@
+{
+ "id": "sd-stavamala",
+ "title": "Stavamala stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 89,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "kunjavihAryaShTakam1"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "kunjavihAryaShTakam2"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "kRRiShNanAmAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "keshavAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "gAndharvAsa.nprArthanAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "govardhanAShTakam1"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "govardhanAShTakam2"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "chaitanyAShTakam1"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "chaitanyAShTakam2"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "chaitanyAShTakam3"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "id": "sd-virashaiva",
+ "title": "Virashaiva",
+ "title_dev": "",
+ "group": "Tantra & Agama",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 459,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 10,
+   "name": "vivAhamangalAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "shilAdakRRiteshvarastutiH"
+  },
+  {
+   "key": "3",
+   "count": 19,
+   "name": "Marathi"
+  },
+  {
+   "key": "6",
+   "count": 26,
+   "name": "vIramAheshvarAchAramangalAcharaNam"
+  },
+  {
+   "key": "8",
+   "count": 11,
+   "name": "dhUpalakShaNatanmAhAtmyam"
+  },
+  {
+   "key": "9",
+   "count": 57,
+   "name": "panchAkSharImAhAtmyam"
+  },
+  {
+   "key": "10",
+   "count": 45,
+   "name": "stotram"
+  },
+  {
+   "key": "12",
+   "count": 17,
+   "name": "nArAyaNakRRitamaheshastavanam"
+  },
+  {
+   "key": "13",
+   "count": 25,
+   "name": "mRRityuvijayastotram"
+  },
+  {
+   "key": "14",
+   "count": 17,
+   "name": "sharabhaprArthanA"
+  },
+  {
+   "key": "15",
+   "count": 30,
+   "name": "yamakRRitashivamahimAvarNanam"
+  },
+  {
+   "key": "16",
+   "count": 16,
+   "name": "kRRiShNakRRitashivastutiH"
+  },
+  {
+   "key": "17",
+   "count": 14,
+   "name": "chaturmukhakRRiteshvarastutiH"
+  },
+  {
+   "key": "18",
+   "count": 19,
+   "name": "dAruvanamunijanakRRitashivastutiH"
+  },
+  {
+   "key": "19",
+   "count": 22,
+   "name": "devakRRitashivastutiH"
+  },
+  {
+   "key": "20",
+   "count": 12,
+   "name": "pArvatIkRRitAshivastutiH"
+  },
+  {
+   "key": "21",
+   "count": 45,
+   "name": "tripuradahanAnantaraMbrahmakRRitashivastutiH"
+  },
+  {
+   "key": "22",
+   "count": 10,
+   "name": "brahmAviShNukRRitashivastutiH"
+  },
+  {
+   "key": "23",
+   "count": 12,
+   "name": "vidhikRRitashivastutiH"
+  },
+  {
+   "key": "24",
+   "count": 36,
+   "name": "viShNukRRitashivastutiH"
+  },
+  {
+   "key": "25",
+   "count": 7,
+   "name": "satyalakShaNam"
+  }
+ ]
+}

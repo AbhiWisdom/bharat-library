@@ -1,0 +1,423 @@
+{
+ "id": "sd-dashamahavidya",
+ "title": "Dashamahavidya",
+ "title_dev": "",
+ "group": "Tantra & Agama",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1498,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "jayamadhurAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 18,
+   "name": "tArAstotram"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "tripurArNavoktavargAntastotram"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "devakAlyaShTakam"
+  },
+  {
+   "key": "5",
+   "count": 13,
+   "name": "dhUmAvatIstotram"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "bAlAmbikAShTakam2"
+  },
+  {
+   "key": "7",
+   "count": 11,
+   "name": "bAlAmbikAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 16,
+   "name": "bhadrakAlIstutiH"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "bhadrakAlyaShTakam"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "bhadrakAlyaShTakam2"
+  },
+  {
+   "key": "11",
+   "count": 13,
+   "name": "shrIbhuvaneshvaryaShTakam"
+  },
+  {
+   "key": "12",
+   "count": 8,
+   "name": "manobhIShTastotram"
+  },
+  {
+   "key": "13",
+   "count": 10,
+   "name": "mAryaShTakam"
+  },
+  {
+   "key": "14",
+   "count": 8,
+   "name": "rAjarAjeshvaryaShTakam"
+  },
+  {
+   "key": "15",
+   "count": 8,
+   "name": "shrIvallIbhuvaneshvaryaShTakam"
+  },
+  {
+   "key": "16",
+   "count": 8,
+   "name": "kAlIstotramparashurAmakRitam"
+  },
+  {
+   "key": "17",
+   "count": 20,
+   "name": "AdyA"
+  },
+  {
+   "key": "18",
+   "count": 12,
+   "name": "kamalAtmikAkhaDgamAlAstotram"
+  },
+  {
+   "key": "21",
+   "count": 90,
+   "name": "kamalAstotra2"
+  },
+  {
+   "key": "22",
+   "count": 24,
+   "name": "kAmakalAkAliistotram"
+  },
+  {
+   "key": "23",
+   "count": 9,
+   "name": "kAlikAstotram"
+  },
+  {
+   "key": "24",
+   "count": 9,
+   "name": "menayAkRRitaMkAlikAstotram"
+  },
+  {
+   "key": "26",
+   "count": 22,
+   "name": "karpuuraadi"
+  },
+  {
+   "key": "27",
+   "count": 9,
+   "name": "kAlItANDavastotram"
+  },
+  {
+   "key": "29",
+   "count": 30,
+   "name": "kAlIshAntistotram"
+  },
+  {
+   "key": "30",
+   "count": 7,
+   "name": "kAlIstutiHdakShaproktA2"
+  },
+  {
+   "key": "32",
+   "count": 6,
+   "name": "kAlIstutiHbrahmaproktA2"
+  },
+  {
+   "key": "33",
+   "count": 36,
+   "name": "kAlIstutiHbrahmaproktA"
+  },
+  {
+   "key": "34",
+   "count": 17,
+   "name": "kAlIkShamAparAdhastotram"
+  },
+  {
+   "key": "36",
+   "count": 33,
+   "name": "guhyakAlIkavachamvishvamangala"
+  },
+  {
+   "key": "37",
+   "count": 5,
+   "name": "chakrarAjastotra"
+  },
+  {
+   "key": "39",
+   "count": 70,
+   "name": "tripurasundarImAnasapUjanastotram"
+  },
+  {
+   "key": "40",
+   "count": 10,
+   "name": "tripurasundarIstotram"
+  },
+  {
+   "key": "41",
+   "count": 17,
+   "name": "tripurasundarIaparAdhakShamApaNastotram"
+  },
+  {
+   "key": "42",
+   "count": 10,
+   "name": "dashamahAvidyAstutiH"
+  },
+  {
+   "key": "43",
+   "count": 20,
+   "name": "dashamahAvidyAstotra"
+  },
+  {
+   "key": "45",
+   "count": 5,
+   "name": "kAlikAshrutisudhA"
+  },
+  {
+   "key": "46",
+   "count": 14,
+   "name": "nIlasarasvatIstotra"
+  },
+  {
+   "key": "47",
+   "count": 15,
+   "name": "bagalAmukhIstotram"
+  },
+  {
+   "key": "48",
+   "count": 16,
+   "name": "bAlAkarpUrastotram"
+  },
+  {
+   "key": "52",
+   "count": 6,
+   "name": "bAlAtripurasundarIstotram"
+  },
+  {
+   "key": "53",
+   "count": 1,
+   "name": "bAlAtrishatAkSharI"
+  },
+  {
+   "key": "54",
+   "count": 1,
+   "name": "bAlAdalam"
+  },
+  {
+   "key": "55",
+   "count": 6,
+   "name": "bAlAdevIprArthanA"
+  },
+  {
+   "key": "57",
+   "count": 11,
+   "name": "bAlApanchAngam"
+  },
+  {
+   "key": "58",
+   "count": 57,
+   "name": "bAlApaTalam"
+  },
+  {
+   "key": "60",
+   "count": 12,
+   "name": "bAlAmuktAvalIstotram"
+  },
+  {
+   "key": "62",
+   "count": 13,
+   "name": "vAnChAdAtrIstotram"
+  },
+  {
+   "key": "63",
+   "count": 16,
+   "name": "bAlAshAntistotram"
+  },
+  {
+   "key": "64",
+   "count": 8,
+   "name": "bAlAsaparyApaddhatiH"
+  },
+  {
+   "key": "65",
+   "count": 1,
+   "name": "bAlAsahasrAkSharIstotram"
+  },
+  {
+   "key": "66",
+   "count": 1,
+   "name": "bAlAstotram1"
+  },
+  {
+   "key": "67",
+   "count": 8,
+   "name": "bAlAstotram2"
+  },
+  {
+   "key": "68",
+   "count": 6,
+   "name": "bAlAstotram3"
+  },
+  {
+   "key": "69",
+   "count": 11,
+   "name": "bAlAstotram4"
+  },
+  {
+   "key": "70",
+   "count": 4,
+   "name": "bAlAstotram5"
+  },
+  {
+   "key": "72",
+   "count": 8,
+   "name": "bAlAstotram7"
+  },
+  {
+   "key": "73",
+   "count": 13,
+   "name": "dashavidyAmayIbAlAstotram"
+  },
+  {
+   "key": "74",
+   "count": 4,
+   "name": "bAlAsvarUpam"
+  },
+  {
+   "key": "78",
+   "count": 9,
+   "name": "brahmalekhinIsvarUpavarNanastotram"
+  },
+  {
+   "key": "79",
+   "count": 12,
+   "name": "bhuvaneshvarIkavacham2mAyAtantra"
+  },
+  {
+   "key": "80",
+   "count": 51,
+   "name": "bhuvaneshvarIstotram"
+  },
+  {
+   "key": "81",
+   "count": 46,
+   "name": "bhuvaneshvarIstotramvedagarbhaM"
+  },
+  {
+   "key": "82",
+   "count": 23,
+   "name": "bhuvaneshvarIstotram3"
+  },
+  {
+   "key": "83",
+   "count": 114,
+   "name": "mahAshaktinyAsaH"
+  },
+  {
+   "key": "84",
+   "count": 28,
+   "name": "mahA16ratna"
+  },
+  {
+   "key": "85",
+   "count": 58,
+   "name": "mAtangIstutI"
+  },
+  {
+   "key": "86",
+   "count": 18,
+   "name": "mAtangIstutiH"
+  },
+  {
+   "key": "87",
+   "count": 30,
+   "name": "mAtangIstotrapuShpAnjalI"
+  },
+  {
+   "key": "88",
+   "count": 13,
+   "name": "mAtangIstotram"
+  },
+  {
+   "key": "89",
+   "count": 9,
+   "name": "mAtangIstotram2"
+  },
+  {
+   "key": "90",
+   "count": 10,
+   "name": "mAtangIstotram3"
+  },
+  {
+   "key": "91",
+   "count": 95,
+   "name": "mAtangIstotram4"
+  },
+  {
+   "key": "92",
+   "count": 7,
+   "name": "mAtangIstotram5"
+  },
+  {
+   "key": "93",
+   "count": 18,
+   "name": "rAjarAjeshvarIasatvatIstotram"
+  },
+  {
+   "key": "94",
+   "count": 13,
+   "name": "rAjarAjeshvarIchUrNikA"
+  },
+  {
+   "key": "95",
+   "count": 10,
+   "name": "mAtRRibhaktistutiH"
+  },
+  {
+   "key": "96",
+   "count": 27,
+   "name": "lekhinIstotram"
+  },
+  {
+   "key": "97",
+   "count": 11,
+   "name": "shAntiprArthanA"
+  },
+  {
+   "key": "98",
+   "count": 24,
+   "name": "sudhAdhArAkAlIstotram"
+  },
+  {
+   "key": "99",
+   "count": 13,
+   "name": "jnAnakalikAstotramtripurArahasya"
+  }
+ ]
+}

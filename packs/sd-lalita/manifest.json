@@ -1,0 +1,138 @@
+{
+ "id": "sd-lalita",
+ "title": "Lalita stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1662,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 33,
+   "name": "lalitAmbikAdivyAShTottarashatanAmastotram"
+  },
+  {
+   "key": "3",
+   "count": 28,
+   "name": "lalitaa108"
+  },
+  {
+   "key": "4",
+   "count": 16,
+   "name": "lalitAmbikAdivyAShTottarashatanAmAvalI"
+  },
+  {
+   "key": "8",
+   "count": 197,
+   "name": "lalitAsahasranAmastotrashiva"
+  },
+  {
+   "key": "9",
+   "count": 8,
+   "name": "dasharatharAjakRRitaMlalitAdevIstotram"
+  },
+  {
+   "key": "10",
+   "count": 30,
+   "name": "devaiHkRRitaMlalitAdevIstotram"
+  },
+  {
+   "key": "11",
+   "count": 22,
+   "name": "brahmAdibhiHkRRitaMshrIlalitAdevIstotram"
+  },
+  {
+   "key": "12",
+   "count": 6,
+   "name": "hayagrIvaproktaMshrIlalitAdevIstotram"
+  },
+  {
+   "key": "13",
+   "count": 4,
+   "name": "hayagrIvaproktaMlalitAdevyAHdvAdashanAmastotram"
+  },
+  {
+   "key": "14",
+   "count": 182,
+   "name": "lalita"
+  },
+  {
+   "key": "15",
+   "count": 36,
+   "name": "lalitAstavarAjabrahmANDa"
+  },
+  {
+   "key": "18",
+   "count": 13,
+   "name": "lalitAdevIstotram"
+  },
+  {
+   "key": "19",
+   "count": 179,
+   "name": "lalitAsahasranAmastotramnAradapurANa"
+  },
+  {
+   "key": "20",
+   "count": 51,
+   "name": "stotra"
+  },
+  {
+   "key": "22",
+   "count": 24,
+   "name": "mahAlakshmIlalitAstotra"
+  },
+  {
+   "key": "23",
+   "count": 16,
+   "name": "lalitAkavachamnAradapurANa"
+  },
+  {
+   "key": "24",
+   "count": 25,
+   "name": "lalitAchatuHShaShTyupachArasaMgraha"
+  },
+  {
+   "key": "25",
+   "count": 228,
+   "name": "shrIlalitAtripurasundarihRRidayastotram"
+  },
+  {
+   "key": "26",
+   "count": 9,
+   "name": "lalitApuShpAnjalistotram"
+  },
+  {
+   "key": "27",
+   "count": 333,
+   "name": "lalitacomplete"
+  },
+  {
+   "key": "29",
+   "count": 4,
+   "name": "lalitAstavaH"
+  },
+  {
+   "key": "30",
+   "count": 5,
+   "name": "lalitAstotram"
+  },
+  {
+   "key": "32",
+   "count": 195,
+   "name": "shrIlalitAhRidayastotram"
+  },
+  {
+   "key": "34",
+   "count": 18,
+   "name": "ShoDashIhRidaya"
+  }
+ ]
+}

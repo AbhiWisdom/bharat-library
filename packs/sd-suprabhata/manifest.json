@@ -1,0 +1,418 @@
+{
+ "id": "sd-suprabhata",
+ "title": "Suprabhatas",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1502,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "chandrashekharendrasarasvatIsuprabhAtAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "ranganAthasuprabhAtam"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "rangarAjasuprabhAtam"
+  },
+  {
+   "key": "4",
+   "count": 12,
+   "name": "kAlIprAtaHsmaraNastotram"
+  },
+  {
+   "key": "5",
+   "count": 6,
+   "name": "tArAprAtaHsmaraNam"
+  },
+  {
+   "key": "6",
+   "count": 6,
+   "name": "tripurasundarIprAtaHshlokapanchakam"
+  },
+  {
+   "key": "7",
+   "count": 15,
+   "name": "tripurasupra2"
+  },
+  {
+   "key": "8",
+   "count": 6,
+   "name": "tripurAprAtarbhajanam"
+  },
+  {
+   "key": "9",
+   "count": 4,
+   "name": "dakShiNakAlIprAtaHsmaraNastotram"
+  },
+  {
+   "key": "10",
+   "count": 12,
+   "name": "bhuvaneshvarIprAtaHsmaraNam"
+  },
+  {
+   "key": "11",
+   "count": 29,
+   "name": "madhurakAlikAmbAsuprabhAtam"
+  },
+  {
+   "key": "13",
+   "count": 28,
+   "name": "nimbAdrIlakShmInRRisiMhasuprabhAtam"
+  },
+  {
+   "key": "14",
+   "count": 6,
+   "name": "nRRisiMhaprAtaHsmaraNam"
+  },
+  {
+   "key": "15",
+   "count": 6,
+   "name": "parashurAmaprAtaHsmaraNam"
+  },
+  {
+   "key": "16",
+   "count": 11,
+   "name": "prabodhanastotram"
+  },
+  {
+   "key": "17",
+   "count": 12,
+   "name": "yadugirinRRisiMhasuprabhAtamangalam"
+  },
+  {
+   "key": "18",
+   "count": 49,
+   "name": "yoganarasiMhasuprabhAtam"
+  },
+  {
+   "key": "19",
+   "count": 17,
+   "name": "lakShmInRRisiMhasuprabhAtam"
+  },
+  {
+   "key": "20",
+   "count": 35,
+   "name": "mahAperiyavAsuprabhAtam"
+  },
+  {
+   "key": "21",
+   "count": 4,
+   "name": "parabrahprMean"
+  },
+  {
+   "key": "22",
+   "count": 39,
+   "name": "rAghavendrasuprabhAtastotram"
+  },
+  {
+   "key": "23",
+   "count": 18,
+   "name": "rAmAnujasuprabhAtam"
+  },
+  {
+   "key": "24",
+   "count": 5,
+   "name": "vedavyAsasuprabhAtam"
+  },
+  {
+   "key": "25",
+   "count": 5,
+   "name": "sarveshvaraprAtaHstavam"
+  },
+  {
+   "key": "26",
+   "count": 4,
+   "name": "chaNDIprAtaHsmaraNam"
+  },
+  {
+   "key": "27",
+   "count": 43,
+   "name": "skandalakShmIdurgAsuprabhAtastutiH"
+  },
+  {
+   "key": "28",
+   "count": 6,
+   "name": "gaNeshaprAtaHsmaraNaMsomakAntakRRitam"
+  },
+  {
+   "key": "29",
+   "count": 4,
+   "name": "ganeshapratahsmarana"
+  },
+  {
+   "key": "30",
+   "count": 6,
+   "name": "mahAgaNapatipanchakam"
+  },
+  {
+   "key": "31",
+   "count": 11,
+   "name": "AnjaneyasuprabhAtam"
+  },
+  {
+   "key": "32",
+   "count": 35,
+   "name": "uDupikRishNasupra"
+  },
+  {
+   "key": "33",
+   "count": 24,
+   "name": "guruvAyurappansuprabhAtam"
+  },
+  {
+   "key": "34",
+   "count": 17,
+   "name": "govindarAjasuprabhAtam"
+  },
+  {
+   "key": "36",
+   "count": 11,
+   "name": "mohanakShetranAthasuprabhAtam"
+  },
+  {
+   "key": "37",
+   "count": 10,
+   "name": "yadugirIshasuprabhAtam"
+  },
+  {
+   "key": "38",
+   "count": 56,
+   "name": "mahAlakShmIsuprabhAtam"
+  },
+  {
+   "key": "39",
+   "count": 30,
+   "name": "lakShmIsuprabhAtam"
+  },
+  {
+   "key": "40",
+   "count": 28,
+   "name": "lakShmIhayagrIvaprAbodhikastutI"
+  },
+  {
+   "key": "41",
+   "count": 32,
+   "name": "jaganmangalAprAtahsmaraNastotram"
+  },
+  {
+   "key": "42",
+   "count": 6,
+   "name": "prAtaHsmaraNamangalastotram"
+  },
+  {
+   "key": "45",
+   "count": 4,
+   "name": "sUryaprAtaHsmaraNastotram"
+  },
+  {
+   "key": "46",
+   "count": 5,
+   "name": "rAmaprAtaHsmaraNam2"
+  },
+  {
+   "key": "47",
+   "count": 5,
+   "name": "ramapratahsmarana"
+  },
+  {
+   "key": "48",
+   "count": 5,
+   "name": "rAmasuprabhAtam"
+  },
+  {
+   "key": "50",
+   "count": 29,
+   "name": "sarasvatIsuprabhAtam"
+  },
+  {
+   "key": "51",
+   "count": 26,
+   "name": "kAshivishvanAthasuprabhAtam"
+  },
+  {
+   "key": "52",
+   "count": 16,
+   "name": "chidambaranaTarAjasuprabhAtam"
+  },
+  {
+   "key": "53",
+   "count": 30,
+   "name": "drAkShApurIvAsabhImeshvarasuprabhAtam"
+  },
+  {
+   "key": "54",
+   "count": 34,
+   "name": "naTarAjasuprabhAtam"
+  },
+  {
+   "key": "55",
+   "count": 5,
+   "name": "baTukabhairavaprAtaHsmaraNam"
+  },
+  {
+   "key": "56",
+   "count": 34,
+   "name": "bhavAnIshankarasuprabhAtam"
+  },
+  {
+   "key": "57",
+   "count": 4,
+   "name": "mallArIprAtahsmaraNam"
+  },
+  {
+   "key": "58",
+   "count": 15,
+   "name": "mallikArjunasuprabhAtam"
+  },
+  {
+   "key": "59",
+   "count": 23,
+   "name": "rAmanAthasuprabhAtam"
+  },
+  {
+   "key": "60",
+   "count": 40,
+   "name": "rAmanAthasuprabhAtam2"
+  },
+  {
+   "key": "61",
+   "count": 20,
+   "name": "vishwa-suprabhaatam"
+  },
+  {
+   "key": "62",
+   "count": 16,
+   "name": "vemulavADarAjarAjeshvarasuprabhAtastotram"
+  },
+  {
+   "key": "63",
+   "count": 4,
+   "name": "shivaprAtaHsmaraNam"
+  },
+  {
+   "key": "65",
+   "count": 18,
+   "name": "siddhalingamahAshivayogisuprabhAtam"
+  },
+  {
+   "key": "66",
+   "count": 25,
+   "name": "tiruchendUrasendilAdhipansuprabhAtam"
+  },
+  {
+   "key": "68",
+   "count": 12,
+   "name": "kalpakAmbikAsuprabhAtam"
+  },
+  {
+   "key": "69",
+   "count": 14,
+   "name": "kodaNDapANisuprabhAtam"
+  },
+  {
+   "key": "70",
+   "count": 4,
+   "name": "durgAprAtaHsmaraNam"
+  },
+  {
+   "key": "71",
+   "count": 28,
+   "name": "devanAyakasuprabhAtam"
+  },
+  {
+   "key": "72",
+   "count": 15,
+   "name": "dhanvantarIsuprabhAtam"
+  },
+  {
+   "key": "73",
+   "count": 31,
+   "name": "pANDurangasuprabhAtam"
+  },
+  {
+   "key": "75",
+   "count": 28,
+   "name": "prAtaHsmaraNashlokAni"
+  },
+  {
+   "key": "76",
+   "count": 19,
+   "name": "prAtaHsmaraNashlokAni2"
+  },
+  {
+   "key": "77",
+   "count": 18,
+   "name": "badarInAthasuprabhAtam"
+  },
+  {
+   "key": "78",
+   "count": 35,
+   "name": "bhadrAdrirAmasuprabhAtam"
+  },
+  {
+   "key": "79",
+   "count": 51,
+   "name": "mUkAmbikAsuprabhAtam"
+  },
+  {
+   "key": "80",
+   "count": 10,
+   "name": "yadugirinAyakIsuprabhAtam"
+  },
+  {
+   "key": "81",
+   "count": 82,
+   "name": "yadunAthasuprabhAtam"
+  },
+  {
+   "key": "82",
+   "count": 16,
+   "name": "yogalakShmInarasimhasuprabhAtam"
+  },
+  {
+   "key": "83",
+   "count": 9,
+   "name": "raghuvIrasuprabhAtam"
+  },
+  {
+   "key": "84",
+   "count": 9,
+   "name": "ranganAthastotram3"
+  },
+  {
+   "key": "85",
+   "count": 28,
+   "name": "lakShmIhayAnanasuprabhAtam"
+  },
+  {
+   "key": "86",
+   "count": 8,
+   "name": "vishnupratahsmarana"
+  },
+  {
+   "key": "89",
+   "count": 36,
+   "name": "santoShImAtuHsuprabhAtastotram"
+  },
+  {
+   "key": "90",
+   "count": 18,
+   "name": "suprabhAtashlokAni"
+  }
+ ]
+}

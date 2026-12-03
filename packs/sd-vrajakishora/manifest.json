@@ -1,0 +1,53 @@
+{
+ "id": "sd-vrajakishora",
+ "title": "Vrajakishora stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 56,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 5,
+   "name": "durgAnIrAjanapanchakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "trirangAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "shivasundaradhyAnAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "haridhyAnAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 10,
+   "name": "shailapatidashakam"
+  },
+  {
+   "key": "7",
+   "count": 5,
+   "name": "jagannAthajvarapanchakam"
+  },
+  {
+   "key": "8",
+   "count": 12,
+   "name": "dArubrahmatANDavam"
+  }
+ ]
+}

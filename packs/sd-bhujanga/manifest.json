@@ -1,0 +1,158 @@
+{
+ "id": "sd-bhujanga",
+ "title": "Bhujanga stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 390,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "DhuNDhirAjabhujangaprayAtastotra"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "bhujangaprayAtAShTakamviTThaleshvara"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "bhujangaprayAtAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 14,
+   "name": "shaastabhujangastotram"
+  },
+  {
+   "key": "5",
+   "count": 19,
+   "name": "Anjaneyabhujangam"
+  },
+  {
+   "key": "6",
+   "count": 5,
+   "name": "kAverIbhujangastotram"
+  },
+  {
+   "key": "7",
+   "count": 23,
+   "name": "kumArabhujangaprayAtastotram"
+  },
+  {
+   "key": "8",
+   "count": 10,
+   "name": "khagangAbhujangaprayAtam"
+  },
+  {
+   "key": "9",
+   "count": 16,
+   "name": "guruvAyupureshabhujangastotram"
+  },
+  {
+   "key": "10",
+   "count": 6,
+   "name": "chandrashekharagurubhujangastotram"
+  },
+  {
+   "key": "11",
+   "count": 20,
+   "name": "dakShiNAsyabhujangaprayAtastutiH"
+  },
+  {
+   "key": "12",
+   "count": 10,
+   "name": "naTeshvarabhujangastutiH"
+  },
+  {
+   "key": "13",
+   "count": 17,
+   "name": "nRRisiMhabhujangaprayAtastavaH"
+  },
+  {
+   "key": "14",
+   "count": 5,
+   "name": "nRRisiMhabhujangaprayAtastotram"
+  },
+  {
+   "key": "15",
+   "count": 9,
+   "name": "nRRisiMhabhujangaprayAtastotram2"
+  },
+  {
+   "key": "16",
+   "count": 15,
+   "name": "bAlAbhujangastotram"
+  },
+  {
+   "key": "18",
+   "count": 11,
+   "name": "lakShmInArAyaNabhujangaprayAtastotram"
+  },
+  {
+   "key": "19",
+   "count": 10,
+   "name": "lakShmIveMkaTeshvarabhujangastotram"
+  },
+  {
+   "key": "20",
+   "count": 15,
+   "name": "vIrabhadrabhujangaprayAtastotram"
+  },
+  {
+   "key": "21",
+   "count": 12,
+   "name": "shankArachAryabhujangaprayAtastotram"
+  },
+  {
+   "key": "23",
+   "count": 17,
+   "name": "shAradAbhujangaprayAtastutiH"
+  },
+  {
+   "key": "24",
+   "count": 8,
+   "name": "ShaNmukhabhujangastuti"
+  },
+  {
+   "key": "25",
+   "count": 24,
+   "name": "sadgurushrItyAgabrahmabhujangaprayAtastotram"
+  },
+  {
+   "key": "26",
+   "count": 17,
+   "name": "sarasvatIbhujaNgaprayAtastotram"
+  },
+  {
+   "key": "27",
+   "count": 19,
+   "name": "subrahmaNyabhujangaprayAtastutiH"
+  },
+  {
+   "key": "28",
+   "count": 23,
+   "name": "subrabhujanga2"
+  },
+  {
+   "key": "29",
+   "count": 33,
+   "name": "subrabhujanga3"
+  },
+  {
+   "key": "30",
+   "count": 7,
+   "name": "hanUmadbhujangastotram"
+  }
+ ]
+}

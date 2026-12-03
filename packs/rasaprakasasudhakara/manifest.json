@@ -1,0 +1,71 @@
+{
+ "id": "rasaprakasasudhakara",
+ "title": "Rasaprakāśasudhākara",
+ "group": "Ayurveda & Rasashastra",
+ "format": "dcs",
+ "title_dev": "रसप्रकाशसुधाकर",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 1058,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 165
+  },
+  {
+   "key": "2",
+   "count": 109
+  },
+  {
+   "key": "3",
+   "count": 65
+  },
+  {
+   "key": "4",
+   "count": 118
+  },
+  {
+   "key": "5",
+   "count": 133
+  },
+  {
+   "key": "6",
+   "count": 92
+  },
+  {
+   "key": "7",
+   "count": 67
+  },
+  {
+   "key": "8",
+   "count": 35
+  },
+  {
+   "key": "9",
+   "count": 39
+  },
+  {
+   "key": "10",
+   "count": 53
+  },
+  {
+   "key": "11",
+   "count": 140
+  },
+  {
+   "key": "12",
+   "count": 21
+  },
+  {
+   "key": "13",
+   "count": 21
+  }
+ ],
+ "complete": true
+}

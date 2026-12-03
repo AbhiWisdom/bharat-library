@@ -1,0 +1,38 @@
+{
+ "id": "sd-aparadhakshama",
+ "title": "Aparadhakshama stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 61,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "aparaadhakshamaa"
+  },
+  {
+   "key": "2",
+   "count": 34,
+   "name": "shrIgaNeshaaparAdhaxamApanastotram"
+  },
+  {
+   "key": "3",
+   "count": 10,
+   "name": "dattAparAdhakShamApana2"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "dattaaparaadhakshamaa"
+  }
+ ]
+}

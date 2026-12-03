@@ -1,0 +1,213 @@
+{
+ "id": "sd-dashaka",
+ "title": "Dashaka stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 478,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 24,
+   "name": "upAsanAShTAdashakam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "dinacharyAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 10,
+   "name": "akhaNDAnandadashakam"
+  },
+  {
+   "key": "4",
+   "count": 10,
+   "name": "akhilANDeshvarIstotram"
+  },
+  {
+   "key": "5",
+   "count": 10,
+   "name": "Atmadashakam"
+  },
+  {
+   "key": "6",
+   "count": 11,
+   "name": "upadeshadashakam"
+  },
+  {
+   "key": "7",
+   "count": 10,
+   "name": "kodaNDapANistotram"
+  },
+  {
+   "key": "8",
+   "count": 12,
+   "name": "gangAdashakam"
+  },
+  {
+   "key": "11",
+   "count": 10,
+   "name": "gaNeshamantraprabhAvastutiH"
+  },
+  {
+   "key": "12",
+   "count": 10,
+   "name": "chandrashekharabhAratIdashakam"
+  },
+  {
+   "key": "13",
+   "count": 10,
+   "name": "chandrashekharagurordashakam"
+  },
+  {
+   "key": "14",
+   "count": 14,
+   "name": "chandrashekharendrasarasvatIchaturdashamanjarikA"
+  },
+  {
+   "key": "15",
+   "count": 10,
+   "name": "chandrashekharendra10"
+  },
+  {
+   "key": "16",
+   "count": 10,
+   "name": "chandrashekharendrasarasvatIsuprabhAtadashakam"
+  },
+  {
+   "key": "17",
+   "count": 20,
+   "name": "chidambaramahAnaTam"
+  },
+  {
+   "key": "18",
+   "count": 11,
+   "name": "chidambareshadashashlokIstutiH"
+  },
+  {
+   "key": "19",
+   "count": 11,
+   "name": "tyAgarAjadashakastutiH"
+  },
+  {
+   "key": "20",
+   "count": 10,
+   "name": "dayAnandadashakam"
+  },
+  {
+   "key": "21",
+   "count": 11,
+   "name": "dashashlokIstavarAjaH"
+  },
+  {
+   "key": "22",
+   "count": 10,
+   "name": "dugdhApagAdashakam"
+  },
+  {
+   "key": "23",
+   "count": 10,
+   "name": "durvAsanApratikArAdashakam"
+  },
+  {
+   "key": "24",
+   "count": 11,
+   "name": "namaskAradashakastotram"
+  },
+  {
+   "key": "25",
+   "count": 10,
+   "name": "padmanAbhanatidashakam"
+  },
+  {
+   "key": "26",
+   "count": 10,
+   "name": "puruShArthadashakambhartRihari"
+  },
+  {
+   "key": "27",
+   "count": 20,
+   "name": "brahmapadashaktivAdaHsAketanivAsAchArya"
+  },
+  {
+   "key": "29",
+   "count": 10,
+   "name": "yogAnandadashakam"
+  },
+  {
+   "key": "31",
+   "count": 12,
+   "name": "rAmakRRiShNastotradashakam"
+  },
+  {
+   "key": "32",
+   "count": 11,
+   "name": "rAmaratnadashakam"
+  },
+  {
+   "key": "33",
+   "count": 11,
+   "name": "vindhyavAsinidashapadI"
+  },
+  {
+   "key": "34",
+   "count": 12,
+   "name": "vishvanAthastotramshrIdharasvAmI"
+  },
+  {
+   "key": "35",
+   "count": 10,
+   "name": "shAradAdashakam"
+  },
+  {
+   "key": "36",
+   "count": 10,
+   "name": "shAradAmaNidashakam"
+  },
+  {
+   "key": "37",
+   "count": 12,
+   "name": "shikShAdashakam"
+  },
+  {
+   "key": "38",
+   "count": 10,
+   "name": "saMskRRitadivasanimittam"
+  },
+  {
+   "key": "39",
+   "count": 10,
+   "name": "sarasvatIdashashlokI"
+  },
+  {
+   "key": "40",
+   "count": 35,
+   "name": "sarasvatIdashashlokIstotram"
+  },
+  {
+   "key": "41",
+   "count": 17,
+   "name": "sUryAryAdvAdashakastutiH"
+  },
+  {
+   "key": "42",
+   "count": 12,
+   "name": "haradattagururAjadashakam"
+  },
+  {
+   "key": "43",
+   "count": 12,
+   "name": "haristutiH"
+  }
+ ]
+}

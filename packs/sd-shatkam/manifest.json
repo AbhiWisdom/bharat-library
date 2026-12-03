@@ -1,0 +1,193 @@
+{
+ "id": "sd-shatkam",
+ "title": "Shatkam stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 226,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 6,
+   "name": "vAgIshvaravarNanAstotram"
+  },
+  {
+   "key": "2",
+   "count": 6,
+   "name": "ShaTpAramitAstotram"
+  },
+  {
+   "key": "3",
+   "count": 7,
+   "name": "ShaDabhijnastotram"
+  },
+  {
+   "key": "4",
+   "count": 6,
+   "name": "mahAtripurasundarIShaTkam"
+  },
+  {
+   "key": "5",
+   "count": 6,
+   "name": "OMkArastotram"
+  },
+  {
+   "key": "6",
+   "count": 6,
+   "name": "svAminiranjanAnandaShaTkam"
+  },
+  {
+   "key": "7",
+   "count": 5,
+   "name": "bhAratabhUmiH"
+  },
+  {
+   "key": "8",
+   "count": 6,
+   "name": "rAmakRRiShNaShaTkam"
+  },
+  {
+   "key": "9",
+   "count": 6,
+   "name": "laghuvAyustutiHkalyANI"
+  },
+  {
+   "key": "10",
+   "count": 7,
+   "name": "shAradAdevIShaTkam"
+  },
+  {
+   "key": "11",
+   "count": 7,
+   "name": "satyasankalpatIrthastutiH"
+  },
+  {
+   "key": "12",
+   "count": 6,
+   "name": "svAminArAyaNaprakaTahetuH"
+  },
+  {
+   "key": "13",
+   "count": 6,
+   "name": "kAraNaShaTkagItam"
+  },
+  {
+   "key": "14",
+   "count": 6,
+   "name": "kRRiShNakriyAShaTkagItam"
+  },
+  {
+   "key": "15",
+   "count": 6,
+   "name": "kRRiShNaShaTkam"
+  },
+  {
+   "key": "16",
+   "count": 6,
+   "name": "sharavanabhavamantrAkSharaShaTkam"
+  },
+  {
+   "key": "17",
+   "count": 7,
+   "name": "devI6"
+  },
+  {
+   "key": "18",
+   "count": 7,
+   "name": "virodhiShaTkaMjangidevAchArya"
+  },
+  {
+   "key": "19",
+   "count": 6,
+   "name": "vAgvAdinIShaTkam"
+  },
+  {
+   "key": "20",
+   "count": 6,
+   "name": "sharavaNaptavadevaseneshaShaTkam"
+  },
+  {
+   "key": "21",
+   "count": 6,
+   "name": "kAshIstutiH"
+  },
+  {
+   "key": "22",
+   "count": 7,
+   "name": "jAnakIrAghavaShaTkam"
+  },
+  {
+   "key": "23",
+   "count": 7,
+   "name": "shiva6akshara"
+  },
+  {
+   "key": "24",
+   "count": 9,
+   "name": "shivaShaDakSharastotram2"
+  },
+  {
+   "key": "25",
+   "count": 7,
+   "name": "shivaShaDakSharastotram3"
+  },
+  {
+   "key": "26",
+   "count": 6,
+   "name": "ShaDratnam"
+  },
+  {
+   "key": "27",
+   "count": 7,
+   "name": "ShaNmukhaShaTkamdevAdikRRitaM"
+  },
+  {
+   "key": "28",
+   "count": 6,
+   "name": "ananyatAAvedanam"
+  },
+  {
+   "key": "29",
+   "count": 7,
+   "name": "sudarshanaShaTaka"
+  },
+  {
+   "key": "30",
+   "count": 7,
+   "name": "sudarshanaShaTkam2"
+  },
+  {
+   "key": "31",
+   "count": 8,
+   "name": "subrahmaNyaShaTkam"
+  },
+  {
+   "key": "32",
+   "count": 6,
+   "name": "subrahmaNyaShaTkam2"
+  },
+  {
+   "key": "33",
+   "count": 6,
+   "name": "saundaryAmbAnirvANaShaTkam"
+  },
+  {
+   "key": "34",
+   "count": 7,
+   "name": "skandaShaTkam"
+  },
+  {
+   "key": "35",
+   "count": 6,
+   "name": "svAminAthaShaTkam"
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "id": "sd-svaminarayana",
+ "title": "Svaminarayana",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 667,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "Alternative"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "ghanashyAmam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "divyapatyaShTakam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "dharmanandanastotram"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "dharmanandanAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 7,
+   "name": "naranArAyaNadevaprArthanAstotram"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "nArAyaNastavanAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "nIlakaNThachintanAShTakam"
+  },
+  {
+   "key": "9",
+   "count": 10,
+   "name": "pramukhasvAmimahArAjamahimAShTakam"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "prAgajIbhaktamahimAShTakam"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "prAtaHsmaraNAShTakam"
+  },
+  {
+   "key": "12",
+   "count": 8,
+   "name": "bhajanAShTakam"
+  },
+  {
+   "key": "14",
+   "count": 12,
+   "name": "yogijImahArAjavandanAShTakam"
+  },
+  {
+   "key": "15",
+   "count": 8,
+   "name": "vRRiShanandanAShTakam"
+  },
+  {
+   "key": "16",
+   "count": 8,
+   "name": "shAstrijImahArAjapraNAmAShTakam"
+  },
+  {
+   "key": "17",
+   "count": 8,
+   "name": "devubAvirachitaMshrIsvAminArAyaNastutiH"
+  },
+  {
+   "key": "18",
+   "count": 8,
+   "name": "nityAnandasvAmikRRitAshrIhariprArthanA"
+  },
+  {
+   "key": "19",
+   "count": 8,
+   "name": "akSharAdidevakRRitAshrIharistutiH"
+  },
+  {
+   "key": "20",
+   "count": 8,
+   "name": "gopAlayogikRRitAshrIharistutiH"
+  },
+  {
+   "key": "21",
+   "count": 9,
+   "name": "dharmadevakRRitAshrIharistutiH"
+  },
+  {
+   "key": "22",
+   "count": 8,
+   "name": "premavatIkRRitAshrIharistutiH"
+  },
+  {
+   "key": "23",
+   "count": 8,
+   "name": "mayArAmabhaTTakRRitAshrIharistutiH"
+  },
+  {
+   "key": "24",
+   "count": 8,
+   "name": "munikRRitAshrIharistutiH"
+  },
+  {
+   "key": "25",
+   "count": 8,
+   "name": "labdhAkRRitAshrIharistutiH"
+  },
+  {
+   "key": "26",
+   "count": 8,
+   "name": "shatAnandamunikRRitAshrIharistutiH"
+  },
+  {
+   "key": "27",
+   "count": 8,
+   "name": "sadbhiHkRRitAshrIharistutiH"
+  },
+  {
+   "key": "28",
+   "count": 7,
+   "name": "sanakAdikakRRitAHshrIharistutiH"
+  },
+  {
+   "key": "29",
+   "count": 8,
+   "name": "suvAsinIkRRitAshrIharistutiH"
+  },
+  {
+   "key": "30",
+   "count": 8,
+   "name": "hanumAnastotram"
+  },
+  {
+   "key": "31",
+   "count": 8,
+   "name": "harimahimAShTakam"
+  },
+  {
+   "key": "33",
+   "count": 8,
+   "name": "akSharadhAmavarNanam"
+  },
+  {
+   "key": "34",
+   "count": 14,
+   "name": "akSharadhAmAdhipatilakShaNavarNanam"
+  },
+  {
+   "key": "35",
+   "count": 16,
+   "name": "akSharabrahmastotram"
+  },
+  {
+   "key": "36",
+   "count": 9,
+   "name": "gurubhajanastotram2"
+  },
+  {
+   "key": "38",
+   "count": 28,
+   "name": "stotram"
+  },
+  {
+   "key": "39",
+   "count": 4,
+   "name": "nIlakaNThavarNinaHmUrtisvarUpavarNanam"
+  },
+  {
+   "key": "40",
+   "count": 224,
+   "name": "shikShApatrIsahajAnanda"
+  },
+  {
+   "key": "41",
+   "count": 9,
+   "name": "svAminArAyaNastotram"
+  },
+  {
+   "key": "42",
+   "count": 16,
+   "name": "svAminArAyaNadhyAnastotram"
+  },
+  {
+   "key": "43",
+   "count": 14,
+   "name": "haridhyAnastotraM1"
+  },
+  {
+   "key": "44",
+   "count": 11,
+   "name": "dhArmikastotram"
+  },
+  {
+   "key": "45",
+   "count": 19,
+   "name": "nityAnandasvAmivirachitaMruchirastotram"
+  },
+  {
+   "key": "46",
+   "count": 8,
+   "name": "rAmakRRiShNabhAIrachitaMshrIsvAminArAyaNastutiH"
+  },
+  {
+   "key": "47",
+   "count": 9,
+   "name": "dharmadevakRRitAshrIharistutiH2"
+  },
+  {
+   "key": "48",
+   "count": 12,
+   "name": "nityAnandasvAmikRRitAshrIharistutiH"
+  },
+  {
+   "key": "49",
+   "count": 14,
+   "name": "hariprArthanAstotram"
+  },
+  {
+   "key": "51",
+   "count": 4,
+   "name": "nAmAvaliH"
+  }
+ ]
+}

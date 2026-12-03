@@ -1,0 +1,213 @@
+{
+ "id": "sd-rupagosvamin",
+ "title": "Rupagosvamin",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 587,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 9,
+   "name": "kunjavihAryaShTakam1"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "kunjavihAryaShTakam2"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "kRRiShNanAmAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "keshavAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "gAndharvAsa.nprArthanAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "govardhanAShTakam1"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "govardhanAShTakam2"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "chaitanyAShTakam1"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "chaitanyAShTakam2"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "chaitanyAShTakam3"
+  },
+  {
+   "key": "12",
+   "count": 9,
+   "name": "mukundAShTakam"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "yamunAShTakam10"
+  },
+  {
+   "key": "14",
+   "count": 9,
+   "name": "yugalakishorAShTakam"
+  },
+  {
+   "key": "16",
+   "count": 9,
+   "name": "rAdhAShTakam"
+  },
+  {
+   "key": "17",
+   "count": 9,
+   "name": "lalitAShTakam"
+  },
+  {
+   "key": "18",
+   "count": 8,
+   "name": "lalitoktatoTakAShTakam"
+  },
+  {
+   "key": "19",
+   "count": 9,
+   "name": "vRRindAvanAShTakam"
+  },
+  {
+   "key": "20",
+   "count": 9,
+   "name": "vrajanavayuvarAjAShTakam"
+  },
+  {
+   "key": "21",
+   "count": 9,
+   "name": "vrajanavInayuvadvandvAShTakam"
+  },
+  {
+   "key": "22",
+   "count": 42,
+   "name": "premasudhAsatram"
+  },
+  {
+   "key": "23",
+   "count": 45,
+   "name": "premendusAgarastotram"
+  },
+  {
+   "key": "24",
+   "count": 4,
+   "name": "AnandachandrikAstotram"
+  },
+  {
+   "key": "25",
+   "count": 7,
+   "name": "Anandastotram"
+  },
+  {
+   "key": "26",
+   "count": 71,
+   "name": "utkalikAvallarIH"
+  },
+  {
+   "key": "27",
+   "count": 46,
+   "name": "kArpaNyapanjikAstotram"
+  },
+  {
+   "key": "28",
+   "count": 12,
+   "name": "khaNDitA"
+  },
+  {
+   "key": "29",
+   "count": 1,
+   "name": "gAthAChandaHstavaH"
+  },
+  {
+   "key": "31",
+   "count": 28,
+   "name": "govardhanoddharaNam"
+  },
+  {
+   "key": "34",
+   "count": 24,
+   "name": "chATupuShpAnjaliH"
+  },
+  {
+   "key": "35",
+   "count": 12,
+   "name": "chitrakavitvAni"
+  },
+  {
+   "key": "36",
+   "count": 7,
+   "name": "tribhangIpanchakam"
+  },
+  {
+   "key": "37",
+   "count": 14,
+   "name": "praNAmapraNayAkhyastavaH"
+  },
+  {
+   "key": "38",
+   "count": 7,
+   "name": "prArthanApaddhatiH"
+  },
+  {
+   "key": "39",
+   "count": 4,
+   "name": "mathurAstavaH"
+  },
+  {
+   "key": "40",
+   "count": 30,
+   "name": "mukundamuktAvalI"
+  },
+  {
+   "key": "41",
+   "count": 17,
+   "name": "rAsakrIDA"
+  },
+  {
+   "key": "42",
+   "count": 6,
+   "name": "lIlAmRRitastotram"
+  },
+  {
+   "key": "45",
+   "count": 30,
+   "name": "svayamutprekShitalIlA"
+  },
+  {
+   "key": "46",
+   "count": 11,
+   "name": "harikusumastavaH"
+  }
+ ]
+}

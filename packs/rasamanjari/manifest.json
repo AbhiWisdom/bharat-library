@@ -1,0 +1,59 @@
+{
+ "id": "rasamanjari",
+ "title": "Rasamañjarī",
+ "group": "Ayurveda & Rasashastra",
+ "format": "dcs",
+ "title_dev": "रसमञ्जरी",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 866,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 37
+  },
+  {
+   "key": "2",
+   "count": 62
+  },
+  {
+   "key": "3",
+   "count": 102
+  },
+  {
+   "key": "4",
+   "count": 34
+  },
+  {
+   "key": "5",
+   "count": 71
+  },
+  {
+   "key": "6",
+   "count": 345
+  },
+  {
+   "key": "7",
+   "count": 27
+  },
+  {
+   "key": "8",
+   "count": 28
+  },
+  {
+   "key": "9",
+   "count": 102
+  },
+  {
+   "key": "10",
+   "count": 58
+  }
+ ],
+ "complete": true
+}

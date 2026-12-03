@@ -1,0 +1,103 @@
+{
+ "id": "sd-vasudevan-elayath",
+ "title": "Vasudevan Elayath stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 272,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "ambAstavam"
+  },
+  {
+   "key": "2",
+   "count": 12,
+   "name": "kirAtamUrtistotram"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "navanItakRRiShNastavaH"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "shabarIshAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 28,
+   "name": "ChedAnagarakShetraMdevapanchakastotram"
+  },
+  {
+   "key": "6",
+   "count": 40,
+   "name": "shabarIshagItAnjaliH"
+  },
+  {
+   "key": "7",
+   "count": 5,
+   "name": "sharaNapanchakam"
+  },
+  {
+   "key": "9",
+   "count": 17,
+   "name": "sAyijanmarkShaghaNTAdhvanayaH"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "keshAdipAdashravaNAmRRitam"
+  },
+  {
+   "key": "11",
+   "count": 11,
+   "name": "guruvAyupureshasuprabhAtam2"
+  },
+  {
+   "key": "12",
+   "count": 30,
+   "name": "premasAyujyam"
+  },
+  {
+   "key": "13",
+   "count": 20,
+   "name": "pUrNamangaleshasuprabhAtam"
+  },
+  {
+   "key": "14",
+   "count": 9,
+   "name": "dhanvantarInavakam"
+  },
+  {
+   "key": "15",
+   "count": 27,
+   "name": "shAradAkusumAnjaliH"
+  },
+  {
+   "key": "16",
+   "count": 4,
+   "name": "ApadvimokShastavaH"
+  },
+  {
+   "key": "17",
+   "count": 20,
+   "name": "mRRityunjayapuShpAnjaliH"
+  },
+  {
+   "key": "18",
+   "count": 16,
+   "name": "adhyAtmatIrthATanam"
+  }
+ ]
+}

@@ -1,0 +1,579 @@
+{
+ "id": "itivuttaka",
+ "title": "Itivuttaka",
+ "title_dev": "इतिवुत्तक",
+ "group": "Pali Canon",
+ "lang": "pi",
+ "format": "suttacentral",
+ "complete": true,
+ "source": {
+  "title": "SuttaCentral — Mahāsaṅgīti Pali; English by Bhikkhu Sujato",
+  "url": "https://suttacentral.net",
+  "licence": "CC0 1.0 (public domain)"
+ },
+ "public": true,
+ "verse_count": 711,
+ "has_english": 695,
+ "chapters": [
+  {
+   "key": "iti1",
+   "count": 4,
+   "name": "Greed"
+  },
+  {
+   "key": "iti2",
+   "count": 4,
+   "name": "Hate"
+  },
+  {
+   "key": "iti3",
+   "count": 4,
+   "name": "Delusion"
+  },
+  {
+   "key": "iti4",
+   "count": 4,
+   "name": "Anger"
+  },
+  {
+   "key": "iti5",
+   "count": 4,
+   "name": "Disdain"
+  },
+  {
+   "key": "iti6",
+   "count": 4,
+   "name": "Conceit"
+  },
+  {
+   "key": "iti7",
+   "count": 4,
+   "name": "Complete Understanding of All"
+  },
+  {
+   "key": "iti8",
+   "count": 5,
+   "name": "Complete Understanding of Conceit"
+  },
+  {
+   "key": "iti9",
+   "count": 4,
+   "name": "Complete Understanding of Greed"
+  },
+  {
+   "key": "iti10",
+   "count": 5,
+   "name": "Complete Understanding of Hate"
+  },
+  {
+   "key": "iti11",
+   "count": 4,
+   "name": "Complete Understanding of Delusion"
+  },
+  {
+   "key": "iti12",
+   "count": 4,
+   "name": "Complete Understanding of Anger"
+  },
+  {
+   "key": "iti13",
+   "count": 4,
+   "name": "Complete Understanding of Disdain"
+  },
+  {
+   "key": "iti14",
+   "count": 5,
+   "name": "The Shroud of Ignorance"
+  },
+  {
+   "key": "iti15",
+   "count": 5,
+   "name": "The Fetter of Craving"
+  },
+  {
+   "key": "iti16",
+   "count": 4,
+   "name": "A Trainee (1st)"
+  },
+  {
+   "key": "iti17",
+   "count": 4,
+   "name": "A Trainee (2nd)"
+  },
+  {
+   "key": "iti18",
+   "count": 4,
+   "name": "Schism in the Saṅgha"
+  },
+  {
+   "key": "iti19",
+   "count": 4,
+   "name": "Harmony in the Saṅgha"
+  },
+  {
+   "key": "iti20",
+   "count": 7,
+   "name": "A Corrupted Mind"
+  },
+  {
+   "key": "iti21",
+   "count": 6,
+   "name": "A Pure Mind"
+  },
+  {
+   "key": "iti22",
+   "count": 7,
+   "name": "The Benefits of Love"
+  },
+  {
+   "key": "iti23",
+   "count": 5,
+   "name": "Both Kinds of Benefit"
+  },
+  {
+   "key": "iti24",
+   "count": 7,
+   "name": "A Heap of Bones"
+  },
+  {
+   "key": "iti25",
+   "count": 4,
+   "name": "Lying"
+  },
+  {
+   "key": "iti26",
+   "count": 7,
+   "name": "Giving"
+  },
+  {
+   "key": "iti27",
+   "count": 13,
+   "name": "The Meditation on Love"
+  },
+  {
+   "key": "iti28",
+   "count": 6,
+   "name": "Living in Suffering"
+  },
+  {
+   "key": "iti29",
+   "count": 6,
+   "name": "Living in Happiness"
+  },
+  {
+   "key": "iti30",
+   "count": 5,
+   "name": "Mortifying"
+  },
+  {
+   "key": "iti31",
+   "count": 5,
+   "name": "Not Mortifying"
+  },
+  {
+   "key": "iti32",
+   "count": 4,
+   "name": "Ethics (1st)"
+  },
+  {
+   "key": "iti33",
+   "count": 4,
+   "name": "Ethics (2nd)"
+  },
+  {
+   "key": "iti34",
+   "count": 5,
+   "name": "Keen"
+  },
+  {
+   "key": "iti35",
+   "count": 5,
+   "name": "Fawning and Flattery"
+  },
+  {
+   "key": "iti36",
+   "count": 5,
+   "name": "Fawning and Flattery"
+  },
+  {
+   "key": "iti37",
+   "count": 6,
+   "name": "Happiness"
+  },
+  {
+   "key": "iti38",
+   "count": 9,
+   "name": "Thoughts"
+  },
+  {
+   "key": "iti39",
+   "count": 5,
+   "name": "Teaching"
+  },
+  {
+   "key": "iti40",
+   "count": 6,
+   "name": "Knowledge"
+  },
+  {
+   "key": "iti41",
+   "count": 6,
+   "name": "Bereft of Wisdom"
+  },
+  {
+   "key": "iti42",
+   "count": 5,
+   "name": "Bright Things"
+  },
+  {
+   "key": "iti43",
+   "count": 6,
+   "name": "Free of Rebirth"
+  },
+  {
+   "key": "iti44",
+   "count": 7,
+   "name": "Elements of Extinguishment"
+  },
+  {
+   "key": "iti45",
+   "count": 5,
+   "name": "Retreat"
+  },
+  {
+   "key": "iti46",
+   "count": 5,
+   "name": "The Benefits of Training"
+  },
+  {
+   "key": "iti47",
+   "count": 6,
+   "name": "Wake Up"
+  },
+  {
+   "key": "iti48",
+   "count": 6,
+   "name": "Bound for Loss"
+  },
+  {
+   "key": "iti49",
+   "count": 10,
+   "name": "Misconceptions"
+  },
+  {
+   "key": "iti50",
+   "count": 4,
+   "name": "Roots"
+  },
+  {
+   "key": "iti51",
+   "count": 5,
+   "name": "Elements"
+  },
+  {
+   "key": "iti52",
+   "count": 5,
+   "name": "Feelings (1st)"
+  },
+  {
+   "key": "iti53",
+   "count": 5,
+   "name": "Feelings (2nd)"
+  },
+  {
+   "key": "iti54",
+   "count": 5,
+   "name": "Searches (1st)"
+  },
+  {
+   "key": "iti55",
+   "count": 5,
+   "name": "Searches (2nd)"
+  },
+  {
+   "key": "iti56",
+   "count": 5,
+   "name": "Defilements (1st)"
+  },
+  {
+   "key": "iti57",
+   "count": 4,
+   "name": "Defilements (2nd)"
+  },
+  {
+   "key": "iti58",
+   "count": 5,
+   "name": "Craving"
+  },
+  {
+   "key": "iti59",
+   "count": 5,
+   "name": "Māra’s Dominion"
+  },
+  {
+   "key": "iti60",
+   "count": 5,
+   "name": "Grounds for Making Merit"
+  },
+  {
+   "key": "iti61",
+   "count": 5,
+   "name": "The Eye"
+  },
+  {
+   "key": "iti62",
+   "count": 6,
+   "name": "Faculties"
+  },
+  {
+   "key": "iti63",
+   "count": 6,
+   "name": "Periods"
+  },
+  {
+   "key": "iti64",
+   "count": 5,
+   "name": "Bad Conduct"
+  },
+  {
+   "key": "iti65",
+   "count": 5,
+   "name": "Good Conduct"
+  },
+  {
+   "key": "iti66",
+   "count": 4,
+   "name": "Purity"
+  },
+  {
+   "key": "iti67",
+   "count": 4,
+   "name": "Sagacity"
+  },
+  {
+   "key": "iti68",
+   "count": 4,
+   "name": "Greed (1st)"
+  },
+  {
+   "key": "iti69",
+   "count": 6,
+   "name": "Greed (2nd)"
+  },
+  {
+   "key": "iti70",
+   "count": 7,
+   "name": "Having Wrong View"
+  },
+  {
+   "key": "iti71",
+   "count": 7,
+   "name": "Having Right View"
+  },
+  {
+   "key": "iti72",
+   "count": 5,
+   "name": "Elements of Escape"
+  },
+  {
+   "key": "iti73",
+   "count": 6,
+   "name": "More Peaceful"
+  },
+  {
+   "key": "iti74",
+   "count": 8,
+   "name": "A Child"
+  },
+  {
+   "key": "iti75",
+   "count": 11,
+   "name": "A Rainless Cloud"
+  },
+  {
+   "key": "iti76",
+   "count": 10,
+   "name": "Wishing for Happiness"
+  },
+  {
+   "key": "iti77",
+   "count": 4,
+   "name": "Fragile"
+  },
+  {
+   "key": "iti78",
+   "count": 9,
+   "name": "Converging Elements"
+  },
+  {
+   "key": "iti79",
+   "count": 7,
+   "name": "Decline"
+  },
+  {
+   "key": "iti80",
+   "count": 5,
+   "name": "Thoughts"
+  },
+  {
+   "key": "iti81",
+   "count": 11,
+   "name": "Esteem"
+  },
+  {
+   "key": "iti82",
+   "count": 8,
+   "name": "The Cry of the Gods"
+  },
+  {
+   "key": "iti83",
+   "count": 19,
+   "name": "Five Harbingers"
+  },
+  {
+   "key": "iti84",
+   "count": 8,
+   "name": "For the Welfare of the People"
+  },
+  {
+   "key": "iti85",
+   "count": 5,
+   "name": "Observing Ugliness"
+  },
+  {
+   "key": "iti86",
+   "count": 5,
+   "name": "Practicing In Line With the Teaching"
+  },
+  {
+   "key": "iti87",
+   "count": 5,
+   "name": "Destroyers of Sight"
+  },
+  {
+   "key": "iti88",
+   "count": 12,
+   "name": "Inner Stains"
+  },
+  {
+   "key": "iti89",
+   "count": 11,
+   "name": "About Devadatta"
+  },
+  {
+   "key": "iti90",
+   "count": 9,
+   "name": "The Best Kinds of Confidence"
+  },
+  {
+   "key": "iti91",
+   "count": 6,
+   "name": "Lifestyle"
+  },
+  {
+   "key": "iti92",
+   "count": 7,
+   "name": "The Corner of the Cloak"
+  },
+  {
+   "key": "iti93",
+   "count": 10,
+   "name": "Fire"
+  },
+  {
+   "key": "iti94",
+   "count": 4,
+   "name": "Examination"
+  },
+  {
+   "key": "iti95",
+   "count": 7,
+   "name": "Provided With Pleasure"
+  },
+  {
+   "key": "iti96",
+   "count": 6,
+   "name": "Yoked to Sensual Pleasures"
+  },
+  {
+   "key": "iti97",
+   "count": 11,
+   "name": "Good Morals"
+  },
+  {
+   "key": "iti98",
+   "count": 7,
+   "name": "Giving"
+  },
+  {
+   "key": "iti99",
+   "count": 9,
+   "name": "The Three Knowledges"
+  },
+  {
+   "key": "iti100",
+   "count": 8,
+   "name": "The Brahmin’s Offering of the Teaching"
+  },
+  {
+   "key": "iti101",
+   "count": 5,
+   "name": "Easy to Find"
+  },
+  {
+   "key": "iti102",
+   "count": 6,
+   "name": "The Ending of Defilements"
+  },
+  {
+   "key": "iti103",
+   "count": 8,
+   "name": "Ascetics and Brahmins"
+  },
+  {
+   "key": "iti104",
+   "count": 6,
+   "name": "Accomplished in Ethics"
+  },
+  {
+   "key": "iti105",
+   "count": 5,
+   "name": "The Arising of Craving"
+  },
+  {
+   "key": "iti106",
+   "count": 7,
+   "name": "With Divinity"
+  },
+  {
+   "key": "iti107",
+   "count": 7,
+   "name": "Very Helpful"
+  },
+  {
+   "key": "iti108",
+   "count": 5,
+   "name": "Deceivers"
+  },
+  {
+   "key": "iti109",
+   "count": 13,
+   "name": "A River"
+  },
+  {
+   "key": "iti110",
+   "count": 13,
+   "name": "Walking"
+  },
+  {
+   "key": "iti111",
+   "count": 11,
+   "name": "Accomplishment in Ethics"
+  },
+  {
+   "key": "iti112",
+   "count": 17,
+   "name": "The World"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "sd-gadyam",
+ "title": "Gadyam stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 212,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "bhAgIrathIgadyam"
+  },
+  {
+   "key": "9",
+   "count": 68,
+   "name": "himAlayagadyam"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "rAmakRRiShNacharitamgadyapadyAtmakaM"
+  },
+  {
+   "key": "14",
+   "count": 89,
+   "name": "lakShmIgadyam"
+  },
+  {
+   "key": "15",
+   "count": 5,
+   "name": "shivastavagadyam"
+  },
+  {
+   "key": "16",
+   "count": 32,
+   "name": "shrInivAsagadyam"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+/* Granth wing: traditions, shelves, empty shelves that show what is being prepared. */
+.tradition { margin-top: 48px; scroll-margin-top: 150px; }
+.tradition-head { border-top: 1px solid var(--line); padding-top: 22px; }
+.tradition-head h2 { font-size: 26px; margin: 0; letter-spacing: -0.02em; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.tradition-head h2 a { color: inherit; text-decoration: none; }
+.tradition-head h2 a:hover { color: var(--accent); }
+.tradition-native { font-family: var(--font-dev), var(--font-guru), var(--font-taml), serif; font-size: 18px; color: var(--accent); font-weight: 400; }
+.tradition-head p { color: var(--soft); margin: 6px 0 0; font-size: 15px; }
+.shelf h3.shelf-title { font-size: 18px; }
+.shelf-empty { margin: 0; padding: 16px 18px; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--soft); font-size: 14px; }
+.shelf-next { margin: 10px 0 0; color: var(--soft); font-size: 13px; }
+.trad-doors { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin: 20px 0 8px; }
+.trad-door { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card);
+  color: inherit; text-decoration: none; transition: border-color 0.15s; }
+.trad-door:hover { border-color: var(--accent); }
+.trad-door b { display: block; font-size: 15px; }
+.trad-door span { font-size: 13px; color: var(--soft); }
+.trad-door .tradition-native { font-size: 14px; display: block; margin-bottom: 2px; }

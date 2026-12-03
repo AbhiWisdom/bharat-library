@@ -1,0 +1,103 @@
+{
+ "id": "sd-kamakshi",
+ "title": "Kamakshi stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 261,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "kAmAkShyaShTakam"
+  },
+  {
+   "key": "3",
+   "count": 1,
+   "name": "kAmAkhyAShTottarashatanAmAvaliH2"
+  },
+  {
+   "key": "6",
+   "count": 10,
+   "name": "dashamayIkAmAkhyAstutiH"
+  },
+  {
+   "key": "8",
+   "count": 25,
+   "name": "kAmAkhyAkavachamhariproktaM"
+  },
+  {
+   "key": "9",
+   "count": 16,
+   "name": "kAmAkhyAkavacham2"
+  },
+  {
+   "key": "10",
+   "count": 20,
+   "name": "kAmAkhyAkavacham3"
+  },
+  {
+   "key": "14",
+   "count": 6,
+   "name": "kAmAkhyAsahasranAmAvaliH"
+  },
+  {
+   "key": "15",
+   "count": 22,
+   "name": "kAmAkhyAstotra"
+  },
+  {
+   "key": "16",
+   "count": 18,
+   "name": "kAmAkShInavaratnamAlikAstotram"
+  },
+  {
+   "key": "17",
+   "count": 13,
+   "name": "kAmAkShIsahasranAmAvaliH"
+  },
+  {
+   "key": "18",
+   "count": 39,
+   "name": "kamaxi"
+  },
+  {
+   "key": "19",
+   "count": 19,
+   "name": "kAmAkShIstavaH"
+  },
+  {
+   "key": "20",
+   "count": 32,
+   "name": "kAmAkShIstutiH"
+  },
+  {
+   "key": "21",
+   "count": 7,
+   "name": "kamakshist"
+  },
+  {
+   "key": "22",
+   "count": 10,
+   "name": "kAmAkShIstotram2"
+  },
+  {
+   "key": "23",
+   "count": 6,
+   "name": "kAmAkShIstotram4"
+  },
+  {
+   "key": "24",
+   "count": 9,
+   "name": "kAmAkShIstotram5"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "sd-sutra",
+ "title": "Sutra",
+ "title_dev": "",
+ "group": "Darshana",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1947,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 132,
+   "name": "shaktisuutra"
+  },
+  {
+   "key": "2",
+   "count": 14,
+   "name": "vAtUlanAthasUtrANi"
+  },
+  {
+   "key": "4",
+   "count": 77,
+   "name": "anvayasahita"
+  },
+  {
+   "key": "6",
+   "count": 26,
+   "name": "tattvasamAsasUtravRtti"
+  },
+  {
+   "key": "9",
+   "count": 10,
+   "name": "brahmasUtramVS"
+  },
+  {
+   "key": "10",
+   "count": 564,
+   "name": "2"
+  },
+  {
+   "key": "13",
+   "count": 168,
+   "name": "pAshupatasUtram"
+  },
+  {
+   "key": "14",
+   "count": 390,
+   "name": "yogasUtrANi sasvara"
+  },
+  {
+   "key": "15",
+   "count": 566,
+   "name": "bhrigusUtram"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "sd-shatinamavali",
+ "title": "Shatinamavali stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 9,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "3",
+   "count": 8,
+   "name": "shrIkaNThatrishatInAmAvaliH"
+  },
+  {
+   "key": "19",
+   "count": 1,
+   "name": "subrahmaNyasammelanatrishatI"
+  }
+ ]
+}

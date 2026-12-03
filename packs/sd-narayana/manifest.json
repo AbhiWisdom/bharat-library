@@ -1,0 +1,58 @@
+{
+ "id": "sd-narayana",
+ "title": "Narayana stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 315,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "nArAyaNAShTaka"
+  },
+  {
+   "key": "4",
+   "count": 42,
+   "name": "narayana-kavacha"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "krishnastotranArAyaNaBVP"
+  },
+  {
+   "key": "8",
+   "count": 40,
+   "name": "lakShmInArAyaNakavacham"
+  },
+  {
+   "key": "9",
+   "count": 37,
+   "name": "OMnamonArAyaNAyaaShTAksharamantramAhAtmya"
+  },
+  {
+   "key": "10",
+   "count": 38,
+   "name": "nArAyaNastutibrahmoktaNP"
+  },
+  {
+   "key": "11",
+   "count": 42,
+   "name": "naaraayanavarma"
+  },
+  {
+   "key": "12",
+   "count": 100,
+   "name": "nArAyaNasahasranAmastotraLNsaMhitA"
+  }
+ ]
+}

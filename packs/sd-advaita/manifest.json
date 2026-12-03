@@ -1,0 +1,33 @@
+{
+ "id": "sd-advaita",
+ "title": "Advaita texts",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 292,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 70,
+   "name": "paJNchi"
+  },
+  {
+   "key": "4",
+   "count": 154,
+   "name": "svAtmanirUpaNam"
+  },
+  {
+   "key": "5",
+   "count": 68,
+   "name": "svatmaprakashika"
+  }
+ ]
+}

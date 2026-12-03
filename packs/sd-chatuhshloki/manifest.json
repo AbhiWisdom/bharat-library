@@ -1,0 +1,48 @@
+{
+ "id": "sd-chatuhshloki",
+ "title": "Chatuhshloki stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 36,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 7,
+   "name": "chatushshlokIbhAgavatam"
+  },
+  {
+   "key": "2",
+   "count": 4,
+   "name": "chatuHshlokI2"
+  },
+  {
+   "key": "3",
+   "count": 4,
+   "name": "yamunAchatuShpadI"
+  },
+  {
+   "key": "4",
+   "count": 4,
+   "name": "rAmAnujachatuHshlokI"
+  },
+  {
+   "key": "5",
+   "count": 4,
+   "name": "viShNustutiHvRRitra"
+  },
+  {
+   "key": "6",
+   "count": 13,
+   "name": "vRRitrachatuHshlokIkArikAH"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "sd-bhajana",
+ "title": "Bhajana stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 42,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 10,
+   "name": "jalandharAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 7,
+   "name": "akkalakoTasvAmIbhajan2"
+  },
+  {
+   "key": "4",
+   "count": 1,
+   "name": "narayanam"
+  },
+  {
+   "key": "6",
+   "count": 24,
+   "name": "rAmanAmasankIrtanam"
+  }
+ ]
+}

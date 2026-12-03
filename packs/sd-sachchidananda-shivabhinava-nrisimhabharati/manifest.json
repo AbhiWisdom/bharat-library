@@ -1,0 +1,368 @@
+{
+ "id": "sd-sachchidananda-shivabhinava-nrisimhabharati",
+ "title": "Sachchidananda Shivabhinava Nrisimhabharati",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 787,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 7,
+   "name": "upashAntyaShTakam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "kaNThAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "kamalajadayitAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 16,
+   "name": "kamalajadayitAShTakamsArtham"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "kAntimatIshvaryaShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "kAlabhairavAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "kAlAntakAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "chandrachUDAlAShTakam"
+  },
+  {
+   "key": "9",
+   "count": 7,
+   "name": "devIdhAmAShTakam"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "dvinetrashambhustutiH"
+  },
+  {
+   "key": "11",
+   "count": 10,
+   "name": "narasiMhabhAratIpAdAShTakam"
+  },
+  {
+   "key": "12",
+   "count": 9,
+   "name": "pRRithvIdhararAjaputryaShTakam"
+  },
+  {
+   "key": "13",
+   "count": 8,
+   "name": "prapanchamAtApitraShTakam"
+  },
+  {
+   "key": "14",
+   "count": 9,
+   "name": "bhavabandhamuktyaShTakam"
+  },
+  {
+   "key": "15",
+   "count": 9,
+   "name": "bhavasodaryaShTakam"
+  },
+  {
+   "key": "16",
+   "count": 8,
+   "name": "mAtRRipadapankajAShTakam"
+  },
+  {
+   "key": "17",
+   "count": 8,
+   "name": "vidyAtIrthAShTakam"
+  },
+  {
+   "key": "18",
+   "count": 16,
+   "name": "rAjarAjeshvarIShoDashI"
+  },
+  {
+   "key": "20",
+   "count": 8,
+   "name": "gurupAdukAstotram2"
+  },
+  {
+   "key": "21",
+   "count": 10,
+   "name": "gurusuvarNamAlAstotram"
+  },
+  {
+   "key": "22",
+   "count": 18,
+   "name": "gurustutiH"
+  },
+  {
+   "key": "24",
+   "count": 10,
+   "name": "vidyAtIrthapadAravindastutiH"
+  },
+  {
+   "key": "25",
+   "count": 8,
+   "name": "shankarAchAryasuvarNamAlAstavaH"
+  },
+  {
+   "key": "26",
+   "count": 27,
+   "name": "shankarAchAryastotrakadambam"
+  },
+  {
+   "key": "27",
+   "count": 37,
+   "name": "shankarAryapadAvalambastavaH"
+  },
+  {
+   "key": "28",
+   "count": 8,
+   "name": "shankarAryapadAvalamvasuvarNamAlAstutiH"
+  },
+  {
+   "key": "29",
+   "count": 45,
+   "name": "sadAshivendrastavaH"
+  },
+  {
+   "key": "30",
+   "count": 5,
+   "name": "durgAstavaH"
+  },
+  {
+   "key": "31",
+   "count": 1,
+   "name": "gaNeshastavaH"
+  },
+  {
+   "key": "32",
+   "count": 4,
+   "name": "gokarNagaNAdhipatistuti"
+  },
+  {
+   "key": "33",
+   "count": 1,
+   "name": "ratnagarbhaherambastavaH"
+  },
+  {
+   "key": "34",
+   "count": 1,
+   "name": "vinAyakastutiH"
+  },
+  {
+   "key": "35",
+   "count": 9,
+   "name": "sarvamangalAmahAbaleshvarastavaH"
+  },
+  {
+   "key": "37",
+   "count": 10,
+   "name": "gaurIgirIshakalyANastavaH"
+  },
+  {
+   "key": "38",
+   "count": 5,
+   "name": "jagadambAstutiH2"
+  },
+  {
+   "key": "39",
+   "count": 4,
+   "name": "pArvatIshrIkaNThastutiH"
+  },
+  {
+   "key": "40",
+   "count": 4,
+   "name": "pArvatIshrIkaNThastotram"
+  },
+  {
+   "key": "43",
+   "count": 14,
+   "name": "shivAstutikadambam"
+  },
+  {
+   "key": "44",
+   "count": 4,
+   "name": "akhilANDadevIjambukeshvarastutiH"
+  },
+  {
+   "key": "46",
+   "count": 14,
+   "name": "AtmastavaH"
+  },
+  {
+   "key": "47",
+   "count": 18,
+   "name": "AtmAvabodhanastotram"
+  },
+  {
+   "key": "48",
+   "count": 5,
+   "name": "AryAmbikAshankarashAradAstotram"
+  },
+  {
+   "key": "49",
+   "count": 4,
+   "name": "RRishyashRRingeshvarastutiH"
+  },
+  {
+   "key": "50",
+   "count": 6,
+   "name": "kaNTheshastutiH"
+  },
+  {
+   "key": "51",
+   "count": 6,
+   "name": "kaNTheshastotram"
+  },
+  {
+   "key": "52",
+   "count": 13,
+   "name": "kAmeshvarastotram"
+  },
+  {
+   "key": "53",
+   "count": 17,
+   "name": "kArtikeyastotrakadambam"
+  },
+  {
+   "key": "57",
+   "count": 4,
+   "name": "gaurIshastutiH"
+  },
+  {
+   "key": "58",
+   "count": 7,
+   "name": "chandramaulIshastotram"
+  },
+  {
+   "key": "59",
+   "count": 27,
+   "name": "dakShiNAsyanakShatramAlAstotram"
+  },
+  {
+   "key": "62",
+   "count": 1,
+   "name": "nRRisiMhastotram"
+  },
+  {
+   "key": "64",
+   "count": 1,
+   "name": "paramashivastavaH"
+  },
+  {
+   "key": "65",
+   "count": 1,
+   "name": "puruShArthanirNayaH"
+  },
+  {
+   "key": "67",
+   "count": 5,
+   "name": "malahAnikareshvarastutiH"
+  },
+  {
+   "key": "69",
+   "count": 1,
+   "name": "ranganAthastavaH"
+  },
+  {
+   "key": "73",
+   "count": 38,
+   "name": "vANIpANyavalambastutiH"
+  },
+  {
+   "key": "74",
+   "count": 18,
+   "name": "vANIprashnamAlAstavaH"
+  },
+  {
+   "key": "75",
+   "count": 4,
+   "name": "vANIsharaNAgatistotram"
+  },
+  {
+   "key": "76",
+   "count": 4,
+   "name": "vidhimAnasahaMsAstotram"
+  },
+  {
+   "key": "77",
+   "count": 4,
+   "name": "shambhustavaH"
+  },
+  {
+   "key": "79",
+   "count": 36,
+   "name": "shAradAmbAstotramAlikA"
+  },
+  {
+   "key": "81",
+   "count": 1,
+   "name": "shAradAstavaH2"
+  },
+  {
+   "key": "82",
+   "count": 11,
+   "name": "shAradAstavaH3"
+  },
+  {
+   "key": "83",
+   "count": 18,
+   "name": "shAradAstavakadambam"
+  },
+  {
+   "key": "84",
+   "count": 4,
+   "name": "shAradAstutiH"
+  },
+  {
+   "key": "86",
+   "count": 14,
+   "name": "shAradAstutiH3"
+  },
+  {
+   "key": "88",
+   "count": 53,
+   "name": "shAradAstotram3"
+  },
+  {
+   "key": "89",
+   "count": 33,
+   "name": "shivasuvarNamAlAstavaH"
+  },
+  {
+   "key": "90",
+   "count": 1,
+   "name": "shivastutiH"
+  },
+  {
+   "key": "92",
+   "count": 19,
+   "name": "shivastutikadambam"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "sd-raghunathaji",
+ "title": "Raghunathaji stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 119,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "kRRiShNachandrAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "kRRiShNasharaNAShTaka"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "gokuleshAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "yamunAShTakam1"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "viThThaleshAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "gopAlastavaH2"
+  },
+  {
+   "key": "7",
+   "count": 12,
+   "name": "gopAlastavaH"
+  },
+  {
+   "key": "8",
+   "count": 30,
+   "name": "nAmaratnAkhyastotram"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "vahnisUnustavaH"
+  },
+  {
+   "key": "10",
+   "count": 7,
+   "name": "viThThalastotram"
+  },
+  {
+   "key": "11",
+   "count": 10,
+   "name": "viThThaleshastavaH"
+  }
+ ]
+}

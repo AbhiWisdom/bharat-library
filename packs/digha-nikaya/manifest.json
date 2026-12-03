@@ -1,0 +1,189 @@
+{
+ "id": "digha-nikaya",
+ "title": "Dīgha Nikāya — Long Discourses",
+ "title_dev": "दीघनिकाय",
+ "group": "Pali Canon",
+ "lang": "pi",
+ "format": "suttacentral",
+ "complete": true,
+ "source": {
+  "title": "SuttaCentral — Mahāsaṅgīti Pali; English by Bhikkhu Sujato",
+  "url": "https://suttacentral.net",
+  "licence": "CC0 1.0 (public domain)"
+ },
+ "public": true,
+ "verse_count": 791,
+ "has_english": 774,
+ "chapters": [
+  {
+   "key": "dn1",
+   "count": 3,
+   "name": "The Divine Net"
+  },
+  {
+   "key": "dn2",
+   "count": 102,
+   "name": "The Fruits of the Ascetic Life"
+  },
+  {
+   "key": "dn3",
+   "count": 2,
+   "name": "With Ambaṭṭha"
+  },
+  {
+   "key": "dn4",
+   "count": 27,
+   "name": "With Soṇadaṇḍa"
+  },
+  {
+   "key": "dn5",
+   "count": 30,
+   "name": "With Kūṭadanta"
+  },
+  {
+   "key": "dn6",
+   "count": 19,
+   "name": "With Mahāli"
+  },
+  {
+   "key": "dn7",
+   "count": 5,
+   "name": "With Jāliya"
+  },
+  {
+   "key": "dn8",
+   "count": 24,
+   "name": "The Lion’s Roar to the Naked Ascetic Kassapa"
+  },
+  {
+   "key": "dn9",
+   "count": 56,
+   "name": "With Poṭṭhapāda"
+  },
+  {
+   "key": "dn10",
+   "count": 2,
+   "name": "With Subha"
+  },
+  {
+   "key": "dn11",
+   "count": 28,
+   "name": "With Kevaḍḍha"
+  },
+  {
+   "key": "dn12",
+   "count": 23,
+   "name": "With Lohicca"
+  },
+  {
+   "key": "dn13",
+   "count": 48,
+   "name": "Experts in the Three Vedas"
+  },
+  {
+   "key": "dn14",
+   "count": 3,
+   "name": "The Great Discourse on Traces Left Behind"
+  },
+  {
+   "key": "dn15",
+   "count": 36,
+   "name": "The Great Discourse on Causation"
+  },
+  {
+   "key": "dn16",
+   "count": 6,
+   "name": "The Great Discourse on the Buddha’s Extinguishment"
+  },
+  {
+   "key": "dn17",
+   "count": 2,
+   "name": "King Mahāsudassana"
+  },
+  {
+   "key": "dn18",
+   "count": 29,
+   "name": "With Janavasabha"
+  },
+  {
+   "key": "dn19",
+   "count": 62,
+   "name": "The Great Steward"
+  },
+  {
+   "key": "dn20",
+   "count": 22,
+   "name": "The Great Congregation"
+  },
+  {
+   "key": "dn21",
+   "count": 2,
+   "name": "Sakka’s Questions"
+  },
+  {
+   "key": "dn22",
+   "count": 22,
+   "name": "The Longer Discourse on Mindfulness Meditation"
+  },
+  {
+   "key": "dn23",
+   "count": 35,
+   "name": "With Pāyāsi"
+  },
+  {
+   "key": "dn24",
+   "count": 2,
+   "name": "About Pāṭikaputta"
+  },
+  {
+   "key": "dn25",
+   "count": 24,
+   "name": "The Lion’s Roar at the Monastery of Lady Udumbarikā"
+  },
+  {
+   "key": "dn26",
+   "count": 28,
+   "name": "The Wheel-Turning Monarch"
+  },
+  {
+   "key": "dn27",
+   "count": 32,
+   "name": "What Came First"
+  },
+  {
+   "key": "dn28",
+   "count": 21,
+   "name": "Inspiring Confidence"
+  },
+  {
+   "key": "dn29",
+   "count": 41,
+   "name": "An Impressive Discourse"
+  },
+  {
+   "key": "dn30",
+   "count": 2,
+   "name": "The Marks of a Great Man"
+  },
+  {
+   "key": "dn31",
+   "count": 35,
+   "name": "Advice to Sigālaka"
+  },
+  {
+   "key": "dn32",
+   "count": 13,
+   "name": "The Āṭānāṭiya Protection"
+  },
+  {
+   "key": "dn33",
+   "count": 3,
+   "name": "Reciting in Concert"
+  },
+  {
+   "key": "dn34",
+   "count": 2,
+   "name": "Up to Ten"
+  }
+ ]
+}

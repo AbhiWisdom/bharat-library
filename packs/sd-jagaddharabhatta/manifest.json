@@ -1,0 +1,38 @@
+{
+ "id": "sd-jagaddharabhatta",
+ "title": "Jagaddharabhatta stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1505,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "harAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 24,
+   "name": "ardhanArIshvarastotram4"
+  },
+  {
+   "key": "3",
+   "count": 31,
+   "name": "bhagavadrUpavarNanam"
+  },
+  {
+   "key": "4",
+   "count": 1442,
+   "name": "stutikusumAnjaliH"
+  }
+ ]
+}

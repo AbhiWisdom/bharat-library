@@ -1,0 +1,108 @@
+{
+ "id": "sd-yoga",
+ "title": "Yoga texts",
+ "title_dev": "",
+ "group": "Yoga",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 2612,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 84,
+   "name": "mahArthamanjarI"
+  },
+  {
+   "key": "3",
+   "count": 45,
+   "name": "mAnamAlAAnandatIrtha"
+  },
+  {
+   "key": "5",
+   "count": 644,
+   "name": "shivasaMhitA"
+  },
+  {
+   "key": "7",
+   "count": 100,
+   "name": "gorakShashatakam2"
+  },
+  {
+   "key": "8",
+   "count": 26,
+   "name": "shivayogadarpaNam"
+  },
+  {
+   "key": "9",
+   "count": 394,
+   "name": "shivasvarodayaH"
+  },
+  {
+   "key": "10",
+   "count": 38,
+   "name": "shhattrim"
+  },
+  {
+   "key": "11",
+   "count": 95,
+   "name": "Adi_antya"
+  },
+  {
+   "key": "12",
+   "count": 16,
+   "name": "adhyatma"
+  },
+  {
+   "key": "15",
+   "count": 30,
+   "name": "aNu_bhAshhya"
+  },
+  {
+   "key": "16",
+   "count": 14,
+   "name": "hastaam"
+  },
+  {
+   "key": "18",
+   "count": 16,
+   "name": "manomImAMsA"
+  },
+  {
+   "key": "19",
+   "count": 25,
+   "name": "yogakalpadruma"
+  },
+  {
+   "key": "20",
+   "count": 503,
+   "name": "yogayAjnyavalkya"
+  },
+  {
+   "key": "21",
+   "count": 133,
+   "name": "yogarahasya"
+  },
+  {
+   "key": "22",
+   "count": 21,
+   "name": "yogarAjopaniShat"
+  },
+  {
+   "key": "24",
+   "count": 33,
+   "name": "yogavishaya"
+  },
+  {
+   "key": "25",
+   "count": 395,
+   "name": "hyp"
+  }
+ ]
+}

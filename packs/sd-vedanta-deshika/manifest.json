@@ -1,0 +1,173 @@
+{
+ "id": "sd-vedanta-deshika",
+ "title": "Vedanta Deshika",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1938,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 10,
+   "name": "aShTabhujAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "kAmAsikAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 28,
+   "name": "vedAntadeshikAShTottarashatanAmastotram1"
+  },
+  {
+   "key": "6",
+   "count": 4,
+   "name": "vedAntadeshikAShTottarashatanAmAvaliH1"
+  },
+  {
+   "key": "8",
+   "count": 7,
+   "name": "garuDadaNDaka"
+  },
+  {
+   "key": "9",
+   "count": 10,
+   "name": "nyAsadashakam"
+  },
+  {
+   "key": "10",
+   "count": 13,
+   "name": "dashAvatArastotram4"
+  },
+  {
+   "key": "11",
+   "count": 52,
+   "name": "garuDapanchAshatstotram"
+  },
+  {
+   "key": "12",
+   "count": 21,
+   "name": "vedAntadeshikamangalAnushAsanam"
+  },
+  {
+   "key": "13",
+   "count": 12,
+   "name": "bhagavaddhyAnasopAnam"
+  },
+  {
+   "key": "15",
+   "count": 110,
+   "name": "haMsasandeshaH"
+  },
+  {
+   "key": "16",
+   "count": 21,
+   "name": "gopaala20"
+  },
+  {
+   "key": "18",
+   "count": 25,
+   "name": "shriistuti"
+  },
+  {
+   "key": "19",
+   "count": 1,
+   "name": "divyadeshamaNgalAshAsanashlokAH"
+  },
+  {
+   "key": "20",
+   "count": 32,
+   "name": "nyAsatilakam"
+  },
+  {
+   "key": "22",
+   "count": 74,
+   "name": "yatirAjasaptatiH"
+  },
+  {
+   "key": "23",
+   "count": 1008,
+   "name": "pAdukAsahasram"
+  },
+  {
+   "key": "24",
+   "count": 59,
+   "name": "sharaNAgatidIpikA"
+  },
+  {
+   "key": "26",
+   "count": 6,
+   "name": "vairAgyapanchakam"
+  },
+  {
+   "key": "27",
+   "count": 53,
+   "name": "devanAyakapanchAshatstavaH"
+  },
+  {
+   "key": "28",
+   "count": 51,
+   "name": "varadarAjapanchAshat"
+  },
+  {
+   "key": "31",
+   "count": 108,
+   "name": "dayAshatakam"
+  },
+  {
+   "key": "32",
+   "count": 29,
+   "name": "abhItistavaH"
+  },
+  {
+   "key": "33",
+   "count": 33,
+   "name": "stotram"
+  },
+  {
+   "key": "34",
+   "count": 29,
+   "name": "godAstutiH"
+  },
+  {
+   "key": "36",
+   "count": 28,
+   "name": "dehalIshastutiH"
+  },
+  {
+   "key": "37",
+   "count": 10,
+   "name": "paramArthastutiH"
+  },
+  {
+   "key": "38",
+   "count": 33,
+   "name": "bhUstutiH"
+  },
+  {
+   "key": "39",
+   "count": 33,
+   "name": "rAmapAdukAstotram"
+  },
+  {
+   "key": "40",
+   "count": 19,
+   "name": "ShoDashAyudhastotram"
+  },
+  {
+   "key": "41",
+   "count": 10,
+   "name": "haristotrambhaktechChApUrtikaram"
+  }
+ ]
+}

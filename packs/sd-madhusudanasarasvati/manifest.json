@@ -1,0 +1,28 @@
+{
+ "id": "sd-madhusudanasarasvati",
+ "title": "Madhusudanasarasvati",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 249,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 102,
+   "name": "AnandamandAkinI"
+  },
+  {
+   "key": "4",
+   "count": 147,
+   "name": "bhaktirasaayana"
+  }
+ ]
+}

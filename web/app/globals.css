@@ -1,0 +1,121 @@
+:root {
+  --bg: #fbfaf7;
+  --card: #ffffff;
+  --ink: #1d1d1f;
+  --soft: #6e6e73;
+  --line: #e8e6e1;
+  --accent: #b4561f;
+  --radius: 14px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); }
+body { font-family: var(--font-sans), -apple-system, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+
+.top { position: sticky; top: 0; z-index: 5; background: rgba(251, 250, 247, 0.92);
+  border-bottom: 1px solid var(--line); padding: 14px 24px; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.brand { font-weight: 600; letter-spacing: -0.01em; }
+.install { position: relative; }
+.install button { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 6px 14px;
+  font: inherit; font-size: 13px; color: var(--accent); cursor: pointer; }
+.install-tip { position: absolute; right: 0; top: 38px; white-space: nowrap; background: var(--ink); color: #fff;
+  font-size: 13px; padding: 8px 12px; border-radius: 10px; }
+.brand-dev { font-family: var(--font-dev); color: var(--accent); margin-right: 6px; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 32px 24px 80px; }
+
+.hero { padding: 40px 0 24px; }
+.hero h1 { font-size: clamp(32px, 5vw, 52px); letter-spacing: -0.025em; margin: 0 0 12px; line-height: 1.08; }
+.hero.small h1 { font-size: clamp(28px, 4vw, 40px); }
+.hero-dev { font-family: var(--font-dev); font-size: 22px; color: var(--accent); margin-bottom: 6px; }
+.lead { color: var(--soft); font-size: 18px; margin: 0; line-height: 1.5; }
+.source { color: var(--soft); font-size: 13px; margin-top: 12px; }
+.crumbs { font-size: 14px; color: var(--soft); }
+.crumbs a:hover { color: var(--accent); }
+
+.group { margin-top: 36px; }
+.group-title span { color: var(--line); margin-left: 4px; }
+.lib-tools { position: sticky; top: 53px; z-index: 4; background: var(--bg); padding: 12px 0; }
+.lib-search { width: 100%; font: inherit; font-size: 16px; padding: 12px 16px; border-radius: 12px;
+  border: 1px solid var(--line); background: var(--card); outline: none; }
+.lib-search:focus { border-color: var(--accent); }
+.lib-groups { display: flex; gap: 6px; overflow-x: auto; margin-top: 10px; padding-bottom: 2px; }
+.lib-groups button { flex: none; border: 1px solid var(--line); background: var(--card); border-radius: 999px;
+  padding: 5px 12px; font: inherit; font-size: 13px; color: var(--soft); cursor: pointer; }
+.lib-groups button.on { border-color: var(--accent); color: var(--accent); }
+.group-title { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--soft); margin: 0 0 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06); }
+.card-dev { font-family: var(--font-dev); font-size: 22px; color: var(--accent); }
+.card-title { font-weight: 600; font-size: 17px; margin: 4px 0 10px; }
+.card-meta { color: var(--soft); font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.tag { background: #f3ece4; color: var(--accent); border-radius: 999px; padding: 2px 8px; font-size: 11px; }
+.tag.muted { background: #efefef; color: var(--soft); }
+
+.chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; margin-top: 24px; }
+.chapter { display: flex; justify-content: space-between; gap: 8px; background: var(--card);
+  border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 14px; }
+.chapter:hover { border-color: var(--accent); }
+.chapter .count { color: var(--soft); }
+
+.ch-group { margin-top: 28px; }
+.ch-group-title { font-size: 17px; margin: 0 0 10px; display: flex; gap: 10px; align-items: baseline; }
+.ch-group-title span { font-size: 13px; color: var(--soft); font-weight: 400; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { min-width: 46px; text-align: center; background: var(--card); border: 1px solid var(--line);
+  border-radius: 8px; padding: 7px 10px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+.chapter-head { padding: 28px 0 8px; }
+.chapter-head h1 { font-size: 32px; margin: 0 0 6px; letter-spacing: -0.02em; }
+.play-btn { display: inline-block; margin-top: 4px; border: 0; font: inherit; cursor: pointer; padding: 10px 22px; border-radius: 999px; background: var(--ink);
+  color: #fff; font-size: 14px; transition: transform 0.15s ease; }
+.play-btn:hover { transform: translateY(-1px); }
+.visits { display: block; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.toggles { display: flex; gap: 8px; margin: 16px 0 8px; }
+.toggles button { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 6px 14px;
+  font: inherit; font-size: 13px; color: var(--soft); cursor: pointer; }
+.toggles button.on { border-color: var(--accent); color: var(--accent); }
+
+.verses { list-style: none; padding: 0; margin: 0; }
+.verse { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px 24px; margin: 12px 0; scroll-margin-top: 80px; }
+.verse:target { border-color: var(--accent); }
+.ref { font-size: 12px; color: var(--soft); font-variant-numeric: tabular-nums; }
+.speaker { font-family: var(--font-dev); color: var(--accent); margin-top: 8px; }
+.dev { font-family: var(--font-dev); font-size: 22px; line-height: 1.75; white-space: pre-line; margin: 10px 0 0; }
+.iast { font-style: italic; color: #4a4a4f; white-space: pre-line; line-height: 1.6; margin: 10px 0 0; }
+.en { line-height: 1.6; margin: 12px 0 0; padding-top: 12px; border-top: 1px solid var(--line); }
+.listen { margin-top: 12px; border: 1px solid var(--line); background: var(--card); border-radius: 999px;
+  padding: 6px 14px; font: inherit; font-size: 13px; color: var(--accent); cursor: pointer; }
+.listen.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.pager { display: flex; justify-content: space-between; gap: 16px; margin-top: 28px; font-size: 14px; color: var(--accent); }
+
+@media (max-width: 600px) {
+  .wrap { padding: 20px 16px 60px; }
+  .verse { padding: 18px; }
+  .dev { font-size: 20px; }
+}
+
+/* Save, continue, my library */
+.save-btn { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 6px 14px; font: inherit;
+  font-size: 13px; color: var(--soft); cursor: pointer; }
+.save-btn.on { color: var(--accent); border-color: var(--accent); }
+.save-btn.small { padding: 5px 10px; margin-top: 12px; }
+.verse-actions { display: flex; gap: 8px; align-items: center; }
+.head-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 4px 0 8px; }
+.continue { display: inline-flex; align-items: center; gap: 10px; margin-top: 12px; padding: 9px 16px; border-radius: 999px;
+  background: #f1e9de; font-size: 14px; max-width: 100%; }
+.continue-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
+.continue-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.me-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 28px; }
+.me-row { display: flex; justify-content: space-between; gap: 12px; padding: 14px 16px; border: 1px solid var(--line);
+  border-radius: 12px; background: var(--card); }
+.me-row span { color: var(--soft); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 50%; }
+.me-section .group-title span { color: var(--soft); margin-left: 4px; }
+.me-empty { font-size: 15px; margin-bottom: 28px; }
+/* Texts whose original is not in Devanagari: swap the "dev" font for the whole text (see TextFrame). */
+.script-guru { --font-dev: var(--font-guru), 'Gurmukhi MN', serif; }
+.script-taml { --font-dev: var(--font-taml), 'Tamil Sangam MN', serif; }
+.script-latn { --font-dev: var(--font-sans), serif; }

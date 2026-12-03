@@ -1,0 +1,43 @@
+{
+ "id": "sd-ananda-tirtha",
+ "title": "Ananda Tirtha",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 238,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 15,
+   "name": "krishna_jayanti"
+  },
+  {
+   "key": "3",
+   "count": 129,
+   "name": "dvAdasha_stotra"
+  },
+  {
+   "key": "4",
+   "count": 33,
+   "name": "venkaTeshakShamAtrayastriMshachChlokI"
+  },
+  {
+   "key": "5",
+   "count": 50,
+   "name": "sundarakANDarAmAyaNanirNaya"
+  },
+  {
+   "key": "6",
+   "count": 11,
+   "name": "hanumatprashaMsanam"
+  }
+ ]
+}

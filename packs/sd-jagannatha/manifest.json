@@ -1,0 +1,88 @@
+{
+ "id": "sd-jagannatha",
+ "title": "Jagannatha stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 114,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "jagannAthAShTakam2"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "jagannAthAShTakam3"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "jagannAthAShTakam4"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "pUrNabrahmastotragItam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "sumadhurAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 22,
+   "name": "jagannAthadaNDakam"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "jagannAthaprArthanA"
+  },
+  {
+   "key": "8",
+   "count": 5,
+   "name": "jagannAthagItAmRRitam"
+  },
+  {
+   "key": "10",
+   "count": 7,
+   "name": "jagannAthagItAmRRitam3"
+  },
+  {
+   "key": "11",
+   "count": 4,
+   "name": "jagannAthagItAmRRitam4"
+  },
+  {
+   "key": "12",
+   "count": 4,
+   "name": "jagannAthagItAmRRitam5"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "jagannAthanavakam"
+  },
+  {
+   "key": "14",
+   "count": 5,
+   "name": "jagannAthapanchakam"
+  },
+  {
+   "key": "16",
+   "count": 7,
+   "name": "jagannaatha1"
+  }
+ ]
+}

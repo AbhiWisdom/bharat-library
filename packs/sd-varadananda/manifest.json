@@ -1,0 +1,143 @@
+{
+ "id": "sd-varadananda",
+ "title": "Varadananda stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 374,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "amaranAthArtikyam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "amaranAthAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "gurugajAnanAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "gurugajAnanAShTakam2"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "tukArAmAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "namaHshivAyasarvadAmarAThI"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "rukmiNIstavanam"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "vAmanashAstrIstotram"
+  },
+  {
+   "key": "9",
+   "count": 108,
+   "name": "varadanArAyaNaprArthanAnAmAvaliH"
+  },
+  {
+   "key": "10",
+   "count": 6,
+   "name": "vandevaradAnandam"
+  },
+  {
+   "key": "12",
+   "count": 7,
+   "name": "varadAnandashubhechChApaLasule"
+  },
+  {
+   "key": "13",
+   "count": 12,
+   "name": "sadgurudAsagaNuvandanam"
+  },
+  {
+   "key": "14",
+   "count": 15,
+   "name": "samartharAmadAsastotram2"
+  },
+  {
+   "key": "15",
+   "count": 15,
+   "name": "jnAneshvarastotram"
+  },
+  {
+   "key": "16",
+   "count": 18,
+   "name": "kRRiShNakathAmRRitamangalashlokAH"
+  },
+  {
+   "key": "17",
+   "count": 29,
+   "name": "rAmakRRiShNaharimarAThI"
+  },
+  {
+   "key": "18",
+   "count": 5,
+   "name": "lakShmIkRRipAprArthanA"
+  },
+  {
+   "key": "19",
+   "count": 17,
+   "name": "surakandAdevIstavaH"
+  },
+  {
+   "key": "20",
+   "count": 8,
+   "name": "rukmiNIstavanam2"
+  },
+  {
+   "key": "21",
+   "count": 22,
+   "name": "godAstotram"
+  },
+  {
+   "key": "22",
+   "count": 11,
+   "name": "jayagovindaharemarAThI"
+  },
+  {
+   "key": "23",
+   "count": 9,
+   "name": "pANDurangastotram"
+  },
+  {
+   "key": "24",
+   "count": 15,
+   "name": "prArthanA"
+  },
+  {
+   "key": "25",
+   "count": 5,
+   "name": "shAradAmbAstutiH"
+  },
+  {
+   "key": "26",
+   "count": 7,
+   "name": "shrInArAyaNajayanArAyaNamarAThI"
+  }
+ ]
+}

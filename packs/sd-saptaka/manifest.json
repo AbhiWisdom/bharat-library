@@ -1,0 +1,63 @@
+{
+ "id": "sd-saptaka",
+ "title": "Saptaka stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 67,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 7,
+   "name": "nRRisiMhasaptakam"
+  },
+  {
+   "key": "3",
+   "count": 7,
+   "name": "dayAnandasaptakam"
+  },
+  {
+   "key": "4",
+   "count": 7,
+   "name": "reNukAsaptakam"
+  },
+  {
+   "key": "5",
+   "count": 7,
+   "name": "jagannAthasaptakam"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "dhanvantarivandanA"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "sharabhanigrahadAruNasaptakam"
+  },
+  {
+   "key": "8",
+   "count": 7,
+   "name": "naTarAjahRRidayabhAvanAsaptakam"
+  },
+  {
+   "key": "9",
+   "count": 7,
+   "name": "saptaratnam"
+  },
+  {
+   "key": "10",
+   "count": 7,
+   "name": "sarasvatIsaptakam"
+  }
+ ]
+}

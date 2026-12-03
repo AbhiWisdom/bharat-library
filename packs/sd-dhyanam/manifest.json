@@ -1,0 +1,308 @@
+{
+ "id": "sd-dhyanam",
+ "title": "Dhyanam stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 760,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "RRiShikashyapaproktaMshivadhyAnam"
+  },
+  {
+   "key": "3",
+   "count": 5,
+   "name": "kamalAkamalAtmikAdhyAnam"
+  },
+  {
+   "key": "4",
+   "count": 12,
+   "name": "kAlIdhyAnam"
+  },
+  {
+   "key": "5",
+   "count": 19,
+   "name": "ChinnamastAdhyAnam"
+  },
+  {
+   "key": "7",
+   "count": 1,
+   "name": "tripurabhairavIdhyAnam"
+  },
+  {
+   "key": "8",
+   "count": 4,
+   "name": "dhUmAvatIdhyAnam"
+  },
+  {
+   "key": "12",
+   "count": 1,
+   "name": "bAlAdhyAnam"
+  },
+  {
+   "key": "13",
+   "count": 22,
+   "name": "bAlAnAmasmaraNapUrvakasvarUpadhyAnam"
+  },
+  {
+   "key": "14",
+   "count": 1,
+   "name": "bhuvaneshvarIdhyAnam"
+  },
+  {
+   "key": "16",
+   "count": 5,
+   "name": "mAtangIdhyAnam"
+  },
+  {
+   "key": "17",
+   "count": 1,
+   "name": "ShoDashItripurasundarIdhyAnam"
+  },
+  {
+   "key": "18",
+   "count": 11,
+   "name": "nRRisiMhadhyAnashlokAH"
+  },
+  {
+   "key": "20",
+   "count": 1,
+   "name": "parashurAmadhyAnam"
+  },
+  {
+   "key": "22",
+   "count": 1,
+   "name": "aruNagiridhyAnastutiH"
+  },
+  {
+   "key": "23",
+   "count": 8,
+   "name": "aShTabhairavadhyAnastotram"
+  },
+  {
+   "key": "24",
+   "count": 1,
+   "name": "aShTAkSharIdhyAnam"
+  },
+  {
+   "key": "25",
+   "count": 1,
+   "name": "AtmanAthadhyAnam"
+  },
+  {
+   "key": "26",
+   "count": 1,
+   "name": "AtmanAthadhyAnam2"
+  },
+  {
+   "key": "27",
+   "count": 5,
+   "name": "ApaduddhArakabaTukabhairavadhyAnam"
+  },
+  {
+   "key": "29",
+   "count": 25,
+   "name": "uchChiShTamahAgaNapatidhyAnam"
+  },
+  {
+   "key": "30",
+   "count": 19,
+   "name": "umAmaheshvaradhyAnam"
+  },
+  {
+   "key": "32",
+   "count": 10,
+   "name": "gangAdhyAnam"
+  },
+  {
+   "key": "33",
+   "count": 20,
+   "name": "gaNapatyAdidevatAnAMdhyAnakramaH"
+  },
+  {
+   "key": "34",
+   "count": 47,
+   "name": "gaNeshadhyAnadUrvAdipUjAvidhi"
+  },
+  {
+   "key": "36",
+   "count": 10,
+   "name": "trayodashyAHpradoShakAleshivadhyAnam"
+  },
+  {
+   "key": "37",
+   "count": 6,
+   "name": "durgAdhyAnam"
+  },
+  {
+   "key": "38",
+   "count": 13,
+   "name": "durgAdhyAnam2"
+  },
+  {
+   "key": "39",
+   "count": 42,
+   "name": "devIdhyAnaratnamAlA"
+  },
+  {
+   "key": "40",
+   "count": 10,
+   "name": "dhanvantaridhyAnam"
+  },
+  {
+   "key": "42",
+   "count": 13,
+   "name": "bahurUpagarbhastotradhyAnam"
+  },
+  {
+   "key": "43",
+   "count": 13,
+   "name": "bhagavaddhyAnam"
+  },
+  {
+   "key": "45",
+   "count": 1,
+   "name": "mallArIdhyAnam"
+  },
+  {
+   "key": "46",
+   "count": 11,
+   "name": "mahAmAyAdevIsvarUpadhyAnaM"
+  },
+  {
+   "key": "47",
+   "count": 5,
+   "name": "mahAmRRityunjayadhyAnam"
+  },
+  {
+   "key": "48",
+   "count": 1,
+   "name": "mArtaNDabhairavadhyAnam"
+  },
+  {
+   "key": "49",
+   "count": 4,
+   "name": "mRRityunjayadhyAnam"
+  },
+  {
+   "key": "50",
+   "count": 4,
+   "name": "mohinIrAjadhyAnam"
+  },
+  {
+   "key": "51",
+   "count": 11,
+   "name": "mohinIrAjadhyAnam2"
+  },
+  {
+   "key": "53",
+   "count": 32,
+   "name": "rAmAyaNapaThanopakramopasaMhArakramaH"
+  },
+  {
+   "key": "54",
+   "count": 48,
+   "name": "rAmAyaNapaThanopakramopasaMhArakramaHvaiShNava"
+  },
+  {
+   "key": "55",
+   "count": 45,
+   "name": "rAmAyaNapaThanopakramopasaMhArakramaHmAdhva"
+  },
+  {
+   "key": "56",
+   "count": 17,
+   "name": "lakShmIhayagrIvadhyAnam"
+  },
+  {
+   "key": "57",
+   "count": 15,
+   "name": "vAsudevasyadhyAnaprakAraH"
+  },
+  {
+   "key": "58",
+   "count": 1,
+   "name": "viMshatyakSharIdhyAnam"
+  },
+  {
+   "key": "60",
+   "count": 1,
+   "name": "vIrabhadradhyAnam"
+  },
+  {
+   "key": "62",
+   "count": 33,
+   "name": "kailAsatapashcharyAyAMshivadhyAnam"
+  },
+  {
+   "key": "64",
+   "count": 17,
+   "name": "shivadhyAnam"
+  },
+  {
+   "key": "65",
+   "count": 8,
+   "name": "lakShmIviShNUkRRitashivadhyAnastutiH"
+  },
+  {
+   "key": "66",
+   "count": 42,
+   "name": "shivadhyAnamantrapUjAvashiShThaproktA"
+  },
+  {
+   "key": "67",
+   "count": 70,
+   "name": "IshvaraproktaMshivadhyAnopadesham"
+  },
+  {
+   "key": "68",
+   "count": 14,
+   "name": "shrIkRRiShNadhyAnAni"
+  },
+  {
+   "key": "69",
+   "count": 4,
+   "name": "ShaNmukhadhyAnam"
+  },
+  {
+   "key": "70",
+   "count": 4,
+   "name": "sadAshivadhyAnam1"
+  },
+  {
+   "key": "71",
+   "count": 7,
+   "name": "sadAshivadhyAnam2"
+  },
+  {
+   "key": "72",
+   "count": 8,
+   "name": "sarasvatIdhyAnam"
+  },
+  {
+   "key": "73",
+   "count": 1,
+   "name": "subrahmaNyadhyAnashlokam2"
+  },
+  {
+   "key": "74",
+   "count": 1,
+   "name": "subrahmaNyadhyAnashlokampaLanIkShetra"
+  },
+  {
+   "key": "75",
+   "count": 19,
+   "name": "hanumaddhyAnam2"
+  }
+ ]
+}

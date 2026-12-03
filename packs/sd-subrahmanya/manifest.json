@@ -1,0 +1,293 @@
+{
+ "id": "sd-subrahmanya",
+ "title": "Subrahmanya stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1776,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "kArtikeyAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "guhAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "guhAShTakam2"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "daNDAyudhapANyaShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "murukAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "ShaDAnanAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "ShaNmukhastotramtiruchendUr"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "ShANmAturastavam"
+  },
+  {
+   "key": "9",
+   "count": 8,
+   "name": "subrahmaNyAparAdhakShamApaNastotram"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "subrahmaNyAShTakamkarAvalambastotra"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "subrahmaNyAShTakam2"
+  },
+  {
+   "key": "13",
+   "count": 20,
+   "name": "kArtikeyAShTottarashatanAmastotram"
+  },
+  {
+   "key": "14",
+   "count": 17,
+   "name": "subrahmaNyaShaDakSharAShTottarashatanAmastotram"
+  },
+  {
+   "key": "15",
+   "count": 13,
+   "name": "subrahmaNyAShTottarashatanAmastotram"
+  },
+  {
+   "key": "16",
+   "count": 17,
+   "name": "munibhiHkRRitaMskandashatAShTanAmastotram"
+  },
+  {
+   "key": "17",
+   "count": 21,
+   "name": "skandastotram"
+  },
+  {
+   "key": "18",
+   "count": 23,
+   "name": "vishvAmitraproktaMskandAShTottarashatanAmastotram"
+  },
+  {
+   "key": "25",
+   "count": 4,
+   "name": "ShaNmukhAShTottarashatanAmAvaliH"
+  },
+  {
+   "key": "35",
+   "count": 22,
+   "name": "subrahmaNyakavacham2"
+  },
+  {
+   "key": "36",
+   "count": 90,
+   "name": "subrahmaNyakavacham3"
+  },
+  {
+   "key": "37",
+   "count": 17,
+   "name": "subrahmaNyakavachavidhiH"
+  },
+  {
+   "key": "38",
+   "count": 14,
+   "name": "subrakavacha"
+  },
+  {
+   "key": "39",
+   "count": 18,
+   "name": "gaNeshvarakRRitaMskandakavacham"
+  },
+  {
+   "key": "41",
+   "count": 4,
+   "name": "purandarakRRitaMskandastotram"
+  },
+  {
+   "key": "43",
+   "count": 10,
+   "name": "subrahmaNyamUlamantrastavaH"
+  },
+  {
+   "key": "46",
+   "count": 5,
+   "name": "vandibhiHkRRitAskandavijayagAthA"
+  },
+  {
+   "key": "47",
+   "count": 5,
+   "name": "devaiHkRRitaMskandastotram"
+  },
+  {
+   "key": "50",
+   "count": 48,
+   "name": "guhanAmaskAndasaMgrahaH"
+  },
+  {
+   "key": "54",
+   "count": 7,
+   "name": "sahasranAmAvaliH"
+  },
+  {
+   "key": "58",
+   "count": 48,
+   "name": "skAndasaMgrahaHguhanAmAvaliH"
+  },
+  {
+   "key": "59",
+   "count": 4,
+   "name": "devavandibhiHkRRitaMskandastotram"
+  },
+  {
+   "key": "63",
+   "count": 166,
+   "name": "devasenAsahasranAmastotram"
+  },
+  {
+   "key": "65",
+   "count": 148,
+   "name": "subrasahasra"
+  },
+  {
+   "key": "66",
+   "count": 174,
+   "name": "nAmAvalI"
+  },
+  {
+   "key": "67",
+   "count": 136,
+   "name": "devaiHkRRitaMskandasahasranAmastotram"
+  },
+  {
+   "key": "75",
+   "count": 19,
+   "name": "kumArastutiH"
+  },
+  {
+   "key": "76",
+   "count": 34,
+   "name": "skandastavamvAmadeva"
+  },
+  {
+   "key": "77",
+   "count": 9,
+   "name": "gaNeshvarakRRitaMsubrahmaNyastavaH"
+  },
+  {
+   "key": "78",
+   "count": 4,
+   "name": "jaigIShavyakRRitAskandastutiH"
+  },
+  {
+   "key": "80",
+   "count": 23,
+   "name": "stotram"
+  },
+  {
+   "key": "82",
+   "count": 44,
+   "name": "kumArastavaH"
+  },
+  {
+   "key": "84",
+   "count": 17,
+   "name": "bAhuleyastavaHnIlakaNThatIrthasvAmi"
+  },
+  {
+   "key": "85",
+   "count": 110,
+   "name": "skandavedapAdastavaH"
+  },
+  {
+   "key": "86",
+   "count": 14,
+   "name": "subradhyanam"
+  },
+  {
+   "key": "88",
+   "count": 6,
+   "name": "stotram"
+  },
+  {
+   "key": "89",
+   "count": 9,
+   "name": "kArtikeyastotram2"
+  },
+  {
+   "key": "90",
+   "count": 24,
+   "name": "kumAropaniShat"
+  },
+  {
+   "key": "91",
+   "count": 9,
+   "name": "jayaskandastotram"
+  },
+  {
+   "key": "93",
+   "count": 5,
+   "name": "laghukumArastotranshakra"
+  },
+  {
+   "key": "95",
+   "count": 25,
+   "name": "ShaDAnanastutiH"
+  },
+  {
+   "key": "96",
+   "count": 116,
+   "name": "subrahmaNyakarNAmRRitam"
+  },
+  {
+   "key": "98",
+   "count": 7,
+   "name": "subrahmaNyastotram2"
+  },
+  {
+   "key": "99",
+   "count": 8,
+   "name": "subrahmaNyastotram3"
+  },
+  {
+   "key": "100",
+   "count": 51,
+   "name": "subrahmaNyAkSharamAlikAstotram"
+  },
+  {
+   "key": "101",
+   "count": 119,
+   "name": "skandavedapAdastotram"
+  }
+ ]
+}

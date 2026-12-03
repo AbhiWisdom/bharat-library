@@ -1,0 +1,353 @@
+{
+ "id": "sd-parvati",
+ "title": "Parvati stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1733,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "ambAvandanA"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "avasthAnivedanam"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "AryAbhyarchanA"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "IhAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "umAdevIstotram"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "umAmaheshvarAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "umAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "kamalAmbAShTakam"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "kamalAmbikAstotram"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "gomatyambAShTakam"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "jagadambAjayavAdaH"
+  },
+  {
+   "key": "12",
+   "count": 8,
+   "name": "jagadambAstutiH"
+  },
+  {
+   "key": "13",
+   "count": 8,
+   "name": "pArvatI"
+  },
+  {
+   "key": "14",
+   "count": 8,
+   "name": "pArvatyaShTakam"
+  },
+  {
+   "key": "15",
+   "count": 9,
+   "name": "bhagavatii8"
+  },
+  {
+   "key": "16",
+   "count": 9,
+   "name": "yogAmbAShTakam"
+  },
+  {
+   "key": "17",
+   "count": 9,
+   "name": "shivapurAmbAShTakam"
+  },
+  {
+   "key": "18",
+   "count": 8,
+   "name": "shivAstotram"
+  },
+  {
+   "key": "19",
+   "count": 8,
+   "name": "sakalajananIstavaH"
+  },
+  {
+   "key": "20",
+   "count": 8,
+   "name": "saukhyAShTakam"
+  },
+  {
+   "key": "21",
+   "count": 40,
+   "name": "ardhanAryaShTottarashatanAmastotram"
+  },
+  {
+   "key": "22",
+   "count": 18,
+   "name": "umAShTottarashatanAmastotram"
+  },
+  {
+   "key": "31",
+   "count": 8,
+   "name": "pArvatIstutiH2"
+  },
+  {
+   "key": "32",
+   "count": 5,
+   "name": "pitRRisharmakRRitaMpArvatIstotram"
+  },
+  {
+   "key": "33",
+   "count": 6,
+   "name": "budhAdibhiHkRRitaMshivapArvatIstotram"
+  },
+  {
+   "key": "34",
+   "count": 8,
+   "name": "jaiminimunikRRitaMpArvatIstotram"
+  },
+  {
+   "key": "35",
+   "count": 22,
+   "name": "parAmbikAstutiHbrahmA"
+  },
+  {
+   "key": "36",
+   "count": 7,
+   "name": "pradyumnakRRitaMpArvatIstotram"
+  },
+  {
+   "key": "37",
+   "count": 16,
+   "name": "bhavaaniikavach"
+  },
+  {
+   "key": "38",
+   "count": 39,
+   "name": "himavatAkRRitaMgirijAstotram"
+  },
+  {
+   "key": "40",
+   "count": 158,
+   "name": "pArvatIsahasranAmastotram"
+  },
+  {
+   "key": "41",
+   "count": 4,
+   "name": "andhakakRRitaMpArvatIstotram"
+  },
+  {
+   "key": "42",
+   "count": 17,
+   "name": "devaiHkRRitaMpArvatIstotram"
+  },
+  {
+   "key": "43",
+   "count": 12,
+   "name": "sharmavatIkRRitaMpArvatIstotram"
+  },
+  {
+   "key": "44",
+   "count": 10,
+   "name": "pArvatIstutivIraka"
+  },
+  {
+   "key": "50",
+   "count": 5,
+   "name": "pArvatIpanchakam"
+  },
+  {
+   "key": "51",
+   "count": 32,
+   "name": "annapUrNAstotram4"
+  },
+  {
+   "key": "52",
+   "count": 10,
+   "name": "jnAnaprasUnAmbAstotram"
+  },
+  {
+   "key": "53",
+   "count": 4,
+   "name": "ambAstotram3"
+  },
+  {
+   "key": "57",
+   "count": 20,
+   "name": "ardhanArIshvarastotram3"
+  },
+  {
+   "key": "59",
+   "count": 197,
+   "name": "umAsahasranAmastotram"
+  },
+  {
+   "key": "60",
+   "count": 52,
+   "name": "girijAstutiHdevagaNaiHkRRitA"
+  },
+  {
+   "key": "61",
+   "count": 28,
+   "name": "gauristutiHdevaiHkRRitA"
+  },
+  {
+   "key": "62",
+   "count": 7,
+   "name": "gaurIstavaHkumAravirachitam"
+  },
+  {
+   "key": "63",
+   "count": 16,
+   "name": "gaurIstutiHgaNeshakRRitA"
+  },
+  {
+   "key": "64",
+   "count": 18,
+   "name": "jagadambAstutiH3"
+  },
+  {
+   "key": "65",
+   "count": 10,
+   "name": "devistutiHmunibhiHkRRitA"
+  },
+  {
+   "key": "67",
+   "count": 29,
+   "name": "devIstavaharivaMsha"
+  },
+  {
+   "key": "68",
+   "count": 10,
+   "name": "parvatavardhinyaShTakam"
+  },
+  {
+   "key": "69",
+   "count": 42,
+   "name": "pArvatItapashcharyAvarNanam"
+  },
+  {
+   "key": "70",
+   "count": 15,
+   "name": "pArvatIstavaHkumAravirachitaH"
+  },
+  {
+   "key": "71",
+   "count": 5,
+   "name": "pArvatIstavaHdevaiHkRRitA"
+  },
+  {
+   "key": "72",
+   "count": 6,
+   "name": "pArvatIstotram"
+  },
+  {
+   "key": "73",
+   "count": 214,
+   "name": "bhavaaniisahasra"
+  },
+  {
+   "key": "74",
+   "count": 4,
+   "name": "bhavaaniistuti"
+  },
+  {
+   "key": "75",
+   "count": 7,
+   "name": "menakAnandinIstotram"
+  },
+  {
+   "key": "76",
+   "count": 5,
+   "name": "ratnagarbhAdharAsusmitAshyAmalA"
+  },
+  {
+   "key": "77",
+   "count": 11,
+   "name": "ramAstotram"
+  },
+  {
+   "key": "79",
+   "count": 16,
+   "name": "vindhyavaasini"
+  },
+  {
+   "key": "80",
+   "count": 8,
+   "name": "vindhyeshvarIstotra"
+  },
+  {
+   "key": "81",
+   "count": 328,
+   "name": "shivakAmasundarIsahasranAmastotra"
+  },
+  {
+   "key": "83",
+   "count": 10,
+   "name": "shivagirijAstutiHbRRihadbalakRRitA"
+  },
+  {
+   "key": "84",
+   "count": 15,
+   "name": "shivagaurIstotram"
+  },
+  {
+   "key": "85",
+   "count": 12,
+   "name": "shivashivAstutiHkumArakRRitA"
+  },
+  {
+   "key": "86",
+   "count": 5,
+   "name": "pArvatIkRRitAshivastutiH3"
+  },
+  {
+   "key": "87",
+   "count": 4,
+   "name": "pArvatIkRRitA4shivastutiH"
+  },
+  {
+   "key": "90",
+   "count": 51,
+   "name": "svayamvarampArvati"
+  }
+ ]
+}

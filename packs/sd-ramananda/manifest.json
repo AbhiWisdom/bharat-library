@@ -1,0 +1,448 @@
+{
+ "id": "sd-ramananda",
+ "title": "Ramananda stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1137,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "agradevAchAryAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "anantAnandAchAryAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "anubhavAnandAchAryAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "arjunAchAryAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "alakharAmAchAryAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "karmachandrAchAryAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "kAlUrAmAchAryAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "kIladevAchAryAShTakam"
+  },
+  {
+   "key": "9",
+   "count": 8,
+   "name": "kevalarAmAchAryAShTakam"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "khojIdevAchAryAShTakam"
+  },
+  {
+   "key": "11",
+   "count": 8,
+   "name": "TIlAchAryAShTakam"
+  },
+  {
+   "key": "12",
+   "count": 8,
+   "name": "tanatulasIdAsAchAryAShTakam"
+  },
+  {
+   "key": "13",
+   "count": 8,
+   "name": "divAkarAchAryAShTakam"
+  },
+  {
+   "key": "14",
+   "count": 8,
+   "name": "dundurAmAchAryAShTakam"
+  },
+  {
+   "key": "15",
+   "count": 8,
+   "name": "devamurAridevAchAryAShTakam"
+  },
+  {
+   "key": "16",
+   "count": 9,
+   "name": "namaskArAShTakam"
+  },
+  {
+   "key": "17",
+   "count": 8,
+   "name": "naraharyAnandAchAryAShTakam"
+  },
+  {
+   "key": "18",
+   "count": 8,
+   "name": "nArAyaNAchAryAShTakam"
+  },
+  {
+   "key": "19",
+   "count": 8,
+   "name": "paramAnandAchAryAShTakam"
+  },
+  {
+   "key": "20",
+   "count": 8,
+   "name": "pIpAchAryAShTakam"
+  },
+  {
+   "key": "21",
+   "count": 8,
+   "name": "bhaktachintAmaNistavaH"
+  },
+  {
+   "key": "22",
+   "count": 14,
+   "name": "bhaktasarvasvam"
+  },
+  {
+   "key": "23",
+   "count": 9,
+   "name": "bhagavatsamAshraya"
+  },
+  {
+   "key": "24",
+   "count": 8,
+   "name": "bhagavannArAyaNAchAryAShTakam"
+  },
+  {
+   "key": "25",
+   "count": 8,
+   "name": "bhAvAnandAchAryAShTakam"
+  },
+  {
+   "key": "26",
+   "count": 8,
+   "name": "bhRRingidevAchAryAShTakam"
+  },
+  {
+   "key": "27",
+   "count": 8,
+   "name": "malUkadAsAchAryAShTakam"
+  },
+  {
+   "key": "28",
+   "count": 8,
+   "name": "mithilAmangalaMjangidevAchArya"
+  },
+  {
+   "key": "29",
+   "count": 8,
+   "name": "yatIndrAShTakam"
+  },
+  {
+   "key": "30",
+   "count": 7,
+   "name": "yatIndrAShTAkSharastotram"
+  },
+  {
+   "key": "31",
+   "count": 8,
+   "name": "yogAnandAchAryAShTakam"
+  },
+  {
+   "key": "32",
+   "count": 8,
+   "name": "rAghavachetanAchAryAShTakam"
+  },
+  {
+   "key": "33",
+   "count": 8,
+   "name": "rAmakabIrAchAryAShTakam"
+  },
+  {
+   "key": "34",
+   "count": 8,
+   "name": "rAmarangidevAchAryAShTakam"
+  },
+  {
+   "key": "35",
+   "count": 8,
+   "name": "rAmarAmAyaNIdevAchAryAShTakam"
+  },
+  {
+   "key": "36",
+   "count": 8,
+   "name": "rAmastambhanAchAryAShTakam"
+  },
+  {
+   "key": "37",
+   "count": 8,
+   "name": "shrIrAmAShTakaMkubAchArya"
+  },
+  {
+   "key": "38",
+   "count": 8,
+   "name": "lAhArAmAchAryAShTakam"
+  },
+  {
+   "key": "39",
+   "count": 8,
+   "name": "vijayarAmAchAryAShTakam"
+  },
+  {
+   "key": "40",
+   "count": 9,
+   "name": "shrIrAmapraNAmAShTakaMtanatulasIdAsAchArya"
+  },
+  {
+   "key": "41",
+   "count": 9,
+   "name": "shrIrAmabrahmastavaHdivAkarAchArya"
+  },
+  {
+   "key": "42",
+   "count": 10,
+   "name": "shrIrAmabrahmAShTakaMkAlUrAmAchArya"
+  },
+  {
+   "key": "43",
+   "count": 9,
+   "name": "shrIrAmastavaHdundurAmAchArya"
+  },
+  {
+   "key": "45",
+   "count": 8,
+   "name": "sukhAnandAchAryAShTakam"
+  },
+  {
+   "key": "46",
+   "count": 8,
+   "name": "surasurAnandAchAryAShTakam"
+  },
+  {
+   "key": "47",
+   "count": 8,
+   "name": "haThInArAyaNAchAryAShTakam"
+  },
+  {
+   "key": "48",
+   "count": 8,
+   "name": "hanumadAchAryAShTakam"
+  },
+  {
+   "key": "49",
+   "count": 10,
+   "name": "yatirAjamangalaMbhagavadAchArya"
+  },
+  {
+   "key": "50",
+   "count": 37,
+   "name": "rAmAnandIyadvArAchAryastavaH"
+  },
+  {
+   "key": "51",
+   "count": 22,
+   "name": "shrIsampradAyaguruparamparAstotramagradevAchArya"
+  },
+  {
+   "key": "52",
+   "count": 12,
+   "name": "mArutistavaH2"
+  },
+  {
+   "key": "53",
+   "count": 12,
+   "name": "hanumatprabhustavaHhanumadAchArya"
+  },
+  {
+   "key": "54",
+   "count": 16,
+   "name": "hanumatstavaHhanumadAchArya"
+  },
+  {
+   "key": "56",
+   "count": 7,
+   "name": "ayodhyAmangalaMyogAnandAchArya"
+  },
+  {
+   "key": "57",
+   "count": 7,
+   "name": "tIrtharAjamangalaMhaThInArAyaNAchArya"
+  },
+  {
+   "key": "58",
+   "count": 11,
+   "name": "shrIvaiShNavadharmamangalam"
+  },
+  {
+   "key": "60",
+   "count": 15,
+   "name": "shrIrAmamantrarAjaparamparAstotram"
+  },
+  {
+   "key": "61",
+   "count": 7,
+   "name": "pAdukApanchakaMrAmastambhanAchArya"
+  },
+  {
+   "key": "62",
+   "count": 5,
+   "name": "shrIrAmanAmamAlikAsAketanivAsAchArya"
+  },
+  {
+   "key": "63",
+   "count": 5,
+   "name": "shrIrAmapAdodakapanchakambrahmadAsajI"
+  },
+  {
+   "key": "64",
+   "count": 58,
+   "name": "siddhAntapanchakamvaiShNavAchArya"
+  },
+  {
+   "key": "66",
+   "count": 12,
+   "name": "karmabandhavinAshakastavaHkarmachandrAchArya"
+  },
+  {
+   "key": "67",
+   "count": 21,
+   "name": "gItArthasudhAanubhavAnandAchArya"
+  },
+  {
+   "key": "68",
+   "count": 8,
+   "name": "chatuShpadI"
+  },
+  {
+   "key": "69",
+   "count": 4,
+   "name": "tattvatrayamsAketanivAsAchArya"
+  },
+  {
+   "key": "70",
+   "count": 20,
+   "name": "dharmashikShAvaliHtanatulasIdAsAchArya"
+  },
+  {
+   "key": "71",
+   "count": 16,
+   "name": "prapannasarvasvaM"
+  },
+  {
+   "key": "73",
+   "count": 39,
+   "name": "bhajanaratnAvalI"
+  },
+  {
+   "key": "74",
+   "count": 13,
+   "name": "bhAgavatAnushAsanamyogAnandAchArya"
+  },
+  {
+   "key": "75",
+   "count": 16,
+   "name": "bhAvanAtrayam"
+  },
+  {
+   "key": "76",
+   "count": 13,
+   "name": "mAnavasamIkShAalakharAmAchArya"
+  },
+  {
+   "key": "77",
+   "count": 50,
+   "name": "mumukShasarvasvaMrAmarangidevAchArya"
+  },
+  {
+   "key": "78",
+   "count": 30,
+   "name": "rahasyatrayaagradevAchArya"
+  },
+  {
+   "key": "79",
+   "count": 22,
+   "name": "rAghavaprAptibodhaH"
+  },
+  {
+   "key": "80",
+   "count": 7,
+   "name": "rAghavasharaNAgatiHrAghavachetanAchArya"
+  },
+  {
+   "key": "82",
+   "count": 26,
+   "name": "viraktavaiShNavavivechanamsAketanivAsAchArya"
+  },
+  {
+   "key": "84",
+   "count": 10,
+   "name": "vedAntachintAmaNiHmangalAchAryamahAmunIndra"
+  },
+  {
+   "key": "85",
+   "count": 21,
+   "name": "vaiShNavadinacharyA"
+  },
+  {
+   "key": "87",
+   "count": 54,
+   "name": "vaiShNavadharmopadeshaHmangalAchAryamahAmunIndra"
+  },
+  {
+   "key": "88",
+   "count": 7,
+   "name": "shikShAchintAmaNiHrAmastambhanAchArya"
+  },
+  {
+   "key": "90",
+   "count": 42,
+   "name": "saguNanirguNabrahmAbhedavAdaHmangalAchAryamahAmunIndra"
+  },
+  {
+   "key": "91",
+   "count": 16,
+   "name": "sadvidyArthanirNayaH"
+  },
+  {
+   "key": "92",
+   "count": 11,
+   "name": "sAdhananirNayaHbhRRingidevAchArya"
+  },
+  {
+   "key": "93",
+   "count": 12,
+   "name": "sAdhanabhaktidarpaNamkIladevAchArya"
+  },
+  {
+   "key": "94",
+   "count": 43,
+   "name": "siddhAntadIpakaH"
+  },
+  {
+   "key": "96",
+   "count": 12,
+   "name": "svArAjyAnubhavaH"
+  }
+ ]
+}

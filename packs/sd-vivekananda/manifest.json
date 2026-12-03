@@ -1,0 +1,43 @@
+{
+ "id": "sd-vivekananda",
+ "title": "Vivekananda stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 38,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 4,
+   "name": "rk_hymn_1"
+  },
+  {
+   "key": "2",
+   "count": 4,
+   "name": "rk_hymn_2"
+  },
+  {
+   "key": "3",
+   "count": 7,
+   "name": "ambaastotram"
+  },
+  {
+   "key": "5",
+   "count": 10,
+   "name": "jIvanamuktigItiH"
+  },
+  {
+   "key": "6",
+   "count": 13,
+   "name": "sanyAsigItikA2"
+  }
+ ]
+}

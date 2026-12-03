@@ -1,0 +1,223 @@
+{
+ "id": "sd-venkateshvara",
+ "title": "Venkateshvara stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1424,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 13,
+   "name": "veMkaTeshakavachastotram"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "venkaTeshamangalAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "venkaTeshAShTaka2"
+  },
+  {
+   "key": "4",
+   "count": 12,
+   "name": "venkateshAShTaka"
+  },
+  {
+   "key": "5",
+   "count": 15,
+   "name": "venkaTeshvara108strbrahmANDa"
+  },
+  {
+   "key": "9",
+   "count": 6,
+   "name": "veMkaTeshadvAdashanAmastotram"
+  },
+  {
+   "key": "10",
+   "count": 16,
+   "name": "venkateshastotram"
+  },
+  {
+   "key": "11",
+   "count": 12,
+   "name": "shrInivAsArchAdashakam"
+  },
+  {
+   "key": "13",
+   "count": 6,
+   "name": "venkaTeshanidhyAnam"
+  },
+  {
+   "key": "14",
+   "count": 60,
+   "name": "venkaTeshaprAtaHstutigaruDapurANa"
+  },
+  {
+   "key": "15",
+   "count": 5,
+   "name": "venkateshavajrakavacha"
+  },
+  {
+   "key": "16",
+   "count": 20,
+   "name": "dakShiNasheShAchaleshashrInivAsabhagavanmangalam"
+  },
+  {
+   "key": "17",
+   "count": 70,
+   "name": "venkatsp"
+  },
+  {
+   "key": "19",
+   "count": 5,
+   "name": "veMkaTeshapanchakastotram"
+  },
+  {
+   "key": "21",
+   "count": 99,
+   "name": "venkaTeshvarashatakam"
+  },
+  {
+   "key": "22",
+   "count": 16,
+   "name": "Riddhistava"
+  },
+  {
+   "key": "23",
+   "count": 183,
+   "name": "shrInivAsastava"
+  },
+  {
+   "key": "24",
+   "count": 13,
+   "name": "anjanashailanAthastotram"
+  },
+  {
+   "key": "25",
+   "count": 11,
+   "name": "ujjvalaveMkaTanAthastotram"
+  },
+  {
+   "key": "26",
+   "count": 20,
+   "name": "dakShiNasheShAchaleshashrInivAsabhagavatstotram"
+  },
+  {
+   "key": "27",
+   "count": 66,
+   "name": "vRiShAdrinAthastotram"
+  },
+  {
+   "key": "28",
+   "count": 5,
+   "name": "shrIveMkaTeshatUNakam"
+  },
+  {
+   "key": "30",
+   "count": 14,
+   "name": "veMkaTeshavijayastotram"
+  },
+  {
+   "key": "31",
+   "count": 9,
+   "name": "shrIveMkaTeshavijayAryAsaptavibhaktistotram"
+  },
+  {
+   "key": "32",
+   "count": 122,
+   "name": "venkaTeshasevAkrama"
+  },
+  {
+   "key": "33",
+   "count": 21,
+   "name": "venkaTeshastotram"
+  },
+  {
+   "key": "34",
+   "count": 11,
+   "name": "venkateshvara"
+  },
+  {
+   "key": "36",
+   "count": 30,
+   "name": "venkaTeshastotram6"
+  },
+  {
+   "key": "37",
+   "count": 5,
+   "name": "venkaTeshastotra"
+  },
+  {
+   "key": "39",
+   "count": 25,
+   "name": "shrInivAsastotram"
+  },
+  {
+   "key": "40",
+   "count": 8,
+   "name": "shrInivAsastutiH"
+  },
+  {
+   "key": "41",
+   "count": 32,
+   "name": "dakShiNasheShAchaleshashrInivAsabhagavatsuprabhAtam"
+  },
+  {
+   "key": "42",
+   "count": 4,
+   "name": "shrInivAsaprAtaHsmaraNastotram"
+  },
+  {
+   "key": "43",
+   "count": 48,
+   "name": "venkatesha4"
+  },
+  {
+   "key": "44",
+   "count": 8,
+   "name": "venkaTeshastotram5"
+  },
+  {
+   "key": "46",
+   "count": 8,
+   "name": "vyankaTeshastotram"
+  },
+  {
+   "key": "47",
+   "count": 347,
+   "name": "tattvArthasArAvaliH"
+  },
+  {
+   "key": "48",
+   "count": 10,
+   "name": "veMkaTeshasharaNAgatistotramsaptarShi"
+  },
+  {
+   "key": "50",
+   "count": 11,
+   "name": "venkaTeshvarastutimaNimAlA"
+  },
+  {
+   "key": "51",
+   "count": 26,
+   "name": "venkatesha3"
+  },
+  {
+   "key": "52",
+   "count": 15,
+   "name": "shrInivAsastotramThondaman"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "sd-minakshi",
+ "title": "Minakshi stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 271,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 18,
+   "name": "mInAkShImaNimAlAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "mInAkShyaShTakam"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "mInAkShyaShTakam2"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "mInAkShIstotram3"
+  },
+  {
+   "key": "6",
+   "count": 15,
+   "name": "mInAkShIpanchadashIstotram"
+  },
+  {
+   "key": "7",
+   "count": 12,
+   "name": "mInAkShIdvAdashastotram"
+  },
+  {
+   "key": "8",
+   "count": 122,
+   "name": "mInAkShIshatakam"
+  },
+  {
+   "key": "9",
+   "count": 18,
+   "name": "mInAkShIShoDashopachArastutiH"
+  },
+  {
+   "key": "10",
+   "count": 11,
+   "name": "minsundereshvara"
+  },
+  {
+   "key": "11",
+   "count": 18,
+   "name": "mInAkShIsuprabhAtam"
+  },
+  {
+   "key": "12",
+   "count": 8,
+   "name": "miinaaxii2"
+  },
+  {
+   "key": "13",
+   "count": 7,
+   "name": "mInAkShIstotram2"
+  },
+  {
+   "key": "14",
+   "count": 16,
+   "name": "yogamInAkShI"
+  }
+ ]
+}

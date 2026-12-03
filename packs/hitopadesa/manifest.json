@@ -1,0 +1,39 @@
+{
+ "id": "hitopadesa",
+ "title": "Hitopadeśa",
+ "group": "Kavya & Katha",
+ "format": "dcs",
+ "title_dev": "हितोपदेश",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 718,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "0",
+   "count": 47
+  },
+  {
+   "key": "1",
+   "count": 201
+  },
+  {
+   "key": "2",
+   "count": 175
+  },
+  {
+   "key": "3",
+   "count": 151
+  },
+  {
+   "key": "4",
+   "count": 144
+  }
+ ],
+ "complete": true
+}

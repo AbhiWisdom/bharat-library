@@ -1,0 +1,17 @@
+# secrets
+.env
+.env.*
+!.env.example
+# build output and installs
+node_modules/
+web/.next/
+web/.next-build/
+web/out/
+.venv/
+__pycache__/
+# generated audio and server state
+web/public/media/
+web/public/stats.json
+*.log
+*.pid
+.DS_Store

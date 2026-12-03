@@ -1,0 +1,148 @@
+{
+ "id": "sd-sahasranamavali",
+ "title": "Sahasranamavali stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 613,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "parashurAmasahasranAmAvalI"
+  },
+  {
+   "key": "3",
+   "count": 6,
+   "name": "nAmAvalI"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "nAmAvalI"
+  },
+  {
+   "key": "9",
+   "count": 1,
+   "name": "kAlIsahasranAmAvaliH"
+  },
+  {
+   "key": "15",
+   "count": 4,
+   "name": "dhUmAvatIsahasranAmAvaliH"
+  },
+  {
+   "key": "19",
+   "count": 4,
+   "name": "bAlAsahasranAmAvaliH"
+  },
+  {
+   "key": "30",
+   "count": 8,
+   "name": "gajAnanamahArAjasahasranAmAvaliH"
+  },
+  {
+   "key": "33",
+   "count": 14,
+   "name": "chandrashekharendrasahasranAmAvaliH"
+  },
+  {
+   "key": "37",
+   "count": 1,
+   "name": "balarAmasahasranAmAvaliH"
+  },
+  {
+   "key": "38",
+   "count": 6,
+   "name": "nAmAvaliH"
+  },
+  {
+   "key": "56",
+   "count": 28,
+   "name": "turajAsahasranAmAvaliH"
+  },
+  {
+   "key": "60",
+   "count": 4,
+   "name": "naTarAjakunchitapAdasahasranAmAvalI"
+  },
+  {
+   "key": "61",
+   "count": 1,
+   "name": "padmAvatIsahasranAmAvaliH2"
+  },
+  {
+   "key": "68",
+   "count": 5,
+   "name": "mahAlasAsahasranAmAvaliH"
+  },
+  {
+   "key": "76",
+   "count": 6,
+   "name": "vAsavIkanyakAparameshvarIsahasranAmAvaliH"
+  },
+  {
+   "key": "78",
+   "count": 1,
+   "name": "vishnaam"
+  },
+  {
+   "key": "82",
+   "count": 199,
+   "name": "shanaishchara1000"
+  },
+  {
+   "key": "88",
+   "count": 1,
+   "name": "sUryasahasranAmAvaliH3"
+  },
+  {
+   "key": "90",
+   "count": 4,
+   "name": "vedasArashivasahasranAmAvalIpadmapurANa"
+  },
+  {
+   "key": "97",
+   "count": 1,
+   "name": "gosahasranAmAvaliH"
+  },
+  {
+   "key": "106",
+   "count": 147,
+   "name": "mallArisahasranAmAvalI"
+  },
+  {
+   "key": "107",
+   "count": 6,
+   "name": "mahAkAlasahasranAmAvalI2"
+  },
+  {
+   "key": "109",
+   "count": 8,
+   "name": "mahArAjnIsahasranAmAvaliH"
+  },
+  {
+   "key": "113",
+   "count": 1,
+   "name": "rukmiNIsahasranAmAvaliH"
+  },
+  {
+   "key": "118",
+   "count": 134,
+   "name": "shiva1000nAmarudrayAmala"
+  },
+  {
+   "key": "119",
+   "count": 6,
+   "name": "sankaTAsahasranAmAvaliH"
+  }
+ ]
+}

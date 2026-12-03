@@ -1,0 +1,263 @@
+{
+ "id": "sd-stavaraja",
+ "title": "Stavaraja stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1717,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 11,
+   "name": "gaNeshastavarAja"
+  },
+  {
+   "key": "3",
+   "count": 11,
+   "name": "brahmaproktaHsUryastavarAjaH"
+  },
+  {
+   "key": "4",
+   "count": 11,
+   "name": "ChinnamastAstotrambrahma"
+  },
+  {
+   "key": "5",
+   "count": 202,
+   "name": "tripurAstavarAjaH"
+  },
+  {
+   "key": "6",
+   "count": 41,
+   "name": "bagalAmukhIstavarAjaH"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "bAlAstavarAjaH1"
+  },
+  {
+   "key": "8",
+   "count": 13,
+   "name": "bAlAstavarAjaH2"
+  },
+  {
+   "key": "9",
+   "count": 23,
+   "name": "bAlAstavarAjaH3"
+  },
+  {
+   "key": "10",
+   "count": 15,
+   "name": "bhairavIstavarAja"
+  },
+  {
+   "key": "11",
+   "count": 158,
+   "name": "mahAlekhinIstavarAjastotram"
+  },
+  {
+   "key": "12",
+   "count": 41,
+   "name": "nRRisiMhastavarAjaH2"
+  },
+  {
+   "key": "13",
+   "count": 50,
+   "name": "nRRisiMhastavarAjaH"
+  },
+  {
+   "key": "14",
+   "count": 58,
+   "name": "dattastavarAjaH"
+  },
+  {
+   "key": "15",
+   "count": 53,
+   "name": "gorakShastotrarAjaH"
+  },
+  {
+   "key": "16",
+   "count": 47,
+   "name": "dattagorakShanAthakavachastavarAja"
+  },
+  {
+   "key": "17",
+   "count": 10,
+   "name": "nRRisiMhabhAratIpAdasuvarNamAlAstavarAjaH"
+  },
+  {
+   "key": "18",
+   "count": 11,
+   "name": "balabhadrastavarAja"
+  },
+  {
+   "key": "19",
+   "count": 51,
+   "name": "rAghavendragururAjastavarAjaH"
+  },
+  {
+   "key": "20",
+   "count": 15,
+   "name": "rAmakRRiShNastavarAjaH"
+  },
+  {
+   "key": "21",
+   "count": 8,
+   "name": "shankarAchAryasuvarNamAlAstavarAjaH"
+  },
+  {
+   "key": "22",
+   "count": 20,
+   "name": "uchchhiShTagaNeshastavarAjaH"
+  },
+  {
+   "key": "23",
+   "count": 22,
+   "name": "vinAyakastavarAjaH"
+  },
+  {
+   "key": "24",
+   "count": 35,
+   "name": "hanumatstavarAjaH"
+  },
+  {
+   "key": "25",
+   "count": 20,
+   "name": "krishnastavaraaja"
+  },
+  {
+   "key": "26",
+   "count": 9,
+   "name": "kRRiShNastavarAjaH"
+  },
+  {
+   "key": "28",
+   "count": 17,
+   "name": "gopaalastotra"
+  },
+  {
+   "key": "29",
+   "count": 60,
+   "name": "govindastavarAjaH"
+  },
+  {
+   "key": "30",
+   "count": 13,
+   "name": "shukrastavarAja"
+  },
+  {
+   "key": "32",
+   "count": 19,
+   "name": "rAdhAkRRipAkaTAkShastavarAjaH"
+  },
+  {
+   "key": "33",
+   "count": 34,
+   "name": "rAdhikAstavarAjastotram"
+  },
+  {
+   "key": "34",
+   "count": 4,
+   "name": "sugandhikuntalAmbAstavarAjaH"
+  },
+  {
+   "key": "36",
+   "count": 118,
+   "name": "baTukabhairavastavarAjaH"
+  },
+  {
+   "key": "37",
+   "count": 25,
+   "name": "mallAristavarAjaH"
+  },
+  {
+   "key": "38",
+   "count": 11,
+   "name": "ravalanAthastavarAjastotram"
+  },
+  {
+   "key": "40",
+   "count": 79,
+   "name": "shivastavarAja"
+  },
+  {
+   "key": "41",
+   "count": 20,
+   "name": "turajAstavarAjaH"
+  },
+  {
+   "key": "42",
+   "count": 13,
+   "name": "mantrarAjAtmakaHrAmastavaH"
+  },
+  {
+   "key": "43",
+   "count": 18,
+   "name": "kalyANastavarAjaH"
+  },
+  {
+   "key": "44",
+   "count": 24,
+   "name": "prakArAntarambhagamAlinIrajasvalAstotram"
+  },
+  {
+   "key": "45",
+   "count": 17,
+   "name": "bIjaShoDashArNamakarandastotram"
+  },
+  {
+   "key": "46",
+   "count": 15,
+   "name": "mahArAjnIstotram2"
+  },
+  {
+   "key": "47",
+   "count": 42,
+   "name": "mukundaprasAdastavarAjaH"
+  },
+  {
+   "key": "48",
+   "count": 34,
+   "name": "yonistavarAjaH"
+  },
+  {
+   "key": "49",
+   "count": 24,
+   "name": "rajasvalApUjAvivarNastotram"
+  },
+  {
+   "key": "50",
+   "count": 23,
+   "name": "rajasvalAmahAstotram"
+  },
+  {
+   "key": "51",
+   "count": 17,
+   "name": "rajasvalAstavarAjam"
+  },
+  {
+   "key": "52",
+   "count": 21,
+   "name": "rajasvalAstotram"
+  },
+  {
+   "key": "53",
+   "count": 99,
+   "name": "rAmastavarAjastotra"
+  },
+  {
+   "key": "54",
+   "count": 27,
+   "name": "viThThalastavarAjaH"
+  }
+ ]
+}

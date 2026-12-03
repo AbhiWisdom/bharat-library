@@ -1,0 +1,28 @@
+{
+ "id": "sd-dattatreyanandanatha",
+ "title": "Dattatreyanandanatha stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 30,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 25,
+   "name": "gauri108Str"
+  },
+  {
+   "key": "3",
+   "count": 5,
+   "name": "shrIbhuvaneshvarIpanchakam"
+  }
+ ]
+}

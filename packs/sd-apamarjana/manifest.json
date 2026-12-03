@@ -1,0 +1,33 @@
+{
+ "id": "sd-apamarjana",
+ "title": "Apamarjana stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 115,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 47,
+   "name": "kushApamArjanastotram"
+  },
+  {
+   "key": "2",
+   "count": 39,
+   "name": "gaNeshApAmArjanastotram"
+  },
+  {
+   "key": "3",
+   "count": 29,
+   "name": "viShNurapAmArjanakavacham"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "sd-viththaleshvara",
+ "title": "Viththaleshvara stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 131,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "kRRiShNArArtikA"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "dAnalIlAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 10,
+   "name": "yamunAShTapadI"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "svAminyaShTakam"
+  },
+  {
+   "key": "6",
+   "count": 4,
+   "name": "dvitIyAchatuHshlokI"
+  },
+  {
+   "key": "7",
+   "count": 4,
+   "name": "rAdhAprArthanAchatuHshlokI"
+  },
+  {
+   "key": "8",
+   "count": 4,
+   "name": "mangalAcharaNam2"
+  },
+  {
+   "key": "9",
+   "count": 54,
+   "name": "lalitatribhangIstotram"
+  },
+  {
+   "key": "11",
+   "count": 7,
+   "name": "sphuratkRRiShNapremAmRRitastotram"
+  },
+  {
+   "key": "12",
+   "count": 11,
+   "name": "viThThalaprabodhaH"
+  },
+  {
+   "key": "13",
+   "count": 12,
+   "name": "svAminIstotram"
+  }
+ ]
+}

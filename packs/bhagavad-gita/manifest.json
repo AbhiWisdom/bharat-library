@@ -1,0 +1,94 @@
+{
+ "id": "bhagavad-gita",
+ "title": "Bhagavad Gita",
+ "title_dev": "भगवद्गीता",
+ "group": "Itihasa",
+ "format": "visvarupa",
+ "levels": [
+  "Adhyaya",
+  "Shloka"
+ ],
+ "source": {
+  "title": "The Gita Initiative",
+  "url": "https://github.com/gita/gita",
+  "licence": "Unlicense (gita/gita); English Swarupananda 1909, public domain"
+ },
+ "public": true,
+ "verse_count": 701,
+ "has_english": 701,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 47
+  },
+  {
+   "key": "2",
+   "count": 72
+  },
+  {
+   "key": "3",
+   "count": 43
+  },
+  {
+   "key": "4",
+   "count": 42
+  },
+  {
+   "key": "5",
+   "count": 29
+  },
+  {
+   "key": "6",
+   "count": 47
+  },
+  {
+   "key": "7",
+   "count": 30
+  },
+  {
+   "key": "8",
+   "count": 28
+  },
+  {
+   "key": "9",
+   "count": 34
+  },
+  {
+   "key": "10",
+   "count": 42
+  },
+  {
+   "key": "11",
+   "count": 55
+  },
+  {
+   "key": "12",
+   "count": 20
+  },
+  {
+   "key": "13",
+   "count": 35
+  },
+  {
+   "key": "14",
+   "count": 27
+  },
+  {
+   "key": "15",
+   "count": 20
+  },
+  {
+   "key": "16",
+   "count": 24
+  },
+  {
+   "key": "17",
+   "count": 28
+  },
+  {
+   "key": "18",
+   "count": 78
+  }
+ ],
+ "complete": true
+}

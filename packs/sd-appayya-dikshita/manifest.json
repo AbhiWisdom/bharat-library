@@ -1,0 +1,108 @@
+{
+ "id": "sd-appayya-dikshita",
+ "title": "Appayya Dikshita stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 542,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "apItakuchAmbAstava"
+  },
+  {
+   "key": "2",
+   "count": 50,
+   "name": "AtmArpaNastuti"
+  },
+  {
+   "key": "3",
+   "count": 14,
+   "name": "AdityastotraAppayaDixit"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "ArttatrANastotram"
+  },
+  {
+   "key": "5",
+   "count": 100,
+   "name": "AryAshatakamappayyA"
+  },
+  {
+   "key": "7",
+   "count": 18,
+   "name": "durgAchandra"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "nigrahAShTakam"
+  },
+  {
+   "key": "9",
+   "count": 6,
+   "name": "panchabhUtapurIshapancharatnam"
+  },
+  {
+   "key": "10",
+   "count": 5,
+   "name": "pancharatnastuti"
+  },
+  {
+   "key": "11",
+   "count": 50,
+   "name": "brahmatarkastavaH"
+  },
+  {
+   "key": "12",
+   "count": 19,
+   "name": "bhAratatAtparyasangrahastotram"
+  },
+  {
+   "key": "13",
+   "count": 66,
+   "name": "madhvatantramukhamardanam"
+  },
+  {
+   "key": "14",
+   "count": 17,
+   "name": "mAnasollasa"
+  },
+  {
+   "key": "16",
+   "count": 7,
+   "name": "mArgasahAyalingastuti"
+  },
+  {
+   "key": "18",
+   "count": 25,
+   "name": "rAmAyaNatAtparyasangrahastotram"
+  },
+  {
+   "key": "19",
+   "count": 105,
+   "name": "varadarAjastavaH2"
+  },
+  {
+   "key": "21",
+   "count": 24,
+   "name": "shivamahimakalikAstutiH"
+  },
+  {
+   "key": "23",
+   "count": 12,
+   "name": "hariharabhedastuti"
+  }
+ ]
+}

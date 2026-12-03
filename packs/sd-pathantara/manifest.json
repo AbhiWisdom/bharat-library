@@ -1,0 +1,83 @@
+{
+ "id": "sd-pathantara",
+ "title": "Pathantara stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 349,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "ganesha8"
+  },
+  {
+   "key": "2",
+   "count": 12,
+   "name": "maandu"
+  },
+  {
+   "key": "3",
+   "count": 10,
+   "name": "ghorakaShTodhAraNastotra"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "pasAyadAna"
+  },
+  {
+   "key": "5",
+   "count": 17,
+   "name": "mArutIstotramMarathi"
+  },
+  {
+   "key": "6",
+   "count": 38,
+   "name": "mUlam"
+  },
+  {
+   "key": "7",
+   "count": 16,
+   "name": "s-sukta-accent"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "navagrahapIDAharastotram"
+  },
+  {
+   "key": "10",
+   "count": 20,
+   "name": "navanew"
+  },
+  {
+   "key": "11",
+   "count": 18,
+   "name": "iisha"
+  },
+  {
+   "key": "12",
+   "count": 11,
+   "name": "chamakam"
+  },
+  {
+   "key": "14",
+   "count": 11,
+   "name": "namakam"
+  },
+  {
+   "key": "15",
+   "count": 170,
+   "name": "vsahasranew"
+  }
+ ]
+}

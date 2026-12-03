@@ -1,0 +1,398 @@
+{
+ "id": "sd-upanishat",
+ "title": "Upanishads",
+ "title_dev": "",
+ "group": "Upanishad",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 2029,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 154,
+   "name": "svAtmanirUpaNam"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "janmavaiphalyanirUpaNAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "svaprabhusvarUpanirUpaNAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 10,
+   "name": "hayagriva_upan"
+  },
+  {
+   "key": "10",
+   "count": 23,
+   "name": "viShNupanjarastotrambrahmANDapurANa"
+  },
+  {
+   "key": "12",
+   "count": 20,
+   "name": "dakshina_upan"
+  },
+  {
+   "key": "14",
+   "count": 84,
+   "name": "guhyakAlyupAniShat"
+  },
+  {
+   "key": "15",
+   "count": 5,
+   "name": "dattagurupanchakam"
+  },
+  {
+   "key": "16",
+   "count": 68,
+   "name": "dattAtreyabhaktinirUpaNastotram"
+  },
+  {
+   "key": "17",
+   "count": 42,
+   "name": "panchatattvArchananirUpaNam"
+  },
+  {
+   "key": "18",
+   "count": 5,
+   "name": "bhRigupanchakastotram"
+  },
+  {
+   "key": "19",
+   "count": 1,
+   "name": "shaastrupancakam"
+  },
+  {
+   "key": "21",
+   "count": 39,
+   "name": "navadurgAsvarUpAnusandhAnastutiH"
+  },
+  {
+   "key": "22",
+   "count": 24,
+   "name": "gaNeshatApinIupaniShat"
+  },
+  {
+   "key": "23",
+   "count": 13,
+   "name": "viShNupanjaragaruDapurANa"
+  },
+  {
+   "key": "24",
+   "count": 33,
+   "name": "viShNupUjAvidhinirUpaNam"
+  },
+  {
+   "key": "26",
+   "count": 22,
+   "name": "kRRiShNalAlanAkhyavratanirUpaNam"
+  },
+  {
+   "key": "27",
+   "count": 22,
+   "name": "amrtabindu_upan"
+  },
+  {
+   "key": "29",
+   "count": 4,
+   "name": "brahma_upan"
+  },
+  {
+   "key": "30",
+   "count": 46,
+   "name": "sarasvati_upan"
+  },
+  {
+   "key": "31",
+   "count": 15,
+   "name": "skandaupan"
+  },
+  {
+   "key": "32",
+   "count": 32,
+   "name": "ArdrAnandalakShmIvratanirUpaNam"
+  },
+  {
+   "key": "33",
+   "count": 53,
+   "name": "dakShaprajApatayemahAlakShmyuktAnisvIyAnishatadvayanAmarUpANi"
+  },
+  {
+   "key": "34",
+   "count": 40,
+   "name": "lakShmIsaubhAgyavratavidhinirUpaNam1"
+  },
+  {
+   "key": "36",
+   "count": 16,
+   "name": "sarvamangalamAngalyaghaTalakShmIvratanirUpaNam"
+  },
+  {
+   "key": "37",
+   "count": 29,
+   "name": "kalyANIkamalAvratanirUpaNam"
+  },
+  {
+   "key": "38",
+   "count": 11,
+   "name": "mantrabhajanAdinirUpaNam"
+  },
+  {
+   "key": "39",
+   "count": 38,
+   "name": "vishokAlalitAvratanirUpaNam"
+  },
+  {
+   "key": "40",
+   "count": 22,
+   "name": "shAradeyavratanirUpaNam"
+  },
+  {
+   "key": "42",
+   "count": 25,
+   "name": "hayagrIvopAsanaMnirUpaNam"
+  },
+  {
+   "key": "43",
+   "count": 10,
+   "name": "mumukShupanchakam"
+  },
+  {
+   "key": "44",
+   "count": 14,
+   "name": "brAhmaNaproktaMviShNupanjarastotram"
+  },
+  {
+   "key": "45",
+   "count": 14,
+   "name": "viShNupanjaravAmanapurANa"
+  },
+  {
+   "key": "47",
+   "count": 69,
+   "name": "devIpUjanavidhinirUpaNaM"
+  },
+  {
+   "key": "48",
+   "count": 46,
+   "name": "japyAtmakarahasyatrayanirUpaNam"
+  },
+  {
+   "key": "49",
+   "count": 17,
+   "name": "bhaktanirUpaNaMdundurAmAchArya"
+  },
+  {
+   "key": "50",
+   "count": 10,
+   "name": "bhaktitrayanirUpaNamyogAnandAchArya"
+  },
+  {
+   "key": "52",
+   "count": 16,
+   "name": "tripura-upan"
+  },
+  {
+   "key": "53",
+   "count": 15,
+   "name": "RRibhuproktaMahaMbrahmAsmyahaMmantranirUpaNam"
+  },
+  {
+   "key": "54",
+   "count": 19,
+   "name": "RRibhuproktaMahaMbrahmaikatvanirUpaNam"
+  },
+  {
+   "key": "55",
+   "count": 17,
+   "name": "RRibhuproktaMahamevakevalatvanirUpaNam"
+  },
+  {
+   "key": "58",
+   "count": 13,
+   "name": "RRibhuproktaMAtmajnAnannirUpaNam"
+  },
+  {
+   "key": "59",
+   "count": 15,
+   "name": "RRibhuproktaMAtmAnandanirUpaNam"
+  },
+  {
+   "key": "60",
+   "count": 9,
+   "name": "RRibhuproktaMAtmaivanirUpaNam"
+  },
+  {
+   "key": "61",
+   "count": 20,
+   "name": "RRibhuproktaMAnandarUpatvanirUpaNam"
+  },
+  {
+   "key": "62",
+   "count": 89,
+   "name": "vAmadevakRRitopaniShatstutinirUpaNam"
+  },
+  {
+   "key": "64",
+   "count": 8,
+   "name": "RRibhuproktaMekatvanirUpaNam"
+  },
+  {
+   "key": "65",
+   "count": 18,
+   "name": "RRibhuproktaMgranthaprashastinirUpaNam"
+  },
+  {
+   "key": "66",
+   "count": 13,
+   "name": "RRibhuproktaMnAmarUpaniShedhanirUpaNam"
+  },
+  {
+   "key": "67",
+   "count": 8,
+   "name": "RRibhuproktaMprapanchasyanAstitvanirUpaNam"
+  },
+  {
+   "key": "68",
+   "count": 27,
+   "name": "RRibhuproktaMprapanchasyabrahmatvanirUpaNam"
+  },
+  {
+   "key": "69",
+   "count": 27,
+   "name": "RRibhuproktaMprapanchasyashUnyatvanirUpaNam"
+  },
+  {
+   "key": "70",
+   "count": 12,
+   "name": "RRibhuproktaMprapanchasyasarvamanomayatvanirUpaNam"
+  },
+  {
+   "key": "71",
+   "count": 4,
+   "name": "RRibhuproktaMprapanchasyasarvasankalpamAtrevanirUpaNam"
+  },
+  {
+   "key": "72",
+   "count": 9,
+   "name": "RRibhuproktaMbrahmatvanirUpaNam"
+  },
+  {
+   "key": "73",
+   "count": 15,
+   "name": "RRibhuproktaMbrahmabhAvanatvanirUpaNam"
+  },
+  {
+   "key": "76",
+   "count": 59,
+   "name": "RRibhuproktaMbrahmaivasarvaMprakaraNanirUpaNam"
+  },
+  {
+   "key": "77",
+   "count": 57,
+   "name": "shrutisAranirUpaNamshivaproktaM"
+  },
+  {
+   "key": "78",
+   "count": 16,
+   "name": "RRibhuproktaMsachchidAnandarUpatvanirUpaNam"
+  },
+  {
+   "key": "79",
+   "count": 52,
+   "name": "RRibhuproktaMsadAshivatvanirUpaNam"
+  },
+  {
+   "key": "80",
+   "count": 8,
+   "name": "RRibhuproktaMsarvanchidevatvanirUpaNam"
+  },
+  {
+   "key": "81",
+   "count": 40,
+   "name": "RRibhuproktaMsarvanchinmAtrevanirUpaNam"
+  },
+  {
+   "key": "82",
+   "count": 5,
+   "name": "RRibhuproktaMsarvanAstitvanirUpaNam"
+  },
+  {
+   "key": "83",
+   "count": 20,
+   "name": "RRibhuproktaMsarvabrahmatvanirUpaNam"
+  },
+  {
+   "key": "84",
+   "count": 43,
+   "name": "RRibhuproktaMsarvabrahmatvaprakaraNanirUpaNam"
+  },
+  {
+   "key": "85",
+   "count": 27,
+   "name": "RRibhuproktaMsarvamasadevatvanirUpaNam"
+  },
+  {
+   "key": "86",
+   "count": 23,
+   "name": "RRibhuproktaMsarvamasadevanirUpaNam"
+  },
+  {
+   "key": "87",
+   "count": 35,
+   "name": "RRibhuproktaMsarvamahamevatvanirUpaNam"
+  },
+  {
+   "key": "88",
+   "count": 13,
+   "name": "RRibhuproktaMsarvamAtmaivanirUpaNam"
+  },
+  {
+   "key": "90",
+   "count": 25,
+   "name": "sAmbamahAdevalinganirUpaNambrahmAproktaM"
+  },
+  {
+   "key": "91",
+   "count": 25,
+   "name": "RRibhuproktaMsvAtmanirUpaNam"
+  },
+  {
+   "key": "92",
+   "count": 4,
+   "name": "RRibhuproktaMsvAtmanirUpaNam2"
+  },
+  {
+   "key": "93",
+   "count": 69,
+   "name": "adhyatmaupan"
+  },
+  {
+   "key": "94",
+   "count": 4,
+   "name": "paramahamsa_upan"
+  },
+  {
+   "key": "95",
+   "count": 8,
+   "name": "vishnupanchAyudh"
+  },
+  {
+   "key": "98",
+   "count": 50,
+   "name": "AtmatattvanirUpaNam"
+  }
+ ]
+}

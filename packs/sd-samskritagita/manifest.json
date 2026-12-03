@@ -1,0 +1,738 @@
+{
+ "id": "sd-samskritagita",
+ "title": "Gitas (Samskrita collection)",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1054,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "jIvAShTakagItam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "devIstavanagItikA"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "pUrNabrahmastotramgItam"
+  },
+  {
+   "key": "4",
+   "count": 7,
+   "name": "bhAratAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "mahAmAyAShTakagItam"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "mAmaMgalAShTakamgItam"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "rAmaraghunAthAShTakamgItam"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "vrajagItiH"
+  },
+  {
+   "key": "11",
+   "count": 5,
+   "name": "rAShTrasevikAsamitiprArthanA"
+  },
+  {
+   "key": "12",
+   "count": 10,
+   "name": "prarthana"
+  },
+  {
+   "key": "13",
+   "count": 6,
+   "name": "shankarAchAryastavaH"
+  },
+  {
+   "key": "17",
+   "count": 10,
+   "name": "praNadatiyamunAtaTemuralikA"
+  },
+  {
+   "key": "23",
+   "count": 7,
+   "name": "saptavibhaktibodhakaMkRiShNagItam"
+  },
+  {
+   "key": "24",
+   "count": 5,
+   "name": "akhilANDamaNDalam"
+  },
+  {
+   "key": "25",
+   "count": 5,
+   "name": "agrechala"
+  },
+  {
+   "key": "26",
+   "count": 5,
+   "name": "antaryAmImamabhagavAnWarnekar"
+  },
+  {
+   "key": "28",
+   "count": 5,
+   "name": "amarabharatabhuvanajAH"
+  },
+  {
+   "key": "30",
+   "count": 6,
+   "name": "amarabhAratIstotram"
+  },
+  {
+   "key": "50",
+   "count": 8,
+   "name": "ArAdhayemanijarAShTram"
+  },
+  {
+   "key": "52",
+   "count": 8,
+   "name": "iyaMmAtRRibhUmiH"
+  },
+  {
+   "key": "55",
+   "count": 6,
+   "name": "IshvarastutiH"
+  },
+  {
+   "key": "56",
+   "count": 9,
+   "name": "uttiShThatajAgrata"
+  },
+  {
+   "key": "58",
+   "count": 10,
+   "name": "uditesUryedharaNIvihasati"
+  },
+  {
+   "key": "64",
+   "count": 5,
+   "name": "ekaMsadbahudhAvilokyatebhAratam"
+  },
+  {
+   "key": "67",
+   "count": 5,
+   "name": "etabAlakAHdarshayAmi"
+  },
+  {
+   "key": "69",
+   "count": 4,
+   "name": "ehiresamarpayema"
+  },
+  {
+   "key": "77",
+   "count": 4,
+   "name": "kurudhvamadyasajjatAm"
+  },
+  {
+   "key": "79",
+   "count": 6,
+   "name": "kurvantuhemitrANi"
+  },
+  {
+   "key": "82",
+   "count": 6,
+   "name": "kRRiShIvalagItam"
+  },
+  {
+   "key": "85",
+   "count": 16,
+   "name": "heDagevArakeshavAShTakam"
+  },
+  {
+   "key": "89",
+   "count": 10,
+   "name": "gaganatalamkamaladalam"
+  },
+  {
+   "key": "90",
+   "count": 5,
+   "name": "gangApunAtibhAlaMrevAkaTipradesham"
+  },
+  {
+   "key": "93",
+   "count": 8,
+   "name": "gIrvANagirogarIyastvam"
+  },
+  {
+   "key": "96",
+   "count": 4,
+   "name": "gehegehesaMskRRitabhAShAbhavatAtpunarapivANI"
+  },
+  {
+   "key": "106",
+   "count": 5,
+   "name": "jagativijayatAMsadAjayantI"
+  },
+  {
+   "key": "107",
+   "count": 4,
+   "name": "jagadIshvarIvandanA"
+  },
+  {
+   "key": "108",
+   "count": 5,
+   "name": "jananIpadavandanA"
+  },
+  {
+   "key": "109",
+   "count": 5,
+   "name": "janahitakaraNIbhavanidhitaraNIsaMskRRitiparamparA"
+  },
+  {
+   "key": "120",
+   "count": 10,
+   "name": "jayatAtmangaledhanye"
+  },
+  {
+   "key": "128",
+   "count": 5,
+   "name": "jayatviyaMvasundharAjayatviyaMvasundharA"
+  },
+  {
+   "key": "130",
+   "count": 28,
+   "name": "jayabhAratabhUme"
+  },
+  {
+   "key": "131",
+   "count": 9,
+   "name": "jayabhAratamedinivishvanute"
+  },
+  {
+   "key": "134",
+   "count": 4,
+   "name": "jayostuteshrImahanmangale"
+  },
+  {
+   "key": "141",
+   "count": 7,
+   "name": "tyAgivaryaH"
+  },
+  {
+   "key": "142",
+   "count": 4,
+   "name": "trisindhutIre"
+  },
+  {
+   "key": "143",
+   "count": 4,
+   "name": "tvadIyaMsvAgataMkurmaH"
+  },
+  {
+   "key": "146",
+   "count": 8,
+   "name": "divyaMmamabhAratam"
+  },
+  {
+   "key": "147",
+   "count": 5,
+   "name": "devavANIMvedavANIm"
+  },
+  {
+   "key": "152",
+   "count": 4,
+   "name": "dhanyaHsahyagirijAtaH"
+  },
+  {
+   "key": "156",
+   "count": 9,
+   "name": "namonamobhAratAmbe"
+  },
+  {
+   "key": "160",
+   "count": 5,
+   "name": "navavarShagItam"
+  },
+  {
+   "key": "166",
+   "count": 5,
+   "name": "nUtanavarShAbhinandanam"
+  },
+  {
+   "key": "170",
+   "count": 4,
+   "name": "paThyatAMhisaMskRRitam"
+  },
+  {
+   "key": "173",
+   "count": 7,
+   "name": "pashyatuvimalepakShigaNAn"
+  },
+  {
+   "key": "175",
+   "count": 6,
+   "name": "pAThayasaMskRRitam"
+  },
+  {
+   "key": "178",
+   "count": 4,
+   "name": "putrImamakhalunidrAti"
+  },
+  {
+   "key": "179",
+   "count": 4,
+   "name": "puraHpuraHprayAhi"
+  },
+  {
+   "key": "184",
+   "count": 4,
+   "name": "prasaratulokesaMskRRitabhAShA"
+  },
+  {
+   "key": "186",
+   "count": 5,
+   "name": "prArthanAgItamkendrIyavidyAlayam"
+  },
+  {
+   "key": "187",
+   "count": 4,
+   "name": "priyaMbhAratamsArtham"
+  },
+  {
+   "key": "191",
+   "count": 5,
+   "name": "bAlaruchiH"
+  },
+  {
+   "key": "192",
+   "count": 5,
+   "name": "bAlashunakakiMkarotire"
+  },
+  {
+   "key": "195",
+   "count": 5,
+   "name": "brahmavidAMsarasAmRRitabhAShe"
+  },
+  {
+   "key": "197",
+   "count": 4,
+   "name": "bhajAmishailasutAramaNam"
+  },
+  {
+   "key": "198",
+   "count": 28,
+   "name": "bhajebhAratamdivyadesham"
+  },
+  {
+   "key": "199",
+   "count": 6,
+   "name": "bhajebhAratam"
+  },
+  {
+   "key": "201",
+   "count": 5,
+   "name": "bhavatubhUtayebhAratI"
+  },
+  {
+   "key": "202",
+   "count": 4,
+   "name": "bhAtimebhAratam"
+  },
+  {
+   "key": "203",
+   "count": 7,
+   "name": "bhAtubhAratam"
+  },
+  {
+   "key": "204",
+   "count": 8,
+   "name": "bhArataMjayatAchchiram"
+  },
+  {
+   "key": "207",
+   "count": 16,
+   "name": "bhArataMmahanIyam"
+  },
+  {
+   "key": "208",
+   "count": 7,
+   "name": "bhArataMmahIyate"
+  },
+  {
+   "key": "211",
+   "count": 4,
+   "name": "bhAratagItikA2"
+  },
+  {
+   "key": "214",
+   "count": 7,
+   "name": "bhAratajanatAham"
+  },
+  {
+   "key": "216",
+   "count": 7,
+   "name": "bhAratadeshaH2"
+  },
+  {
+   "key": "219",
+   "count": 4,
+   "name": "bhAratabhUprashastiH"
+  },
+  {
+   "key": "220",
+   "count": 12,
+   "name": "bhAratabhUmirvilasati"
+  },
+  {
+   "key": "228",
+   "count": 6,
+   "name": "bhAratarAShTram"
+  },
+  {
+   "key": "230",
+   "count": 4,
+   "name": "bhAratarAShTreparamarShINAMvijnAnaMvijayatAm"
+  },
+  {
+   "key": "234",
+   "count": 4,
+   "name": "bhAratavIragAthA"
+  },
+  {
+   "key": "238",
+   "count": 12,
+   "name": "bhAratAkhyaHsvadeshaH"
+  },
+  {
+   "key": "239",
+   "count": 12,
+   "name": "bhAratAmbikAstutiH"
+  },
+  {
+   "key": "242",
+   "count": 10,
+   "name": "bhAratI"
+  },
+  {
+   "key": "246",
+   "count": 4,
+   "name": "bhAratIvasantagItiH"
+  },
+  {
+   "key": "247",
+   "count": 4,
+   "name": "bhuvanamaNDalenavayugamudayatu"
+  },
+  {
+   "key": "248",
+   "count": 4,
+   "name": "bhuvamavatIrNAnAkaspardhinI"
+  },
+  {
+   "key": "249",
+   "count": 10,
+   "name": "bhuvisaMskRRitavAngmadhurAmahitA"
+  },
+  {
+   "key": "250",
+   "count": 9,
+   "name": "bhUtanAthAShTakagItam"
+  },
+  {
+   "key": "251",
+   "count": 5,
+   "name": "bhUmiriyaMbalidAnasya"
+  },
+  {
+   "key": "255",
+   "count": 4,
+   "name": "manasAsatataMsmaraNIyam"
+  },
+  {
+   "key": "258",
+   "count": 11,
+   "name": "mamabhArataMvijayate"
+  },
+  {
+   "key": "259",
+   "count": 7,
+   "name": "mamabhAShAsaMskRRitam"
+  },
+  {
+   "key": "260",
+   "count": 4,
+   "name": "mamamAtA"
+  },
+  {
+   "key": "261",
+   "count": 4,
+   "name": "mamamAtAdevatA"
+  },
+  {
+   "key": "278",
+   "count": 4,
+   "name": "mumbApurIvishvavidyAlayagItam"
+  },
+  {
+   "key": "295",
+   "count": 5,
+   "name": "rAShTrabhAratIbhavatusaMskRRitam"
+  },
+  {
+   "key": "299",
+   "count": 4,
+   "name": "rAShTrasevanakAryametad"
+  },
+  {
+   "key": "303",
+   "count": 4,
+   "name": "lasatibhAratIbhAratesadA"
+  },
+  {
+   "key": "306",
+   "count": 13,
+   "name": "vadantusaMskRRitaMsarve"
+  },
+  {
+   "key": "307",
+   "count": 4,
+   "name": "vadamitravadasaMskRRitam"
+  },
+  {
+   "key": "308",
+   "count": 5,
+   "name": "vandanA"
+  },
+  {
+   "key": "309",
+   "count": 5,
+   "name": "vandetAMsurabhAratIm"
+  },
+  {
+   "key": "319",
+   "count": 6,
+   "name": "vandesadAsvadesham"
+  },
+  {
+   "key": "330",
+   "count": 4,
+   "name": "vijayatetavepsitam"
+  },
+  {
+   "key": "331",
+   "count": 4,
+   "name": "vimAnayAnaMrachayAma"
+  },
+  {
+   "key": "332",
+   "count": 5,
+   "name": "vilasatusAmerasanAgre"
+  },
+  {
+   "key": "334",
+   "count": 4,
+   "name": "vishvabandhutAchiramvijayatA"
+  },
+  {
+   "key": "335",
+   "count": 7,
+   "name": "vishvabhAShAsaMskRRitam"
+  },
+  {
+   "key": "339",
+   "count": 6,
+   "name": "numovedavANIm"
+  },
+  {
+   "key": "340",
+   "count": 5,
+   "name": "vrajAmirAmamandiram"
+  },
+  {
+   "key": "345",
+   "count": 8,
+   "name": "shivaprArthanAanugrahArthadevaiHkRRitA"
+  },
+  {
+   "key": "349",
+   "count": 7,
+   "name": "shuchiparyAvaraNam"
+  },
+  {
+   "key": "350",
+   "count": 7,
+   "name": "shubhadIpAvaliHgItam"
+  },
+  {
+   "key": "352",
+   "count": 5,
+   "name": "shRRiNusAdhakatavajIvanapathaprerakavANIm"
+  },
+  {
+   "key": "355",
+   "count": 6,
+   "name": "shrAvaNagItam"
+  },
+  {
+   "key": "357",
+   "count": 6,
+   "name": "rAmagItam"
+  },
+  {
+   "key": "360",
+   "count": 10,
+   "name": "saMskRRitaMnamAmyaham"
+  },
+  {
+   "key": "375",
+   "count": 4,
+   "name": "sanskritagangAdhArA"
+  },
+  {
+   "key": "376",
+   "count": 8,
+   "name": "saMskRitagAnam"
+  },
+  {
+   "key": "378",
+   "count": 10,
+   "name": "saMskRRitadinAcharaNastavam"
+  },
+  {
+   "key": "383",
+   "count": 8,
+   "name": "saMskRRitabhAShAgarimA"
+  },
+  {
+   "key": "389",
+   "count": 35,
+   "name": "saMskRRitavarSham"
+  },
+  {
+   "key": "390",
+   "count": 5,
+   "name": "saMskRRitavAgevamesharaNam"
+  },
+  {
+   "key": "408",
+   "count": 4,
+   "name": "saMskRRitAsurabhAratI"
+  },
+  {
+   "key": "412",
+   "count": 4,
+   "name": "saMskRRitenasambhAShaNaMkuru"
+  },
+  {
+   "key": "413",
+   "count": 4,
+   "name": "sakhimanditAtArakAH"
+  },
+  {
+   "key": "414",
+   "count": 8,
+   "name": "sajayatijagati"
+  },
+  {
+   "key": "419",
+   "count": 10,
+   "name": "samArAdhyaMrAShTram"
+  },
+  {
+   "key": "421",
+   "count": 9,
+   "name": "sarasvatIMsaMskRRitamAshrayAmaH"
+  },
+  {
+   "key": "422",
+   "count": 5,
+   "name": "sarasvatIpAdapadmasevA"
+  },
+  {
+   "key": "423",
+   "count": 4,
+   "name": "sarvadArAmavada"
+  },
+  {
+   "key": "425",
+   "count": 10,
+   "name": "sarvasammatAbhavantu"
+  },
+  {
+   "key": "426",
+   "count": 4,
+   "name": "sarveShAMnojananI"
+  },
+  {
+   "key": "427",
+   "count": 4,
+   "name": "sAgaramsAgarIyam"
+  },
+  {
+   "key": "429",
+   "count": 5,
+   "name": "sAdhayatisaMskArabhAratibhAratenavajIvanam"
+  },
+  {
+   "key": "430",
+   "count": 81,
+   "name": "sAmbasadAshivastotram"
+  },
+  {
+   "key": "434",
+   "count": 5,
+   "name": "surabhAratIvijayatAm"
+  },
+  {
+   "key": "435",
+   "count": 5,
+   "name": "surabhAratIsuramyA"
+  },
+  {
+   "key": "436",
+   "count": 5,
+   "name": "surasasubodhAvishvamanojnA"
+  },
+  {
+   "key": "442",
+   "count": 6,
+   "name": "svAgataMpayodate"
+  },
+  {
+   "key": "443",
+   "count": 5,
+   "name": "svAgataMbalibhUpate"
+  },
+  {
+   "key": "445",
+   "count": 5,
+   "name": "svAgatagItam"
+  },
+  {
+   "key": "452",
+   "count": 4,
+   "name": "hindurAShTrasanghaTakaM"
+  },
+  {
+   "key": "462",
+   "count": 6,
+   "name": "kShitaurAjatebhAratasvarNabhUmiH"
+  }
+ ]
+}

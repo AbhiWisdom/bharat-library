@@ -1,0 +1,27 @@
+{
+ "id": "aryasaptasati",
+ "title": "Āryāsaptaśatī",
+ "group": "Kavya & Katha",
+ "format": "dcs",
+ "title_dev": "आर्यासप्तशती",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 732,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 54
+  },
+  {
+   "key": "2",
+   "count": 678
+  }
+ ],
+ "complete": true
+}

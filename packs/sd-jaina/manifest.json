@@ -1,0 +1,178 @@
+{
+ "id": "sd-jaina",
+ "title": "Jaina",
+ "title_dev": "",
+ "group": "Bauddha & Jaina",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 845,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "ambikAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "chakreshvaryaShTakam"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "chintAmaNipArshvanAthastavanam"
+  },
+  {
+   "key": "4",
+   "count": 16,
+   "name": "jinasuprabhAtAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 18,
+   "name": "mahAvIrAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "sArasvatAShTakam"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "chaturviMshatitIrthaMkarastutiH"
+  },
+  {
+   "key": "11",
+   "count": 13,
+   "name": "jinadevadarshanastotram"
+  },
+  {
+   "key": "13",
+   "count": 143,
+   "name": "jinasahasranAmastotramAshAdhara"
+  },
+  {
+   "key": "16",
+   "count": 22,
+   "name": "pArshvanAthaguNastavaH"
+  },
+  {
+   "key": "17",
+   "count": 10,
+   "name": "pArshvanAthajayamAlA"
+  },
+  {
+   "key": "19",
+   "count": 48,
+   "name": "bhaktaamara"
+  },
+  {
+   "key": "20",
+   "count": 17,
+   "name": "laghushAntistavaH"
+  },
+  {
+   "key": "21",
+   "count": 8,
+   "name": "vIrajinastavanam"
+  },
+  {
+   "key": "22",
+   "count": 28,
+   "name": "shakrastava"
+  },
+  {
+   "key": "23",
+   "count": 1,
+   "name": "ambikAtATankaH"
+  },
+  {
+   "key": "24",
+   "count": 8,
+   "name": "ambikAdevIstutiH"
+  },
+  {
+   "key": "25",
+   "count": 10,
+   "name": "ambikAstavanam"
+  },
+  {
+   "key": "26",
+   "count": 8,
+   "name": "ambikAstutiH"
+  },
+  {
+   "key": "27",
+   "count": 17,
+   "name": "garbhastotram"
+  },
+  {
+   "key": "28",
+   "count": 10,
+   "name": "chakreshvarIstotram"
+  },
+  {
+   "key": "29",
+   "count": 10,
+   "name": "jinavAkstutiH"
+  },
+  {
+   "key": "30",
+   "count": 15,
+   "name": "padmAvatIkavacham2"
+  },
+  {
+   "key": "33",
+   "count": 50,
+   "name": "padmAvatIstotram2"
+  },
+  {
+   "key": "34",
+   "count": 13,
+   "name": "padmAvatIstotram3"
+  },
+  {
+   "key": "35",
+   "count": 10,
+   "name": "padmAvatIstotram4"
+  },
+  {
+   "key": "37",
+   "count": 11,
+   "name": "bhAratIstavanam"
+  },
+  {
+   "key": "38",
+   "count": 18,
+   "name": "mRRityumahotsavaH"
+  },
+  {
+   "key": "39",
+   "count": 131,
+   "name": "meghadUtasamasyAlekhaHmeghavijaya"
+  },
+  {
+   "key": "40",
+   "count": 13,
+   "name": "shAradAstotram2"
+  },
+  {
+   "key": "42",
+   "count": 12,
+   "name": "sarasvatIstotramarhanmukhAmbhoja"
+  },
+  {
+   "key": "43",
+   "count": 143,
+   "name": "svayambhUstotram"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "id": "sd-ramanujasampradaya",
+ "title": "Ramanujasampradaya",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 416,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "aShTashlokI"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "badrInAthAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 10,
+   "name": "bhavamangalAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 18,
+   "name": "rAdhAShTottarashatanAmastotram"
+  },
+  {
+   "key": "5",
+   "count": 16,
+   "name": "kAtyAyanIstutiH"
+  },
+  {
+   "key": "6",
+   "count": 13,
+   "name": "dashamayIbAlAtripurasundarIstotram"
+  },
+  {
+   "key": "8",
+   "count": 14,
+   "name": "guruparamparA2"
+  },
+  {
+   "key": "9",
+   "count": 11,
+   "name": "guruparamparA"
+  },
+  {
+   "key": "10",
+   "count": 7,
+   "name": "chitrakUTamangalAnushAsanam"
+  },
+  {
+   "key": "11",
+   "count": 4,
+   "name": "pUrvAchAryavandanA"
+  },
+  {
+   "key": "12",
+   "count": 10,
+   "name": "surabhistotram"
+  },
+  {
+   "key": "13",
+   "count": 11,
+   "name": "gAyatrIkavacham4"
+  },
+  {
+   "key": "14",
+   "count": 10,
+   "name": "nArAyaNastutiH"
+  },
+  {
+   "key": "15",
+   "count": 5,
+   "name": "panchaghATIstotram"
+  },
+  {
+   "key": "16",
+   "count": 7,
+   "name": "puNDarIkAkShastotram"
+  },
+  {
+   "key": "17",
+   "count": 1,
+   "name": "bhUsUktam"
+  },
+  {
+   "key": "18",
+   "count": 13,
+   "name": "mangalAcharaNam4"
+  },
+  {
+   "key": "19",
+   "count": 217,
+   "name": "sudarshanashatakam"
+  },
+  {
+   "key": "20",
+   "count": 9,
+   "name": "rAmabhadramangalAshAsanam"
+  },
+  {
+   "key": "21",
+   "count": 1,
+   "name": "rAdhAmahAmantrAH"
+  },
+  {
+   "key": "22",
+   "count": 5,
+   "name": "godAstutiH2"
+  },
+  {
+   "key": "23",
+   "count": 4,
+   "name": "gopikAvirahagItam"
+  },
+  {
+   "key": "24",
+   "count": 12,
+   "name": "rAmajAnakIstutiH"
+  }
+ ]
+}

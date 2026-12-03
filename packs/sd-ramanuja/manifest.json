@@ -1,0 +1,23 @@
+{
+ "id": "sd-ramanuja",
+ "title": "Ramanuja",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 6,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 6,
+   "name": "mangalashlokAH"
+  }
+ ]
+}

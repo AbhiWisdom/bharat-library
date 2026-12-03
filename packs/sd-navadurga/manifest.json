@@ -1,0 +1,58 @@
+{
+ "id": "sd-navadurga",
+ "title": "Navadurga stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 64,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "kAtyAyanyaShTakam2"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "kUShmANDAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "chandraghaNTAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "brahmachAriNyaShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "mahAgauryaShTakam"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "shailaputrIMnamAmyahamaShTakam"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "siddhidAtryaShTakam"
+  },
+  {
+   "key": "9",
+   "count": 8,
+   "name": "skandamAturaShTakam"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "udana",
+ "title": "Udāna",
+ "title_dev": "उदान",
+ "group": "Pali Canon",
+ "lang": "pi",
+ "format": "suttacentral",
+ "complete": true,
+ "source": {
+  "title": "SuttaCentral — Mahāsaṅgīti Pali; English by Bhikkhu Sujato",
+  "url": "https://suttacentral.net",
+  "licence": "CC0 1.0 (public domain)"
+ },
+ "public": true,
+ "verse_count": 667,
+ "has_english": 641,
+ "chapters": [
+  {
+   "key": "ud1",
+   "count": 57,
+   "name": "Upon Awakening (1st)"
+  },
+  {
+   "key": "ud2",
+   "count": 70,
+   "name": "With Mucalinda"
+  },
+  {
+   "key": "ud3",
+   "count": 83,
+   "name": "Born of the Fruits of Deeds"
+  },
+  {
+   "key": "ud4",
+   "count": 91,
+   "name": "With Meghiya"
+  },
+  {
+   "key": "ud5",
+   "count": 94,
+   "name": "Who is More Dear?"
+  },
+  {
+   "key": "ud6",
+   "count": 133,
+   "name": "Surrendering the Life Force"
+  },
+  {
+   "key": "ud7",
+   "count": 47,
+   "name": "Bhaddiya the Dwarf (1st)"
+  },
+  {
+   "key": "ud8",
+   "count": 92,
+   "name": "About Extinguishment (1st)"
+  }
+ ]
+}

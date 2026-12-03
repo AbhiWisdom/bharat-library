@@ -1,0 +1,788 @@
+{
+ "id": "shankaracharya",
+ "title": "Works of Adi Shankaracharya",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 4211,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 70,
+   "name": "paJNchi"
+  },
+  {
+   "key": "2",
+   "count": 68,
+   "name": "svatmaprakashika"
+  },
+  {
+   "key": "3",
+   "count": 18,
+   "name": "annapUrNAkavacham"
+  },
+  {
+   "key": "4",
+   "count": 15,
+   "name": "annapurna"
+  },
+  {
+   "key": "5",
+   "count": 11,
+   "name": "annapUrNAstotram"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "achyuta8"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "achyutAShTakam3"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "aparAdhAShTakam"
+  },
+  {
+   "key": "9",
+   "count": 8,
+   "name": "ambAShTakam"
+  },
+  {
+   "key": "10",
+   "count": 12,
+   "name": "Adishankarastotram"
+  },
+  {
+   "key": "11",
+   "count": 8,
+   "name": "Alternative"
+  },
+  {
+   "key": "12",
+   "count": 11,
+   "name": "kAlikAShTakam"
+  },
+  {
+   "key": "13",
+   "count": 18,
+   "name": "krishna8"
+  },
+  {
+   "key": "14",
+   "count": 9,
+   "name": "krishna8-4"
+  },
+  {
+   "key": "15",
+   "count": 10,
+   "name": "gangaashta"
+  },
+  {
+   "key": "16",
+   "count": 9,
+   "name": "saNkaShTaharaNaMgaNeshAShTakaM"
+  },
+  {
+   "key": "17",
+   "count": 9,
+   "name": "gAyatrya8"
+  },
+  {
+   "key": "18",
+   "count": 8,
+   "name": "gurvashtakam"
+  },
+  {
+   "key": "19",
+   "count": 8,
+   "name": "govind8"
+  },
+  {
+   "key": "20",
+   "count": 8,
+   "name": "jagannAthAShTaka"
+  },
+  {
+   "key": "21",
+   "count": 8,
+   "name": "totaka8"
+  },
+  {
+   "key": "22",
+   "count": 8,
+   "name": "tripurasund8"
+  },
+  {
+   "key": "23",
+   "count": 16,
+   "name": "1"
+  },
+  {
+   "key": "24",
+   "count": 25,
+   "name": "dakshina"
+  },
+  {
+   "key": "26",
+   "count": 10,
+   "name": "dhanyaa8"
+  },
+  {
+   "key": "27",
+   "count": 9,
+   "name": "narmadaa8"
+  },
+  {
+   "key": "28",
+   "count": 8,
+   "name": "panduranga8"
+  },
+  {
+   "key": "29",
+   "count": 9,
+   "name": "puShkarAShTakam"
+  },
+  {
+   "key": "30",
+   "count": 8,
+   "name": "bhavani8"
+  },
+  {
+   "key": "31",
+   "count": 9,
+   "name": "bhramaraambaa8"
+  },
+  {
+   "key": "32",
+   "count": 9,
+   "name": "manikarnika8"
+  },
+  {
+   "key": "33",
+   "count": 8,
+   "name": "yamunaa81"
+  },
+  {
+   "key": "34",
+   "count": 9,
+   "name": "yamunaa82"
+  },
+  {
+   "key": "35",
+   "count": 8,
+   "name": "ranganAthAShTakam"
+  },
+  {
+   "key": "36",
+   "count": 12,
+   "name": "rajeshvari8"
+  },
+  {
+   "key": "37",
+   "count": 16,
+   "name": "vishvanAthanagarIstotram"
+  },
+  {
+   "key": "38",
+   "count": 9,
+   "name": "shaMkarAchAryabhujangaprayAtAShTakam"
+  },
+  {
+   "key": "39",
+   "count": 9,
+   "name": "shankarAchAryAShTakamvaradAnandabhAratI"
+  },
+  {
+   "key": "40",
+   "count": 9,
+   "name": "shAkambharyaShTakam"
+  },
+  {
+   "key": "41",
+   "count": 8,
+   "name": "shaaradaabhuja"
+  },
+  {
+   "key": "42",
+   "count": 9,
+   "name": "shivanamav"
+  },
+  {
+   "key": "43",
+   "count": 8,
+   "name": "shivAShTakam3"
+  },
+  {
+   "key": "44",
+   "count": 9,
+   "name": "shankarAchArya8shAntAnanda"
+  },
+  {
+   "key": "46",
+   "count": 30,
+   "name": "shankara108"
+  },
+  {
+   "key": "47",
+   "count": 23,
+   "name": "nAmAvalI)"
+  },
+  {
+   "key": "48",
+   "count": 16,
+   "name": "hanUmatbhujangaprayAtastotra"
+  },
+  {
+   "key": "49",
+   "count": 9,
+   "name": "ganbhuj"
+  },
+  {
+   "key": "50",
+   "count": 114,
+   "name": "gurubhujaNgastotram"
+  },
+  {
+   "key": "51",
+   "count": 28,
+   "name": "devibhujanga"
+  },
+  {
+   "key": "52",
+   "count": 18,
+   "name": "bhavanibhujanga"
+  },
+  {
+   "key": "53",
+   "count": 29,
+   "name": "raamabhujanga"
+  },
+  {
+   "key": "54",
+   "count": 14,
+   "name": "vishnubhujanga"
+  },
+  {
+   "key": "55",
+   "count": 7,
+   "name": "venkaTeshabhujangam"
+  },
+  {
+   "key": "56",
+   "count": 12,
+   "name": "shankarAchAryabhujangaprayAtastotra"
+  },
+  {
+   "key": "57",
+   "count": 40,
+   "name": "shivabhujangam"
+  },
+  {
+   "key": "58",
+   "count": 66,
+   "name": "subrabhujanga"
+  },
+  {
+   "key": "59",
+   "count": 25,
+   "name": "dakShiNAvarNamAlA"
+  },
+  {
+   "key": "60",
+   "count": 11,
+   "name": "triveNIstotram"
+  },
+  {
+   "key": "61",
+   "count": 17,
+   "name": "chhinnamastaastotram"
+  },
+  {
+   "key": "62",
+   "count": 127,
+   "name": "tripurasun"
+  },
+  {
+   "key": "63",
+   "count": 110,
+   "name": "tripurasundarIvedapAdastotram"
+  },
+  {
+   "key": "64",
+   "count": 21,
+   "name": "devii_navaratna"
+  },
+  {
+   "key": "65",
+   "count": 6,
+   "name": "alternative"
+  },
+  {
+   "key": "66",
+   "count": 103,
+   "name": "saundaryalahari"
+  },
+  {
+   "key": "68",
+   "count": 10,
+   "name": "dashAvatArastotram3"
+  },
+  {
+   "key": "69",
+   "count": 25,
+   "name": "lxmnrikar"
+  },
+  {
+   "key": "70",
+   "count": 5,
+   "name": "laxm-nri"
+  },
+  {
+   "key": "71",
+   "count": 10,
+   "name": "dattAShTachakrabIja"
+  },
+  {
+   "key": "72",
+   "count": 1,
+   "name": "IshvaradhyAnamanjarI"
+  },
+  {
+   "key": "73",
+   "count": 8,
+   "name": "shankarAchAryapadAvalambanastuti"
+  },
+  {
+   "key": "74",
+   "count": 8,
+   "name": "shankarAchAryagItam"
+  },
+  {
+   "key": "75",
+   "count": 8,
+   "name": "shankaracharyapadAvalambsuvarNamAlAstuti"
+  },
+  {
+   "key": "76",
+   "count": 5,
+   "name": "shankarAchAryastutiH"
+  },
+  {
+   "key": "77",
+   "count": 12,
+   "name": "dapradh"
+  },
+  {
+   "key": "78",
+   "count": 12,
+   "name": "dvAdashaJyotistotra"
+  },
+  {
+   "key": "79",
+   "count": 1,
+   "name": "ekashloki"
+  },
+  {
+   "key": "80",
+   "count": 6,
+   "name": "gaNapatistotramShankarAchArya"
+  },
+  {
+   "key": "81",
+   "count": 6,
+   "name": "ganesha5"
+  },
+  {
+   "key": "82",
+   "count": 100,
+   "name": "shankarAchAryashatakam"
+  },
+  {
+   "key": "83",
+   "count": 12,
+   "name": "hanumatpancha"
+  },
+  {
+   "key": "84",
+   "count": 10,
+   "name": "kAmAkShIstotram3"
+  },
+  {
+   "key": "85",
+   "count": 6,
+   "name": "shAkambharIpanchakam"
+  },
+  {
+   "key": "86",
+   "count": 66,
+   "name": "Sanskrit, English"
+  },
+  {
+   "key": "87",
+   "count": 33,
+   "name": "charpaTapaMjarImarAThI"
+  },
+  {
+   "key": "88",
+   "count": 20,
+   "name": "aanandal"
+  },
+  {
+   "key": "90",
+   "count": 17,
+   "name": "Jivanmuktanandalahari"
+  },
+  {
+   "key": "91",
+   "count": 100,
+   "name": "shivaananda"
+  },
+  {
+   "key": "92",
+   "count": 103,
+   "name": "saundaryalahariGujarati"
+  },
+  {
+   "key": "93",
+   "count": 25,
+   "name": "kanaka"
+  },
+  {
+   "key": "94",
+   "count": 22,
+   "name": "kanaka-tr"
+  },
+  {
+   "key": "95",
+   "count": 5,
+   "name": "tattvabodha"
+  },
+  {
+   "key": "99",
+   "count": 101,
+   "name": "shatashloki"
+  },
+  {
+   "key": "100",
+   "count": 528,
+   "name": "sarvasiddhAntasangrahaH"
+  },
+  {
+   "key": "101",
+   "count": 17,
+   "name": "mantramAtRikApuShpamAlA"
+  },
+  {
+   "key": "102",
+   "count": 5,
+   "name": "miinaakshii5"
+  },
+  {
+   "key": "103",
+   "count": 8,
+   "name": "miinaakshistotra"
+  },
+  {
+   "key": "105",
+   "count": 30,
+   "name": "naaraayanastotra"
+  },
+  {
+   "key": "106",
+   "count": 20,
+   "name": "kalyANavRiShTi"
+  },
+  {
+   "key": "107",
+   "count": 5,
+   "name": "kashipanchakam"
+  },
+  {
+   "key": "108",
+   "count": 5,
+   "name": "kaupiina5"
+  },
+  {
+   "key": "109",
+   "count": 10,
+   "name": "manishhaa5"
+  },
+  {
+   "key": "110",
+   "count": 5,
+   "name": "mAtripanchakam"
+  },
+  {
+   "key": "111",
+   "count": 10,
+   "name": "maatri5"
+  },
+  {
+   "key": "112",
+   "count": 5,
+   "name": "mAyA5"
+  },
+  {
+   "key": "113",
+   "count": 5,
+   "name": "yati5"
+  },
+  {
+   "key": "114",
+   "count": 28,
+   "name": "shiva5nakshatra"
+  },
+  {
+   "key": "115",
+   "count": 10,
+   "name": "panch"
+  },
+  {
+   "key": "116",
+   "count": 5,
+   "name": "saadhana-panchakam"
+  },
+  {
+   "key": "117",
+   "count": 5,
+   "name": "advaita5"
+  },
+  {
+   "key": "118",
+   "count": 6,
+   "name": "nandikeshapancharatnamAlikAstutiH"
+  },
+  {
+   "key": "119",
+   "count": 5,
+   "name": "mUkAmbikA5"
+  },
+  {
+   "key": "120",
+   "count": 13,
+   "name": "umamaheshvara"
+  },
+  {
+   "key": "121",
+   "count": 11,
+   "name": "gauri10"
+  },
+  {
+   "key": "122",
+   "count": 72,
+   "name": "devIpUjA"
+  },
+  {
+   "key": "123",
+   "count": 13,
+   "name": "aatmasha"
+  },
+  {
+   "key": "124",
+   "count": 5,
+   "name": "smaanasa"
+  },
+  {
+   "key": "126",
+   "count": 33,
+   "name": "nirgunamaanasapuujaa"
+  },
+  {
+   "key": "127",
+   "count": 19,
+   "name": "parApUjA"
+  },
+  {
+   "key": "128",
+   "count": 11,
+   "name": "bhagavanmAnasapUjA"
+  },
+  {
+   "key": "129",
+   "count": 46,
+   "name": "mrtyumaanasa"
+  },
+  {
+   "key": "131",
+   "count": 14,
+   "name": "sharada"
+  },
+  {
+   "key": "132",
+   "count": 1,
+   "name": "shaktipITha"
+  },
+  {
+   "key": "133",
+   "count": 84,
+   "name": "advaitanubhuti"
+  },
+  {
+   "key": "134",
+   "count": 18,
+   "name": "anatmashrivigarhanam"
+  },
+  {
+   "key": "135",
+   "count": 144,
+   "name": "aparokshaanubhuuti"
+  },
+  {
+   "key": "136",
+   "count": 9,
+   "name": "ardhanAri"
+  },
+  {
+   "key": "137",
+   "count": 9,
+   "name": "ardhanArI_mean"
+  },
+  {
+   "key": "139",
+   "count": 19,
+   "name": "Ishaa_bhaashhya_Shankar"
+  },
+  {
+   "key": "140",
+   "count": 45,
+   "name": "upadeshasaahasrii1"
+  },
+  {
+   "key": "141",
+   "count": 23,
+   "name": "kAshIvishvanAthastotram"
+  },
+  {
+   "key": "142",
+   "count": 56,
+   "name": "shrImatkramastavaH"
+  },
+  {
+   "key": "143",
+   "count": 87,
+   "name": "tattvopadesha"
+  },
+  {
+   "key": "144",
+   "count": 10,
+   "name": "dashashl"
+  },
+  {
+   "key": "145",
+   "count": 12,
+   "name": "nirvanamanjari"
+  },
+  {
+   "key": "146",
+   "count": 22,
+   "name": "prakRitistotram"
+  },
+  {
+   "key": "148",
+   "count": 32,
+   "name": "maniratnamala"
+  },
+  {
+   "key": "149",
+   "count": 67,
+   "name": "prashnottara"
+  },
+  {
+   "key": "150",
+   "count": 17,
+   "name": "praudha"
+  },
+  {
+   "key": "152",
+   "count": 21,
+   "name": "brahmajna"
+  },
+  {
+   "key": "153",
+   "count": 29,
+   "name": "brahmaanucintanam"
+  },
+  {
+   "key": "154",
+   "count": 75,
+   "name": "maThAmnAyamahAnushAsanam"
+  },
+  {
+   "key": "156",
+   "count": 29,
+   "name": "yogatArAvalI"
+  },
+  {
+   "key": "157",
+   "count": 18,
+   "name": "laghuvak"
+  },
+  {
+   "key": "158",
+   "count": 53,
+   "name": "vaakyavritti"
+  },
+  {
+   "key": "161",
+   "count": 7,
+   "name": "vishnu6padi"
+  },
+  {
+   "key": "162",
+   "count": 11,
+   "name": "vedasarast"
+  },
+  {
+   "key": "164",
+   "count": 29,
+   "name": "shivakeshAdipAdAntavarNanastotram"
+  },
+  {
+   "key": "165",
+   "count": 41,
+   "name": "shivapAdAdikeshAntastutiH"
+  },
+  {
+   "key": "166",
+   "count": 18,
+   "name": "shivaaparaadha"
+  },
+  {
+   "key": "167",
+   "count": 55,
+   "name": "sadacharanusandhanam"
+  },
+  {
+   "key": "169",
+   "count": 1,
+   "name": "subrahmaNyashaktistutiH"
+  },
+  {
+   "key": "170",
+   "count": 4,
+   "name": "subra_stotra"
+  },
+  {
+   "key": "171",
+   "count": 50,
+   "name": "suvarNamaalaa"
+  },
+  {
+   "key": "172",
+   "count": 44,
+   "name": "harimIDestotra"
+  }
+ ]
+}

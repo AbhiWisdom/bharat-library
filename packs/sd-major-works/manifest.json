@@ -1,0 +1,368 @@
+{
+ "id": "sd-major-works",
+ "title": "Major Works stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 13412,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 214,
+   "name": "bhaktimAlanAbhAgosvAmi"
+  },
+  {
+   "key": "2",
+   "count": 81,
+   "name": "yamakabhAratammadhvAchArya"
+  },
+  {
+   "key": "5",
+   "count": 194,
+   "name": "shaakuntala"
+  },
+  {
+   "key": "9",
+   "count": 964,
+   "name": "ujjayini"
+  },
+  {
+   "key": "10",
+   "count": 66,
+   "name": "Urubhanga"
+  },
+  {
+   "key": "11",
+   "count": 154,
+   "name": "ritu"
+  },
+  {
+   "key": "12",
+   "count": 25,
+   "name": "karNabhAra"
+  },
+  {
+   "key": "14",
+   "count": 1057,
+   "name": "kirAtArjunIyam"
+  },
+  {
+   "key": "15",
+   "count": 1114,
+   "name": "kumArasambhavam"
+  },
+  {
+   "key": "16",
+   "count": 612,
+   "name": "kumArasambhavam8"
+  },
+  {
+   "key": "17",
+   "count": 162,
+   "name": "kokilasandesha"
+  },
+  {
+   "key": "19",
+   "count": 70,
+   "name": "tarka2"
+  },
+  {
+   "key": "20",
+   "count": 46,
+   "name": "tiruppAvai"
+  },
+  {
+   "key": "21",
+   "count": 1,
+   "name": "daharavidyAprakAshikA"
+  },
+  {
+   "key": "22",
+   "count": 1,
+   "name": "daily"
+  },
+  {
+   "key": "24",
+   "count": 25,
+   "name": "1"
+  },
+  {
+   "key": "25",
+   "count": 57,
+   "name": "2"
+  },
+  {
+   "key": "27",
+   "count": 21,
+   "name": "4"
+  },
+  {
+   "key": "28",
+   "count": 126,
+   "name": "natya01"
+  },
+  {
+   "key": "29",
+   "count": 104,
+   "name": "natya02"
+  },
+  {
+   "key": "30",
+   "count": 102,
+   "name": "natya03"
+  },
+  {
+   "key": "32",
+   "count": 174,
+   "name": "natya05"
+  },
+  {
+   "key": "33",
+   "count": 83,
+   "name": "natya06"
+  },
+  {
+   "key": "34",
+   "count": 121,
+   "name": "natya07"
+  },
+  {
+   "key": "36",
+   "count": 284,
+   "name": "natya09"
+  },
+  {
+   "key": "37",
+   "count": 103,
+   "name": "natya10"
+  },
+  {
+   "key": "38",
+   "count": 70,
+   "name": "natya11"
+  },
+  {
+   "key": "39",
+   "count": 235,
+   "name": "natya12"
+  },
+  {
+   "key": "40",
+   "count": 86,
+   "name": "natya13"
+  },
+  {
+   "key": "41",
+   "count": 130,
+   "name": "natya14"
+  },
+  {
+   "key": "42",
+   "count": 226,
+   "name": "natya15"
+  },
+  {
+   "key": "43",
+   "count": 172,
+   "name": "natya16"
+  },
+  {
+   "key": "45",
+   "count": 126,
+   "name": "natya18"
+  },
+  {
+   "key": "47",
+   "count": 77,
+   "name": "natya20"
+  },
+  {
+   "key": "48",
+   "count": 227,
+   "name": "natya21"
+  },
+  {
+   "key": "50",
+   "count": 23,
+   "name": "natya23"
+  },
+  {
+   "key": "51",
+   "count": 89,
+   "name": "natya24"
+  },
+  {
+   "key": "53",
+   "count": 38,
+   "name": "natya26"
+  },
+  {
+   "key": "54",
+   "count": 104,
+   "name": "natya27"
+  },
+  {
+   "key": "55",
+   "count": 141,
+   "name": "natya28"
+  },
+  {
+   "key": "56",
+   "count": 120,
+   "name": "natya29"
+  },
+  {
+   "key": "57",
+   "count": 12,
+   "name": "natya30"
+  },
+  {
+   "key": "59",
+   "count": 42,
+   "name": "natya35"
+  },
+  {
+   "key": "60",
+   "count": 51,
+   "name": "natya36"
+  },
+  {
+   "key": "62",
+   "count": 17,
+   "name": "nAmAmritarasAyanam"
+  },
+  {
+   "key": "64",
+   "count": 1109,
+   "name": "panchatantra"
+  },
+  {
+   "key": "65",
+   "count": 85,
+   "name": "paramArthasAraAdishesha"
+  },
+  {
+   "key": "66",
+   "count": 11,
+   "name": "parApraveshikAkShemarAja"
+  },
+  {
+   "key": "69",
+   "count": 443,
+   "name": "dhatupathaindex"
+  },
+  {
+   "key": "70",
+   "count": 443,
+   "name": "dhatupatha_index_svara"
+  },
+  {
+   "key": "72",
+   "count": 52,
+   "name": "prANAbharNa"
+  },
+  {
+   "key": "74",
+   "count": 126,
+   "name": "bAlakavitAvalI2"
+  },
+  {
+   "key": "75",
+   "count": 53,
+   "name": "brahmavidAshIrvAdapaddhatiH"
+  },
+  {
+   "key": "77",
+   "count": 129,
+   "name": "bhaktistotramavadhUtasiddha"
+  },
+  {
+   "key": "78",
+   "count": 99,
+   "name": "bhavAnIbhAratI"
+  },
+  {
+   "key": "79",
+   "count": 381,
+   "name": "bhAminIvilAsaH"
+  },
+  {
+   "key": "82",
+   "count": 91,
+   "name": "mahAbhAratamoTTUruNNinampUtirippAT"
+  },
+  {
+   "key": "84",
+   "count": 122,
+   "name": "mUlam"
+  },
+  {
+   "key": "85",
+   "count": 115,
+   "name": "2"
+  },
+  {
+   "key": "103",
+   "count": 55,
+   "name": "virUpAkShapanchAshikA"
+  },
+  {
+   "key": "105",
+   "count": 6,
+   "name": "paribhasha"
+  },
+  {
+   "key": "108",
+   "count": 35,
+   "name": "sarvopakAriNI"
+  },
+  {
+   "key": "109",
+   "count": 72,
+   "name": "sAMkhyakArikAgauDapAdabhASya"
+  },
+  {
+   "key": "110",
+   "count": 108,
+   "name": "sAMkhyakArikAparamArthaTIkA"
+  },
+  {
+   "key": "111",
+   "count": 22,
+   "name": "sAMkhyatattvakaumudI"
+  },
+  {
+   "key": "114",
+   "count": 5,
+   "name": "sAMkhyatattvavivecanam"
+  },
+  {
+   "key": "115",
+   "count": 200,
+   "name": "sAMkhyaparibhASA"
+  },
+  {
+   "key": "116",
+   "count": 275,
+   "name": "sAMkhyasAra"
+  },
+  {
+   "key": "117",
+   "count": 1358,
+   "name": "siddhAntashikhAmaNiH"
+  },
+  {
+   "key": "118",
+   "count": 70,
+   "name": "svatmasakshatkara"
+  }
+ ]
+}

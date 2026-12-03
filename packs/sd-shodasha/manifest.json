@@ -1,0 +1,83 @@
+{
+ "id": "sd-shodasha",
+ "title": "Shodasha stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 189,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 27,
+   "name": "raadhaa16naarayaNa"
+  },
+  {
+   "key": "2",
+   "count": 16,
+   "name": "mangalaShoDashastutiH"
+  },
+  {
+   "key": "4",
+   "count": 16,
+   "name": "sadguruShoDashI"
+  },
+  {
+   "key": "5",
+   "count": 22,
+   "name": "subrahmaNyaShoDashamUrtidhyAnabhedAH"
+  },
+  {
+   "key": "9",
+   "count": 25,
+   "name": "siddhivinAyakaShoDashopachArapUjAstutiH1"
+  },
+  {
+   "key": "11",
+   "count": 17,
+   "name": "kaTAkShaShoDashI"
+  },
+  {
+   "key": "16",
+   "count": 1,
+   "name": "subrahmaNyaShoDashanAmAvaliH2"
+  },
+  {
+   "key": "18",
+   "count": 16,
+   "name": "sarasvatistotramshrIdharasvAmi"
+  },
+  {
+   "key": "19",
+   "count": 17,
+   "name": "ArtiShoDashI"
+  },
+  {
+   "key": "20",
+   "count": 18,
+   "name": "devIkeshAdipAdavarNanam"
+  },
+  {
+   "key": "21",
+   "count": 4,
+   "name": "vAsavIkanyakAparameshvarIShoDashanAmastotram"
+  },
+  {
+   "key": "22",
+   "count": 5,
+   "name": "vishhnu16"
+  },
+  {
+   "key": "25",
+   "count": 5,
+   "name": "stotram"
+  }
+ ]
+}

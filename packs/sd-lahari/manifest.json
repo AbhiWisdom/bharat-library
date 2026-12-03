@@ -1,0 +1,108 @@
+{
+ "id": "sd-lahari",
+ "title": "Lahari stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 896,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 102,
+   "name": "dattalahari"
+  },
+  {
+   "key": "2",
+   "count": 35,
+   "name": "rAghavendrakaruNAlaharI"
+  },
+  {
+   "key": "3",
+   "count": 103,
+   "name": "kanakadurgAnandalaharI"
+  },
+  {
+   "key": "4",
+   "count": 54,
+   "name": "gaNeshavedapAdastutilaharI"
+  },
+  {
+   "key": "5",
+   "count": 24,
+   "name": "gAyatrI_laharI"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "kRRiShNalaharIstotram"
+  },
+  {
+   "key": "9",
+   "count": 54,
+   "name": "kAverIlaharI"
+  },
+  {
+   "key": "10",
+   "count": 51,
+   "name": "kRRiShNAlaharI"
+  },
+  {
+   "key": "11",
+   "count": 53,
+   "name": "gangAlaharI"
+  },
+  {
+   "key": "12",
+   "count": 63,
+   "name": "gomatIlaharIbhAShATIkAsahita"
+  },
+  {
+   "key": "14",
+   "count": 28,
+   "name": "narmadAlaharI"
+  },
+  {
+   "key": "15",
+   "count": 57,
+   "name": "yamunAlaharI"
+  },
+  {
+   "key": "16",
+   "count": 49,
+   "name": "rAmasaundaryalaharI"
+  },
+  {
+   "key": "17",
+   "count": 41,
+   "name": "laxmiilaharii"
+  },
+  {
+   "key": "18",
+   "count": 61,
+   "name": "vishveshalaharI"
+  },
+  {
+   "key": "19",
+   "count": 52,
+   "name": "sItAlaharI"
+  },
+  {
+   "key": "20",
+   "count": 30,
+   "name": "sudhAlaharI"
+  },
+  {
+   "key": "21",
+   "count": 31,
+   "name": "skandalaharI"
+  }
+ ]
+}

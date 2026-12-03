@@ -1,0 +1,31 @@
+{
+ "id": "satakatraya",
+ "title": "Śatakatraya",
+ "group": "Kavya & Katha",
+ "format": "dcs",
+ "title_dev": "शतकत्रय",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 324,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 109
+  },
+  {
+   "key": "2",
+   "count": 104
+  },
+  {
+   "key": "3",
+   "count": 111
+  }
+ ],
+ "complete": true
+}

@@ -1,0 +1,68 @@
+{
+ "id": "sd-shuklayajurveda",
+ "title": "Shukla Yajurveda texts",
+ "title_dev": "",
+ "group": "Veda",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 351,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 19,
+   "name": "mantrika"
+  },
+  {
+   "key": "2",
+   "count": 39,
+   "name": "advayataarak"
+  },
+  {
+   "key": "3",
+   "count": 33,
+   "name": "Ishaa_bhaashhya_Raghavendra"
+  },
+  {
+   "key": "4",
+   "count": 6,
+   "name": "jabala"
+  },
+  {
+   "key": "5",
+   "count": 17,
+   "name": "tarasara"
+  },
+  {
+   "key": "7",
+   "count": 163,
+   "name": "trishikhi"
+  },
+  {
+   "key": "9",
+   "count": 29,
+   "name": "paingala"
+  },
+  {
+   "key": "17",
+   "count": 25,
+   "name": "yajnavalkya"
+  },
+  {
+   "key": "18",
+   "count": 15,
+   "name": "subAla"
+  },
+  {
+   "key": "19",
+   "count": 5,
+   "name": "hansa"
+  }
+ ]
+}

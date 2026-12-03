@@ -1,0 +1,233 @@
+{
+ "id": "sd-dvadasha",
+ "title": "Dvadasha stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 489,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 13,
+   "name": "sUrya8"
+  },
+  {
+   "key": "2",
+   "count": 10,
+   "name": "dvAdashamUrtistutiH1"
+  },
+  {
+   "key": "3",
+   "count": 1,
+   "name": "lakShmInRRisiMhadvAdashanAmastotram"
+  },
+  {
+   "key": "4",
+   "count": 14,
+   "name": "dvAdashAkSharamantrAtmakaviShNustavaH"
+  },
+  {
+   "key": "5",
+   "count": 13,
+   "name": "AdibuddhadvAdashakastotram"
+  },
+  {
+   "key": "7",
+   "count": 13,
+   "name": "tripurasundaryAdvAdashashlokIstutiH"
+  },
+  {
+   "key": "8",
+   "count": 7,
+   "name": "variation"
+  },
+  {
+   "key": "9",
+   "count": 11,
+   "name": "kArtavIrya12"
+  },
+  {
+   "key": "11",
+   "count": 12,
+   "name": "nityAnandadvAdashakam"
+  },
+  {
+   "key": "14",
+   "count": 5,
+   "name": "AdityadvAdashanAmastotram"
+  },
+  {
+   "key": "15",
+   "count": 14,
+   "name": "gaNanAthastutiHbrahmAdyAkRRitA"
+  },
+  {
+   "key": "16",
+   "count": 12,
+   "name": "gaNanAthastutiHmayUreshakRRitA"
+  },
+  {
+   "key": "17",
+   "count": 7,
+   "name": "gaNeshdvAdashanAmastotram"
+  },
+  {
+   "key": "18",
+   "count": 12,
+   "name": "gaNeshadvAdashanAmastotram2"
+  },
+  {
+   "key": "19",
+   "count": 12,
+   "name": "gaNeshadvAdashastotramPS"
+  },
+  {
+   "key": "20",
+   "count": 8,
+   "name": "gaNeshadvAdashAngeShumantrAH"
+  },
+  {
+   "key": "21",
+   "count": 15,
+   "name": "gaNeshastutiHagnikRRitA"
+  },
+  {
+   "key": "22",
+   "count": 14,
+   "name": "gaNeshastutiHbrahmakRRitA"
+  },
+  {
+   "key": "23",
+   "count": 15,
+   "name": "gaNeshastutiHvasiShThakRRitA"
+  },
+  {
+   "key": "24",
+   "count": 21,
+   "name": "gaNeshastotramshivadattakRRitaM"
+  },
+  {
+   "key": "25",
+   "count": 26,
+   "name": "gaNeshastotramsAdhukRRitaM"
+  },
+  {
+   "key": "26",
+   "count": 5,
+   "name": "dvAdashajyotirlinganAmAni"
+  },
+  {
+   "key": "27",
+   "count": 7,
+   "name": "vedavyAsaproktaMdvAdashanAmagaNapatistotram"
+  },
+  {
+   "key": "28",
+   "count": 8,
+   "name": "dvAdashanAmastotram"
+  },
+  {
+   "key": "29",
+   "count": 6,
+   "name": "dvAdashamUrtistutiH2"
+  },
+  {
+   "key": "30",
+   "count": 15,
+   "name": "puShTipatistutiHnAradamunikRRitA"
+  },
+  {
+   "key": "31",
+   "count": 12,
+   "name": "bhagavatIstutiH2"
+  },
+  {
+   "key": "33",
+   "count": 1,
+   "name": "mRRityunjayaHaparodvAdashAkSharo"
+  },
+  {
+   "key": "34",
+   "count": 12,
+   "name": "rAdhAkRRiShNavivAhadvAdashashlokI"
+  },
+  {
+   "key": "35",
+   "count": 13,
+   "name": "rAmadvAdashanAmastotram"
+  },
+  {
+   "key": "36",
+   "count": 6,
+   "name": "rudradvAdashanAmastotram"
+  },
+  {
+   "key": "37",
+   "count": 15,
+   "name": "vakratuNDastutiHmatsarAsureNa"
+  },
+  {
+   "key": "39",
+   "count": 29,
+   "name": "vighnarAjastutiHmamAsureNaproktA"
+  },
+  {
+   "key": "40",
+   "count": 14,
+   "name": "vighneshastutiHvishvaksenakRRitA"
+  },
+  {
+   "key": "41",
+   "count": 7,
+   "name": "stotram"
+  },
+  {
+   "key": "43",
+   "count": 4,
+   "name": "viShNudvAdashanAmanyAsaH"
+  },
+  {
+   "key": "45",
+   "count": 28,
+   "name": "viShNudvAdashAkSharastotram"
+  },
+  {
+   "key": "46",
+   "count": 9,
+   "name": "shivarahasyadvAdashAMshAnpAThamahimA"
+  },
+  {
+   "key": "47",
+   "count": 5,
+   "name": "sarasvatIdvAdashanAmastotram"
+  },
+  {
+   "key": "49",
+   "count": 12,
+   "name": "sarasvatIdvAdashastotram"
+  },
+  {
+   "key": "51",
+   "count": 1,
+   "name": "sUryadvAdashanAmastotra"
+  },
+  {
+   "key": "52",
+   "count": 13,
+   "name": "sAmbakRRitadvAdashAryAsUryastuti"
+  },
+  {
+   "key": "53",
+   "count": 12,
+   "name": "hayagrIvaprArthanAdvAdashakam"
+  }
+ ]
+}

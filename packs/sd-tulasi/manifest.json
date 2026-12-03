@@ -1,0 +1,98 @@
+{
+ "id": "sd-tulasi",
+ "title": "Tulasi stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 890,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "tulasIkavachAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "vRRindAdevyaShTakam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "vRRindAvanAShTakam2"
+  },
+  {
+   "key": "7",
+   "count": 20,
+   "name": "tulasIkavacham"
+  },
+  {
+   "key": "8",
+   "count": 23,
+   "name": "tulasIstavarAjaH"
+  },
+  {
+   "key": "9",
+   "count": 19,
+   "name": "tulasIpatrapUjAmahimA"
+  },
+  {
+   "key": "10",
+   "count": 5,
+   "name": "tulasImahimA2"
+  },
+  {
+   "key": "11",
+   "count": 30,
+   "name": "vRRindAvanadvAdashIvratam"
+  },
+  {
+   "key": "12",
+   "count": 18,
+   "name": "tulasIkavacham2"
+  },
+  {
+   "key": "16",
+   "count": 1,
+   "name": "tulasIpUjA2"
+  },
+  {
+   "key": "17",
+   "count": 24,
+   "name": "tulasipujaa"
+  },
+  {
+   "key": "21",
+   "count": 15,
+   "name": "tulasIstotram"
+  },
+  {
+   "key": "22",
+   "count": 8,
+   "name": "tulasIstutiH"
+  },
+  {
+   "key": "23",
+   "count": 30,
+   "name": "tulasImahimA"
+  },
+  {
+   "key": "25",
+   "count": 667,
+   "name": "tulasyupAkhyAnam"
+  },
+  {
+   "key": "27",
+   "count": 4,
+   "name": "vRRindAvanastotram"
+  }
+ ]
+}

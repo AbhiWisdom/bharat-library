@@ -1,0 +1,63 @@
+{
+ "id": "sd-tyagaraja",
+ "title": "Tyagaraja stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 274,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 16,
+   "name": "rAjarAjeshvarIstava"
+  },
+  {
+   "key": "2",
+   "count": 37,
+   "name": "navamallika36"
+  },
+  {
+   "key": "3",
+   "count": 12,
+   "name": "kAverInavaratnamAlikA"
+  },
+  {
+   "key": "4",
+   "count": 11,
+   "name": "navAksharI"
+  },
+  {
+   "key": "5",
+   "count": 16,
+   "name": "aaryaa15"
+  },
+  {
+   "key": "6",
+   "count": 101,
+   "name": "sanvich100"
+  },
+  {
+   "key": "7",
+   "count": 27,
+   "name": "shivamIDestava"
+  },
+  {
+   "key": "8",
+   "count": 16,
+   "name": "dharmAmbikAstava"
+  },
+  {
+   "key": "9",
+   "count": 38,
+   "name": "shaantistava"
+  }
+ ]
+}

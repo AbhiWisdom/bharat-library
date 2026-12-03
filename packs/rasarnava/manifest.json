@@ -1,0 +1,91 @@
+{
+ "id": "rasarnava",
+ "title": "Rasārṇava",
+ "group": "Ayurveda & Rasashastra",
+ "format": "dcs",
+ "title_dev": "रसार्णव",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 2318,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 60
+  },
+  {
+   "key": "2",
+   "count": 133
+  },
+  {
+   "key": "3",
+   "count": 33
+  },
+  {
+   "key": "4",
+   "count": 65
+  },
+  {
+   "key": "5",
+   "count": 45
+  },
+  {
+   "key": "6",
+   "count": 140
+  },
+  {
+   "key": "7",
+   "count": 154
+  },
+  {
+   "key": "8",
+   "count": 88
+  },
+  {
+   "key": "9",
+   "count": 19
+  },
+  {
+   "key": "10",
+   "count": 60
+  },
+  {
+   "key": "11",
+   "count": 221
+  },
+  {
+   "key": "12",
+   "count": 382
+  },
+  {
+   "key": "13",
+   "count": 31
+  },
+  {
+   "key": "14",
+   "count": 174
+  },
+  {
+   "key": "15",
+   "count": 207
+  },
+  {
+   "key": "16",
+   "count": 110
+  },
+  {
+   "key": "17",
+   "count": 166
+  },
+  {
+   "key": "18",
+   "count": 230
+  }
+ ],
+ "complete": true
+}

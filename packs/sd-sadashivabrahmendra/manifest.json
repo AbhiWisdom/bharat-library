@@ -1,0 +1,83 @@
+{
+ "id": "sd-sadashivabrahmendra",
+ "title": "Sadashivabrahmendra",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 700,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 45,
+   "name": "dakShiNAmUrtidhyAnam"
+  },
+  {
+   "key": "2",
+   "count": 81,
+   "name": "kIrtanAnisadAshivabrahmendra"
+  },
+  {
+   "key": "3",
+   "count": 10,
+   "name": "navamaNimAlA"
+  },
+  {
+   "key": "4",
+   "count": 44,
+   "name": "advaitarasamanjari"
+  },
+  {
+   "key": "5",
+   "count": 64,
+   "name": "Part 1"
+  },
+  {
+   "key": "6",
+   "count": 43,
+   "name": "AtmavidyAvilAsaH2"
+  },
+  {
+   "key": "7",
+   "count": 35,
+   "name": "AtmAnusandhAnam"
+  },
+  {
+   "key": "8",
+   "count": 13,
+   "name": "manoniyamanam"
+  },
+  {
+   "key": "9",
+   "count": 23,
+   "name": "svapnoditam"
+  },
+  {
+   "key": "10",
+   "count": 11,
+   "name": "svAnubhUtiprakAshikA"
+  },
+  {
+   "key": "11",
+   "count": 30,
+   "name": "shivamAnasikapUjA"
+  },
+  {
+   "key": "13",
+   "count": 12,
+   "name": "navarNamAlA"
+  },
+  {
+   "key": "15",
+   "count": 289,
+   "name": "shivayogadIpikA"
+  }
+ ]
+}

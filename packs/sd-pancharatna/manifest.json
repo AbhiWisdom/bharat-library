@@ -1,0 +1,218 @@
+{
+ "id": "sd-pancharatna",
+ "title": "Pancharatna stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 215,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "sankaTAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 6,
+   "name": "tripurasundarIpancharatnastotram"
+  },
+  {
+   "key": "3",
+   "count": 6,
+   "name": "devi5praat"
+  },
+  {
+   "key": "4",
+   "count": 5,
+   "name": "bAlApancharatnastotram"
+  },
+  {
+   "key": "5",
+   "count": 6,
+   "name": "nRRisiMhastotramshrIdharasvAmI"
+  },
+  {
+   "key": "6",
+   "count": 5,
+   "name": "guruvaraprArthanApaMcharatnastotram"
+  },
+  {
+   "key": "7",
+   "count": 5,
+   "name": "chandrashekharabhAratipancharatnastotram"
+  },
+  {
+   "key": "8",
+   "count": 5,
+   "name": "jayendrapancharatnam"
+  },
+  {
+   "key": "9",
+   "count": 5,
+   "name": "haradattachAryakRRitApancharatnamAlikA"
+  },
+  {
+   "key": "10",
+   "count": 5,
+   "name": "brahmaNyatIrthapancharatnamAlikAstotram"
+  },
+  {
+   "key": "11",
+   "count": 5,
+   "name": "brahmastotram"
+  },
+  {
+   "key": "12",
+   "count": 5,
+   "name": "vidyAshankarapancharatnastavaH"
+  },
+  {
+   "key": "13",
+   "count": 5,
+   "name": "sadAshivendrapancharatnastotram"
+  },
+  {
+   "key": "14",
+   "count": 6,
+   "name": "samartharAmadAsastotram"
+  },
+  {
+   "key": "15",
+   "count": 6,
+   "name": "haradattachAryapancharatnamAlAstutiH"
+  },
+  {
+   "key": "16",
+   "count": 5,
+   "name": "haradattAchAryapancharatnam"
+  },
+  {
+   "key": "17",
+   "count": 6,
+   "name": "devIpancharatnastuti"
+  },
+  {
+   "key": "18",
+   "count": 6,
+   "name": "kalpakagaNeshapancharatnastavaH"
+  },
+  {
+   "key": "19",
+   "count": 5,
+   "name": "gaNAdhipati5"
+  },
+  {
+   "key": "20",
+   "count": 6,
+   "name": "panchamukhihanumatpancharatnam"
+  },
+  {
+   "key": "21",
+   "count": 5,
+   "name": "guruvAtapuranAthapancharatnastotram"
+  },
+  {
+   "key": "22",
+   "count": 5,
+   "name": "lakShmIhayagrIvapancharatnam"
+  },
+  {
+   "key": "23",
+   "count": 6,
+   "name": "ambApancharatnastotram"
+  },
+  {
+   "key": "24",
+   "count": 4,
+   "name": "Atmeshvaratattvapancharatnam"
+  },
+  {
+   "key": "25",
+   "count": 5,
+   "name": "kanyAkumArIpancharatnastutiH"
+  },
+  {
+   "key": "26",
+   "count": 5,
+   "name": "kAlabhairavapancharatnastutiH"
+  },
+  {
+   "key": "27",
+   "count": 5,
+   "name": "guhapancharatnam"
+  },
+  {
+   "key": "28",
+   "count": 5,
+   "name": "daNDapANipancharatnam"
+  },
+  {
+   "key": "29",
+   "count": 5,
+   "name": "naTeshapancharatnam"
+  },
+  {
+   "key": "30",
+   "count": 5,
+   "name": "maheshvaraprAtaHsmaraNastotram"
+  },
+  {
+   "key": "31",
+   "count": 6,
+   "name": "murAripancharatnam"
+  },
+  {
+   "key": "32",
+   "count": 5,
+   "name": "rAjagopAlapancharatnastutiH"
+  },
+  {
+   "key": "33",
+   "count": 6,
+   "name": "rAmashlokapancharatnam"
+  },
+  {
+   "key": "34",
+   "count": 5,
+   "name": "shAradApancharatnastutiH"
+  },
+  {
+   "key": "35",
+   "count": 5,
+   "name": "shivakAmasundarIpancharatnam"
+  },
+  {
+   "key": "36",
+   "count": 6,
+   "name": "shivapancharatnastuti"
+  },
+  {
+   "key": "37",
+   "count": 6,
+   "name": "santoShImAtAprAtaHsmaraNam"
+  },
+  {
+   "key": "38",
+   "count": 5,
+   "name": "sabhAnAthapancharatnastotram"
+  },
+  {
+   "key": "39",
+   "count": 5,
+   "name": "subrapancharatnam"
+  },
+  {
+   "key": "40",
+   "count": 5,
+   "name": "subrahmanya5"
+  }
+ ]
+}

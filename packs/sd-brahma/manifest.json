@@ -1,0 +1,73 @@
+{
+ "id": "sd-brahma",
+ "title": "Brahma stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 398,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "parabrahmAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 4,
+   "name": "trimUrtistutiH"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "parabrahmakavacham1"
+  },
+  {
+   "key": "4",
+   "count": 70,
+   "name": "parabrahmakavacham2"
+  },
+  {
+   "key": "5",
+   "count": 83,
+   "name": "parabrahmakavacham3"
+  },
+  {
+   "key": "7",
+   "count": 75,
+   "name": "parabrahmapakArAditrishatistotram"
+  },
+  {
+   "key": "8",
+   "count": 66,
+   "name": "parabrahmamahimnastotram"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "parabrahmastotram"
+  },
+  {
+   "key": "11",
+   "count": 46,
+   "name": "parabrahmahRRidayam"
+  },
+  {
+   "key": "12",
+   "count": 9,
+   "name": "brahmastutidevakRitA"
+  },
+  {
+   "key": "13",
+   "count": 20,
+   "name": "brahmAstutimaheshvaratantra"
+  }
+ ]
+}

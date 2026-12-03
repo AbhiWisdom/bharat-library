@@ -1,0 +1,128 @@
+{
+ "id": "sd-krishnayajurveda",
+ "title": "Krishna Yajurveda texts",
+ "title_dev": "",
+ "group": "Veda",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1114,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "3",
+   "count": 32,
+   "name": "avadhuta"
+  },
+  {
+   "key": "4",
+   "count": 52,
+   "name": "rudrahridaya"
+  },
+  {
+   "key": "5",
+   "count": 39,
+   "name": "amritanada"
+  },
+  {
+   "key": "6",
+   "count": 50,
+   "name": "akshi"
+  },
+  {
+   "key": "7",
+   "count": 13,
+   "name": "ekakshara"
+  },
+  {
+   "key": "8",
+   "count": 42,
+   "name": "katharudra"
+  },
+  {
+   "key": "9",
+   "count": 120,
+   "name": "katha"
+  },
+  {
+   "key": "10",
+   "count": 1,
+   "name": "kaalaagni"
+  },
+  {
+   "key": "12",
+   "count": 4,
+   "name": "garbha"
+  },
+  {
+   "key": "14",
+   "count": 51,
+   "name": "tait"
+  },
+  {
+   "key": "15",
+   "count": 51,
+   "name": "taitaccent"
+  },
+  {
+   "key": "16",
+   "count": 105,
+   "name": "dhyanabindu"
+  },
+  {
+   "key": "17",
+   "count": 36,
+   "name": "panchabrahma"
+  },
+  {
+   "key": "18",
+   "count": 10,
+   "name": "pranagni"
+  },
+  {
+   "key": "19",
+   "count": 1,
+   "name": "brahmavidya"
+  },
+  {
+   "key": "20",
+   "count": 172,
+   "name": "yogakund"
+  },
+  {
+   "key": "21",
+   "count": 142,
+   "name": "yogatatva"
+  },
+  {
+   "key": "23",
+   "count": 8,
+   "name": "shaariiraka"
+  },
+  {
+   "key": "24",
+   "count": 43,
+   "name": "shuka"
+  },
+  {
+   "key": "25",
+   "count": 113,
+   "name": "shveta"
+  },
+  {
+   "key": "26",
+   "count": 5,
+   "name": "sarvasara"
+  },
+  {
+   "key": "27",
+   "count": 24,
+   "name": "kshurika"
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "id": "sd-nava",
+ "title": "Nava stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 411,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 19,
+   "name": "navagrahamangalastotram"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "navagrahamangalastotram2"
+  },
+  {
+   "key": "3",
+   "count": 10,
+   "name": "mahAgaNapatinavArNavedapAdastava"
+  },
+  {
+   "key": "4",
+   "count": 10,
+   "name": "nRRisiMhamangalanavaratnamAlikAkhyam"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "AchAryanavaratnamAlikAstavaH"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "chandrashekharabhAratInavaratnamAlikA"
+  },
+  {
+   "key": "7",
+   "count": 10,
+   "name": "dIkShitanavaratnamAlikA"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "bhAratImangalastotram"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "vijnAnAnandanavakam"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "shAradAdevInavakam"
+  },
+  {
+   "key": "12",
+   "count": 9,
+   "name": "sAradAnavakam2"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "navagrahadhyaanam"
+  },
+  {
+   "key": "14",
+   "count": 10,
+   "name": "durgAstavanam"
+  },
+  {
+   "key": "15",
+   "count": 10,
+   "name": "navadurgAstavaH"
+  },
+  {
+   "key": "16",
+   "count": 9,
+   "name": "navadurgAstutiH2"
+  },
+  {
+   "key": "18",
+   "count": 1,
+   "name": "navadurga"
+  },
+  {
+   "key": "19",
+   "count": 12,
+   "name": "navadurgAstotram2"
+  },
+  {
+   "key": "20",
+   "count": 10,
+   "name": "hanUmannavaratnapadyamAlA"
+  },
+  {
+   "key": "21",
+   "count": 6,
+   "name": "navagrahajapamantra"
+  },
+  {
+   "key": "22",
+   "count": 9,
+   "name": "navagrahamantraH"
+  },
+  {
+   "key": "23",
+   "count": 16,
+   "name": "navagrahamantrajapaprayogaHvedoktasabIja"
+  },
+  {
+   "key": "24",
+   "count": 1,
+   "name": "anugrahenavashlokAH"
+  },
+  {
+   "key": "25",
+   "count": 10,
+   "name": "ambAnavaratnamAlikA1"
+  },
+  {
+   "key": "26",
+   "count": 10,
+   "name": "ambAnavaratnamAlikA2"
+  },
+  {
+   "key": "27",
+   "count": 9,
+   "name": "devInavaratnamAlikA"
+  },
+  {
+   "key": "28",
+   "count": 9,
+   "name": "devInavaratnamAlikAstotram"
+  },
+  {
+   "key": "29",
+   "count": 12,
+   "name": "naTeshanavaratnamAlikA"
+  },
+  {
+   "key": "30",
+   "count": 10,
+   "name": "navagrahakaraa"
+  },
+  {
+   "key": "31",
+   "count": 18,
+   "name": "navagraha"
+  },
+  {
+   "key": "32",
+   "count": 9,
+   "name": "navaratnamala"
+  },
+  {
+   "key": "33",
+   "count": 10,
+   "name": "navaratnamAlikA"
+  },
+  {
+   "key": "34",
+   "count": 9,
+   "name": "navaratnam"
+  },
+  {
+   "key": "35",
+   "count": 10,
+   "name": "patanjalinavakam"
+  },
+  {
+   "key": "36",
+   "count": 10,
+   "name": "padmAvatInavaratnamAlikAstutI"
+  },
+  {
+   "key": "37",
+   "count": 10,
+   "name": "rAmanavakastotram"
+  },
+  {
+   "key": "38",
+   "count": 9,
+   "name": "venkaTeshastotramshrIdharasvAmI"
+  },
+  {
+   "key": "39",
+   "count": 9,
+   "name": "shrIveMkaTeshvaranavaratnamAlikAstutiH"
+  },
+  {
+   "key": "40",
+   "count": 9,
+   "name": "shivanavaratnamAlAstavaH"
+  },
+  {
+   "key": "41",
+   "count": 11,
+   "name": "shyAmalAnavaratnamAlikAstavam"
+  },
+  {
+   "key": "42",
+   "count": 10,
+   "name": "sashaktishivanavakam"
+  },
+  {
+   "key": "43",
+   "count": 12,
+   "name": "sahyajanavaratnamAlikA"
+  },
+  {
+   "key": "44",
+   "count": 10,
+   "name": "sItAnavakastotram"
+  }
+ ]
+}

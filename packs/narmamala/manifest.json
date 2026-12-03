@@ -1,0 +1,31 @@
+{
+ "id": "narmamala",
+ "title": "Narmamālā",
+ "group": "Shastra",
+ "format": "dcs",
+ "title_dev": "नर्ममाला",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 406,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 148
+  },
+  {
+   "key": "2",
+   "count": 145
+  },
+  {
+   "key": "3",
+   "count": 113
+  }
+ ],
+ "complete": true
+}

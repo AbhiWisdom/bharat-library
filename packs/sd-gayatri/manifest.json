@@ -1,0 +1,153 @@
+{
+ "id": "sd-gayatri",
+ "title": "Gayatri stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 801,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 13,
+   "name": "gAyatrInirvANam"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "gAyatrIstutiH"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "gAyatrI_aShTakam"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "gAyatryaShTakam"
+  },
+  {
+   "key": "6",
+   "count": 25,
+   "name": "gAyatryaShTottarashatanAmastotram"
+  },
+  {
+   "key": "8",
+   "count": 12,
+   "name": "nRRisiMhagAyatrImantraHnyAsasahitam"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "gautamamunikRRitaMgAyatrIstotram"
+  },
+  {
+   "key": "10",
+   "count": 29,
+   "name": "aghanaashakagaayatrii"
+  },
+  {
+   "key": "13",
+   "count": 41,
+   "name": "gAyatrIkavacham3"
+  },
+  {
+   "key": "14",
+   "count": 10,
+   "name": "gAyatrItattvastotram"
+  },
+  {
+   "key": "15",
+   "count": 7,
+   "name": "maheshvarakRRitaMgAyatrIdevIstotram"
+  },
+  {
+   "key": "16",
+   "count": 25,
+   "name": "gAyatrInAmAShTAviMshatistotram"
+  },
+  {
+   "key": "17",
+   "count": 33,
+   "name": "gAyatrIpanchAngam"
+  },
+  {
+   "key": "18",
+   "count": 46,
+   "name": "gAyatrI_manjarI"
+  },
+  {
+   "key": "22",
+   "count": 15,
+   "name": "gAyatrIvandanA"
+  },
+  {
+   "key": "25",
+   "count": 7,
+   "name": "kAshyapakRRitaMgAyatrIsarasvatIstotram"
+  },
+  {
+   "key": "26",
+   "count": 160,
+   "name": "gAyatrisahasra"
+  },
+  {
+   "key": "28",
+   "count": 165,
+   "name": "stotram"
+  },
+  {
+   "key": "31",
+   "count": 28,
+   "name": "gAyatrIsuprabhAtaM"
+  },
+  {
+   "key": "32",
+   "count": 27,
+   "name": "gAyatrIstavarAjaH"
+  },
+  {
+   "key": "33",
+   "count": 12,
+   "name": "gaayatriistotra"
+  },
+  {
+   "key": "34",
+   "count": 30,
+   "name": "gAyatrIstotram2"
+  },
+  {
+   "key": "35",
+   "count": 28,
+   "name": "rudrakRRitaMgAyatrIstotram"
+  },
+  {
+   "key": "37",
+   "count": 25,
+   "name": "gAyatrI_hRRidayam"
+  },
+  {
+   "key": "38",
+   "count": 8,
+   "name": "gAyatrIhRidaya"
+  },
+  {
+   "key": "40",
+   "count": 13,
+   "name": "mahAgAyatrilIlAstuti"
+  },
+  {
+   "key": "42",
+   "count": 6,
+   "name": "gAyatrIsarasvatIkRRitaMshivastotram"
+  }
+ ]
+}

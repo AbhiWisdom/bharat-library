@@ -1,0 +1,43 @@
+{
+ "id": "sd-annapurna",
+ "title": "Annapurna stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 278,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 17,
+   "name": "2"
+  },
+  {
+   "key": "3",
+   "count": 185,
+   "name": "annapUrNAsahasranAmastotra"
+  },
+  {
+   "key": "5",
+   "count": 37,
+   "name": "annapUrNAstavaH"
+  },
+  {
+   "key": "6",
+   "count": 11,
+   "name": "annapUrNAstotramannadAkalpa"
+  },
+  {
+   "key": "7",
+   "count": 28,
+   "name": "purAtanapureshvaristava"
+  }
+ ]
+}

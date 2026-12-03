@@ -1,0 +1,63 @@
+{
+ "id": "sd-renuka",
+ "title": "Renuka stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 321,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 7,
+   "name": "reNukAaShTakaVishnudasMarathi"
+  },
+  {
+   "key": "4",
+   "count": 37,
+   "name": "reNukAhridayam"
+  },
+  {
+   "key": "9",
+   "count": 1,
+   "name": "reNukAsahasranAmAvaliH"
+  },
+  {
+   "key": "10",
+   "count": 204,
+   "name": "stotram"
+  },
+  {
+   "key": "12",
+   "count": 16,
+   "name": "reNukAstotram"
+  },
+  {
+   "key": "13",
+   "count": 1,
+   "name": "reNukAstotramAgamarahasye"
+  },
+  {
+   "key": "14",
+   "count": 45,
+   "name": "reNukAstotramvAyupurANa"
+  },
+  {
+   "key": "16",
+   "count": 1,
+   "name": "reNukAstotramvAsudevAnanda2"
+  },
+  {
+   "key": "18",
+   "count": 9,
+   "name": "reNukAstotramshrIdharasvAmi"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "sd-shatchakrashakti",
+ "title": "Shatchakrashakti",
+ "title_dev": "",
+ "group": "Yoga",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 399,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 60,
+   "name": "muktichintAmaNigAyatrIkavacham"
+  },
+  {
+   "key": "3",
+   "count": 26,
+   "name": "aShTasakhIyoginIkavacham"
+  },
+  {
+   "key": "4",
+   "count": 10,
+   "name": "udghATanakavachastotram"
+  },
+  {
+   "key": "5",
+   "count": 65,
+   "name": "kulakuNDalIkavacham"
+  },
+  {
+   "key": "6",
+   "count": 1,
+   "name": "sankShiptashrIyantrapUjA"
+  },
+  {
+   "key": "7",
+   "count": 210,
+   "name": "kuNDalinIsahasra"
+  },
+  {
+   "key": "8",
+   "count": 1,
+   "name": "mahAkulakuNDalinIsahasranAmastotra"
+  },
+  {
+   "key": "10",
+   "count": 1,
+   "name": "kuNDalinistavaH2"
+  },
+  {
+   "key": "11",
+   "count": 4,
+   "name": "kuNDalinIstotram"
+  },
+  {
+   "key": "12",
+   "count": 1,
+   "name": "kuNDalinIstotram2"
+  },
+  {
+   "key": "13",
+   "count": 1,
+   "name": "kumArIstavaH"
+  },
+  {
+   "key": "14",
+   "count": 10,
+   "name": "chAmuNDAstotram3"
+  },
+  {
+   "key": "15",
+   "count": 1,
+   "name": "ChedinyAHstavaH"
+  },
+  {
+   "key": "16",
+   "count": 8,
+   "name": "panchamakArastotram"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "yajnavalkyasmrti",
+ "title": "Yājñavalkyasmṛti",
+ "group": "Dharmashastra",
+ "format": "dcs",
+ "title_dev": "याज्ञवल्क्यस्मृति",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 1011,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 369
+  },
+  {
+   "key": "2",
+   "count": 307
+  },
+  {
+   "key": "3",
+   "count": 335
+  }
+ ],
+ "complete": true
+}

@@ -1,0 +1,183 @@
+{
+ "id": "sd-ayyappa",
+ "title": "Ayyappa stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 585,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 10,
+   "name": "kiraataashtakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "devAnAMstutyaShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "dharmashAstAstotram"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "dharmashAstuHaShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "bhUtanAthamAnasAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "bhUtanAthAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "mahAshAstAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "shabarigiri8"
+  },
+  {
+   "key": "9",
+   "count": 8,
+   "name": "shabarigiryaShTakam"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "shabarIshvarAShTakam"
+  },
+  {
+   "key": "11",
+   "count": 8,
+   "name": "shAstuHdhyAnAShTakam"
+  },
+  {
+   "key": "12",
+   "count": 8,
+   "name": "mantramAtRRikAShTakam"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "hariharaputraudArAShTakam"
+  },
+  {
+   "key": "14",
+   "count": 18,
+   "name": "hariharaatmajaashhtakam"
+  },
+  {
+   "key": "15",
+   "count": 14,
+   "name": "dharmashaastaa108stotra"
+  },
+  {
+   "key": "16",
+   "count": 16,
+   "name": "hariharaputra108stotra"
+  },
+  {
+   "key": "22",
+   "count": 4,
+   "name": "ayyapamudramAlAdhAraNamantram"
+  },
+  {
+   "key": "23",
+   "count": 1,
+   "name": "ayyapavratamAlAudyApanamantram"
+  },
+  {
+   "key": "24",
+   "count": 4,
+   "name": "ayyappasuprabhAtam"
+  },
+  {
+   "key": "25",
+   "count": 155,
+   "name": "dharmashAstAsahasranAmastotra"
+  },
+  {
+   "key": "27",
+   "count": 5,
+   "name": "dharmashastu"
+  },
+  {
+   "key": "29",
+   "count": 14,
+   "name": "bhUtanAthasuprabhAtam"
+  },
+  {
+   "key": "30",
+   "count": 18,
+   "name": "mahAshAstranugrahakavacham"
+  },
+  {
+   "key": "31",
+   "count": 10,
+   "name": "shaastaakeshaadipaadaantavarNanastotram"
+  },
+  {
+   "key": "33",
+   "count": 1,
+   "name": "shAstAsUktam"
+  },
+  {
+   "key": "34",
+   "count": 10,
+   "name": "shAstAdashakam2"
+  },
+  {
+   "key": "35",
+   "count": 10,
+   "name": "shaastaastutidashakam"
+  },
+  {
+   "key": "36",
+   "count": 4,
+   "name": "shAstRidhyAnashlokAni"
+  },
+  {
+   "key": "37",
+   "count": 6,
+   "name": "shaastaapancaaxarastotram"
+  },
+  {
+   "key": "38",
+   "count": 153,
+   "name": "shAstRRishavarNasahasranAmastotram"
+  },
+  {
+   "key": "40",
+   "count": 22,
+   "name": "shAstRRisuprabhAtam"
+  },
+  {
+   "key": "43",
+   "count": 10,
+   "name": "hariharaputrasahasranAmAbhiShekamantram"
+  },
+  {
+   "key": "44",
+   "count": 1,
+   "name": "hariharastutiH2"
+  }
+ ]
+}

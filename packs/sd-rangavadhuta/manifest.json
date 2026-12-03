@@ -1,0 +1,23 @@
+{
+ "id": "sd-rangavadhuta",
+ "title": "Rangavadhuta stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 40,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "4",
+   "count": 40,
+   "name": "mantragarbhamRRityunjayastotram"
+  }
+ ]
+}

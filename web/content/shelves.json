@@ -1,0 +1,384 @@
+{
+ "_note": "The Granth wing's structure: traditions -> shelves. A pack lands on the first shelf whose ids list it, else the first whose groups hold its manifest group. Empty shelves show their planned texts as 'coming'. Add a shelf here before filling it.",
+ "traditions": [
+  {
+   "id": "vaidika",
+   "title": "Veda & Sanatana",
+   "native": "वैदिक",
+   "blurb": "The Vedas and the texts that grew from them — Upanishads, epics, Puranas.",
+   "shelves": [
+    {
+     "id": "veda",
+     "title": "Veda",
+     "groups": [
+      "Veda"
+     ],
+     "planned": [
+      "Shukla Yajurveda",
+      "Atharvaveda (Shaunaka)"
+     ]
+    },
+    {
+     "id": "brahmana",
+     "title": "Brahmana & Aranyaka",
+     "groups": [
+      "Brahmana & Aranyaka"
+     ],
+     "planned": [
+      "Shatapatha Brahmana",
+      "Aitareya Brahmana",
+      "Taittiriya Brahmana",
+      "Taittiriya Aranyaka"
+     ]
+    },
+    {
+     "id": "upanishad",
+     "title": "Upanishad",
+     "groups": [
+      "Upanishad"
+     ],
+     "planned": [
+      "The principal Upanishads"
+     ]
+    },
+    {
+     "id": "itihasa",
+     "title": "Itihasa",
+     "groups": [
+      "Itihasa"
+     ],
+     "planned": [
+      "Valmiki Ramayana"
+     ]
+    },
+    {
+     "id": "purana",
+     "title": "Purana",
+     "groups": [
+      "Purana"
+     ],
+     "planned": [
+      "Bhagavata Purana",
+      "Vishnu Purana",
+      "Shiva Purana",
+      "Markandeya Purana"
+     ]
+    },
+    {
+     "id": "kalpa",
+     "title": "Kalpa Sutra & Dharma",
+     "groups": [
+      "Kalpa Sutra",
+      "Dharmashastra"
+     ],
+     "planned": [
+      "Manusmriti",
+      "Grihya Sutras"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "darshana",
+   "title": "Darshana & Vedanta",
+   "native": "दर्शन",
+   "blurb": "The six schools and Vedanta — Shankara, Ramanuja, Madhva and their works.",
+   "shelves": [
+    {
+     "id": "vedanta",
+     "title": "Vedanta",
+     "groups": [
+      "Vedanta"
+     ],
+     "planned": [
+      "Brahma Sutra Bhashya"
+     ]
+    },
+    {
+     "id": "darshana",
+     "title": "Darshana",
+     "groups": [
+      "Darshana"
+     ],
+     "planned": [
+      "Vaisheshika Sutra",
+      "Mimamsa Sutra"
+     ]
+    },
+    {
+     "id": "yoga",
+     "title": "Yoga",
+     "groups": [
+      "Yoga"
+     ],
+     "planned": [
+      "Hatha Yoga Pradipika"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bhakti",
+   "title": "Bhakti, Shaiva & Tantra",
+   "native": "भक्ति",
+   "blurb": "Stotras, hymns and the Shaiva and Shakta traditions.",
+   "shelves": [
+    {
+     "id": "stotra",
+     "title": "Bhakti & Stotra",
+     "groups": [
+      "Bhakti & Stotra"
+     ],
+     "planned": []
+    },
+    {
+     "id": "shaiva",
+     "title": "Shaiva",
+     "groups": [
+      "Shaiva"
+     ],
+     "planned": [
+      "Shiva Sutras"
+     ]
+    },
+    {
+     "id": "tantra",
+     "title": "Tantra & Agama",
+     "groups": [
+      "Tantra & Agama"
+     ],
+     "planned": []
+    }
+   ]
+  },
+  {
+   "id": "sant",
+   "title": "Sant & Bhakti poetry",
+   "native": "संत वाणी",
+   "blurb": "The saint-poets in Hindi, Awadhi and Braj — sung across India for centuries.",
+   "shelves": [
+    {
+     "id": "ramcharitmanas",
+     "title": "Tulsidas",
+     "groups": [
+      "Tulsidas"
+     ],
+     "planned": [
+      "Ramcharitmanas",
+      "Vinaya Patrika",
+      "Hanuman Chalisa"
+     ]
+    },
+    {
+     "id": "kabir",
+     "title": "Kabir & Nirgun Sants",
+     "groups": [
+      "Sant Vani"
+     ],
+     "planned": [
+      "Kabir Granthavali",
+      "Raidas ki Vani"
+     ]
+    },
+    {
+     "id": "krishna-bhakti",
+     "title": "Krishna Bhakti",
+     "groups": [
+      "Krishna Bhakti"
+     ],
+     "planned": [
+      "Sursagar",
+      "Mira ke Pad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sikh",
+   "title": "Sikh",
+   "native": "ਗੁਰਬਾਣੀ",
+   "blurb": "Gurbani in Gurmukhi, with transliteration and meaning.",
+   "shelves": [
+    {
+     "id": "gurbani",
+     "title": "Gurbani",
+     "groups": [
+      "Gurbani"
+     ],
+     "planned": [
+      "Sri Guru Granth Sahib",
+      "Japji Sahib",
+      "Sukhmani Sahib"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bauddha",
+   "title": "Bauddha",
+   "native": "बौद्ध",
+   "blurb": "The Pali Canon and the Sanskrit works of the Buddhist masters.",
+   "shelves": [
+    {
+     "id": "pali",
+     "title": "Pali Canon",
+     "ids": [
+      "udana",
+      "digha-nikaya",
+      "anguttara-nikaya",
+      "majjhima-nikaya",
+      "khuddakapatha",
+      "samyutta-nikaya",
+      "dhammapada",
+      "sutta-nipata",
+      "itivuttaka",
+      "theragatha",
+      "therigatha"
+     ],
+     "planned": [
+      "Vinaya Pitaka",
+      "Jataka"
+     ],
+     "groups": [
+      "Pali Canon"
+     ]
+    },
+    {
+     "id": "mahayana",
+     "title": "Buddhist Sanskrit",
+     "groups": [
+      "Bauddha & Jaina",
+      "Bauddha"
+     ],
+     "planned": [
+      "Mulamadhyamakakarika",
+      "Lalitavistara"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jaina",
+   "title": "Jaina",
+   "native": "जैन",
+   "blurb": "The Agamas and the works of the Jaina acharyas.",
+   "shelves": [
+    {
+     "id": "agama",
+     "title": "Agama",
+     "groups": [
+      "Jaina Agama"
+     ],
+     "planned": [
+      "Acharanga Sutra",
+      "Uttaradhyayana Sutra",
+      "Kalpa Sutra"
+     ]
+    },
+    {
+     "id": "jaina-shastra",
+     "title": "Acharyas",
+     "groups": [
+      "Jaina"
+     ],
+     "planned": [
+      "Tattvartha Sutra",
+      "Samayasara"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tamil",
+   "title": "Tamil",
+   "native": "தமிழ்",
+   "blurb": "Classical Tamil — ethics, Sangam poetry and the hymns of the Alvars and Nayanars.",
+   "shelves": [
+    {
+     "id": "kural",
+     "title": "Thirukkural & ethics",
+     "groups": [
+      "Tamil Ethics"
+     ],
+     "planned": [
+      "Thirukkural",
+      "Naladiyar"
+     ]
+    },
+    {
+     "id": "sangam",
+     "title": "Sangam",
+     "groups": [
+      "Sangam"
+     ],
+     "planned": [
+      "Purananuru",
+      "Kuruntokai"
+     ]
+    },
+    {
+     "id": "tamil-bhakti",
+     "title": "Tamil Bhakti",
+     "groups": [
+      "Tamil Bhakti"
+     ],
+     "planned": [
+      "Tiruvasagam",
+      "Divya Prabandham"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shastra",
+   "title": "Shastra & Kavya",
+   "native": "शास्त्र",
+   "blurb": "Statecraft, medicine, grammar and the great poems and stories.",
+   "shelves": [
+    {
+     "id": "shastra",
+     "title": "Shastra",
+     "groups": [
+      "Shastra"
+     ],
+     "planned": [
+      "Natyashastra",
+      "Chanakya Niti"
+     ]
+    },
+    {
+     "id": "ayurveda",
+     "title": "Ayurveda & Rasashastra",
+     "groups": [
+      "Ayurveda & Rasashastra"
+     ],
+     "planned": [
+      "Charaka Samhita",
+      "Sushruta Samhita"
+     ]
+    },
+    {
+     "id": "vyakarana",
+     "title": "Vyakarana & Jyotisha",
+     "groups": [
+      "Vyakarana & Jyotisha"
+     ],
+     "planned": [
+      "Ashtadhyayi"
+     ]
+    },
+    {
+     "id": "kavya",
+     "title": "Kavya & Katha",
+     "groups": [
+      "Kavya & Katha"
+     ],
+     "planned": [
+      "Raghuvamsha",
+      "Panchatantra"
+     ]
+    }
+   ]
+  }
+ ]
+}

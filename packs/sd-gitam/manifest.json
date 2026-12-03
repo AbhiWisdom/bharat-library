@@ -1,0 +1,63 @@
+{
+ "id": "sd-gitam",
+ "title": "Gitam stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 467,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 211,
+   "name": "Notes"
+  },
+  {
+   "key": "2",
+   "count": 1,
+   "name": "gItashankaram"
+  },
+  {
+   "key": "4",
+   "count": 194,
+   "name": "rAmagItagovindam"
+  },
+  {
+   "key": "5",
+   "count": 14,
+   "name": "gaNeshagItam"
+  },
+  {
+   "key": "7",
+   "count": 5,
+   "name": "vighneshvaragItam"
+  },
+  {
+   "key": "8",
+   "count": 10,
+   "name": "pitRigItam"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "ullApanagItam"
+  },
+  {
+   "key": "11",
+   "count": 5,
+   "name": "shAradAgItam3"
+  },
+  {
+   "key": "12",
+   "count": 18,
+   "name": "sitaramagiitam"
+  }
+ ]
+}

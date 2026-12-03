@@ -1,0 +1,139 @@
+{
+ "id": "vasisthadharmasutra",
+ "title": "Vasiṣṭhadharmasūtra",
+ "group": "Dharmashastra",
+ "format": "dcs",
+ "title_dev": "वसिष्ठधर्मसूत्र",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 1052,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 46
+  },
+  {
+   "key": "2",
+   "count": 51
+  },
+  {
+   "key": "3",
+   "count": 71
+  },
+  {
+   "key": "4",
+   "count": 39
+  },
+  {
+   "key": "5",
+   "count": 11
+  },
+  {
+   "key": "6",
+   "count": 45
+  },
+  {
+   "key": "7",
+   "count": 17
+  },
+  {
+   "key": "8",
+   "count": 18
+  },
+  {
+   "key": "9",
+   "count": 12
+  },
+  {
+   "key": "10",
+   "count": 31
+  },
+  {
+   "key": "11",
+   "count": 79
+  },
+  {
+   "key": "12",
+   "count": 47
+  },
+  {
+   "key": "13",
+   "count": 61
+  },
+  {
+   "key": "14",
+   "count": 47
+  },
+  {
+   "key": "15",
+   "count": 21
+  },
+  {
+   "key": "16",
+   "count": 38
+  },
+  {
+   "key": "17",
+   "count": 87
+  },
+  {
+   "key": "18",
+   "count": 18
+  },
+  {
+   "key": "19",
+   "count": 48
+  },
+  {
+   "key": "20",
+   "count": 48
+  },
+  {
+   "key": "21",
+   "count": 34
+  },
+  {
+   "key": "22",
+   "count": 16
+  },
+  {
+   "key": "23",
+   "count": 50
+  },
+  {
+   "key": "24",
+   "count": 7
+  },
+  {
+   "key": "25",
+   "count": 13
+  },
+  {
+   "key": "26",
+   "count": 19
+  },
+  {
+   "key": "27",
+   "count": 22
+  },
+  {
+   "key": "28",
+   "count": 23
+  },
+  {
+   "key": "29",
+   "count": 22
+  },
+  {
+   "key": "30",
+   "count": 11
+  }
+ ],
+ "complete": true
+}

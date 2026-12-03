@@ -1,0 +1,183 @@
+{
+ "id": "sd-pradiptakumarananda",
+ "title": "Pradiptakumarananda stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 244,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "mUlam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "analysis"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "tulasIpriyAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "nirAshrayAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "nirAshrayAShTakam2"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "nIrAjanAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "purIshvarAShTakam"
+  },
+  {
+   "key": "9",
+   "count": 8,
+   "name": "puruShottamAShTakam"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "bhajavedamatam"
+  },
+  {
+   "key": "11",
+   "count": 8,
+   "name": "saMkaTamochanashrIrAmAShTakam"
+  },
+  {
+   "key": "12",
+   "count": 8,
+   "name": "lakShmIdharAShTakam"
+  },
+  {
+   "key": "13",
+   "count": 8,
+   "name": "vasudevasutAShTakam"
+  },
+  {
+   "key": "15",
+   "count": 8,
+   "name": "shrIkRRiShNabhajanAShTakam"
+  },
+  {
+   "key": "16",
+   "count": 8,
+   "name": "sadAshivAShTakam"
+  },
+  {
+   "key": "17",
+   "count": 7,
+   "name": "surabhAratyAShTakam"
+  },
+  {
+   "key": "18",
+   "count": 8,
+   "name": "hanumadaShTakam3"
+  },
+  {
+   "key": "19",
+   "count": 9,
+   "name": "dashAvatArastotram8"
+  },
+  {
+   "key": "20",
+   "count": 7,
+   "name": "pibarekRRiShNarasam"
+  },
+  {
+   "key": "23",
+   "count": 6,
+   "name": "bhajanaMhIram"
+  },
+  {
+   "key": "24",
+   "count": 4,
+   "name": "jagannAthagItAmRRitamadhyanam"
+  },
+  {
+   "key": "28",
+   "count": 7,
+   "name": "tAladhvajarathaH"
+  },
+  {
+   "key": "29",
+   "count": 5,
+   "name": "devadalanarathaH"
+  },
+  {
+   "key": "30",
+   "count": 7,
+   "name": "nandighoSharathaH"
+  },
+  {
+   "key": "34",
+   "count": 6,
+   "name": "haribhajanam"
+  },
+  {
+   "key": "35",
+   "count": 4,
+   "name": "shivapanchakam"
+  },
+  {
+   "key": "43",
+   "count": 1,
+   "name": "jyotirvidyAvivekaH"
+  },
+  {
+   "key": "56",
+   "count": 1,
+   "name": "brahmavidyA"
+  },
+  {
+   "key": "61",
+   "count": 1,
+   "name": "yajnopavItasamIkShaNam"
+  },
+  {
+   "key": "67",
+   "count": 5,
+   "name": "vandebhAratavarSham2"
+  },
+  {
+   "key": "69",
+   "count": 34,
+   "name": "viShNutoShiNI"
+  },
+  {
+   "key": "73",
+   "count": 6,
+   "name": "shivabhajanam"
+  },
+  {
+   "key": "76",
+   "count": 5,
+   "name": "shrIrAmagAthAmRRitam"
+  },
+  {
+   "key": "77",
+   "count": 7,
+   "name": "saptatANDavastotram"
+  }
+ ]
+}

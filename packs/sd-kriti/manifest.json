@@ -1,0 +1,48 @@
+{
+ "id": "sd-kriti",
+ "title": "Kriti stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 632,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 211,
+   "name": "gItagAngeyamsaTIka"
+  },
+  {
+   "key": "4",
+   "count": 196,
+   "name": "gurustavanIrAjanashatakam"
+  },
+  {
+   "key": "6",
+   "count": 13,
+   "name": "tyAgarAjakRRitayaH"
+  },
+  {
+   "key": "9",
+   "count": 102,
+   "name": "kanyAkumArivarNAdyAkSharagItAnjaliH"
+  },
+  {
+   "key": "13",
+   "count": 38,
+   "name": "navarAtrikIrtanAnimahArAjasvAtitirunAL"
+  },
+  {
+   "key": "15",
+   "count": 72,
+   "name": "meLarAgamAlikAmahAvaidyanAthaIyer"
+  }
+ ]
+}

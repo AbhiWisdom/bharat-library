@@ -1,0 +1,63 @@
+{
+ "id": "sd-mahimna",
+ "title": "Mahimna stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 371,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 34,
+   "name": "vishhnumahimna"
+  },
+  {
+   "key": "2",
+   "count": 13,
+   "name": "shaktitripurAmahimnastotra"
+  },
+  {
+   "key": "3",
+   "count": 34,
+   "name": "devImahimnastotram"
+  },
+  {
+   "key": "5",
+   "count": 16,
+   "name": "bilvavRRikShamahimnavarNanam"
+  },
+  {
+   "key": "6",
+   "count": 93,
+   "name": "rAmamahimnaHstotram"
+  },
+  {
+   "key": "7",
+   "count": 15,
+   "name": "rAmalaghumahimnastotram"
+  },
+  {
+   "key": "8",
+   "count": 123,
+   "name": "viShNumahimnastotram2"
+  },
+  {
+   "key": "9",
+   "count": 4,
+   "name": "shAradAmahimnastava"
+  },
+  {
+   "key": "10",
+   "count": 39,
+   "name": "shukavirachitaMshivamahimnastotraM"
+  }
+ ]
+}

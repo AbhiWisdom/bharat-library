@@ -1,0 +1,643 @@
+{
+ "id": "sd-gurudeva",
+ "title": "Gurudeva stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1910,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "anantAryAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "abhinavavidyAtIrthAkSharamAlAstotram"
+  },
+  {
+   "key": "3",
+   "count": 20,
+   "name": "AnandAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "karapAtrAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 10,
+   "name": "kRRiShNAryAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "gadAdharAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "gururAjopahAraH"
+  },
+  {
+   "key": "8",
+   "count": 10,
+   "name": "guruvargavandanA"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "gurvaShTakam"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "guru8mean"
+  },
+  {
+   "key": "11",
+   "count": 8,
+   "name": "chandreshekharendra8"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "TIkAkRRitpAdAShTakam"
+  },
+  {
+   "key": "14",
+   "count": 8,
+   "name": "deshikAShTakam2"
+  },
+  {
+   "key": "15",
+   "count": 16,
+   "name": "dhanyAShTakam2"
+  },
+  {
+   "key": "16",
+   "count": 8,
+   "name": "nigamanashlokAH"
+  },
+  {
+   "key": "17",
+   "count": 9,
+   "name": "nityAnandAShTakam"
+  },
+  {
+   "key": "18",
+   "count": 8,
+   "name": "nityAnandAShTakam2"
+  },
+  {
+   "key": "19",
+   "count": 9,
+   "name": "nimbArkamahimAShTakam"
+  },
+  {
+   "key": "20",
+   "count": 8,
+   "name": "nyAyasudhAstotram"
+  },
+  {
+   "key": "21",
+   "count": 9,
+   "name": "pAdukAShTakam2"
+  },
+  {
+   "key": "22",
+   "count": 8,
+   "name": "puNyodayaprashastI"
+  },
+  {
+   "key": "23",
+   "count": 12,
+   "name": "madhvAShTakam"
+  },
+  {
+   "key": "24",
+   "count": 9,
+   "name": "rAghavendragurukaruNAsampAdanastotram"
+  },
+  {
+   "key": "25",
+   "count": 9,
+   "name": "rAghavendrahRRidrogaharaNastotram"
+  },
+  {
+   "key": "26",
+   "count": 8,
+   "name": "vidyAraNyAShTakam"
+  },
+  {
+   "key": "28",
+   "count": 9,
+   "name": "sheShadAsAryAShTakam"
+  },
+  {
+   "key": "29",
+   "count": 9,
+   "name": "shrIguNDAShTakam"
+  },
+  {
+   "key": "30",
+   "count": 8,
+   "name": "shrIpAdarAjAShTakam1"
+  },
+  {
+   "key": "31",
+   "count": 8,
+   "name": "shrIpAdarAjAShTakam2"
+  },
+  {
+   "key": "32",
+   "count": 8,
+   "name": "ShaDgosvAmyaShTakam"
+  },
+  {
+   "key": "33",
+   "count": 9,
+   "name": "satyavijayatIrthastutiH"
+  },
+  {
+   "key": "34",
+   "count": 9,
+   "name": "sUrIndratIrthastutyaShTakam"
+  },
+  {
+   "key": "36",
+   "count": 6,
+   "name": "aNurAghavendrastotram"
+  },
+  {
+   "key": "37",
+   "count": 13,
+   "name": "uttaradinacharyA"
+  },
+  {
+   "key": "38",
+   "count": 4,
+   "name": "RRiShistutiH"
+  },
+  {
+   "key": "39",
+   "count": 18,
+   "name": "guruchandrakalAstutiH"
+  },
+  {
+   "key": "40",
+   "count": 8,
+   "name": "gurutattvavivechanam"
+  },
+  {
+   "key": "42",
+   "count": 6,
+   "name": "guruparamparAstotram"
+  },
+  {
+   "key": "43",
+   "count": 21,
+   "name": "gurupAdukApuShpamAlA"
+  },
+  {
+   "key": "44",
+   "count": 12,
+   "name": "gurupAdukAstotram"
+  },
+  {
+   "key": "45",
+   "count": 9,
+   "name": "guruprArthanA"
+  },
+  {
+   "key": "46",
+   "count": 12,
+   "name": "gurubhajanastotram"
+  },
+  {
+   "key": "47",
+   "count": 1,
+   "name": "gurumahimAgurukRRitya"
+  },
+  {
+   "key": "48",
+   "count": 1,
+   "name": "gurumahimAsvamahimA"
+  },
+  {
+   "key": "49",
+   "count": 72,
+   "name": "gururAjasaptatiH"
+  },
+  {
+   "key": "50",
+   "count": 18,
+   "name": "guruvandanam1"
+  },
+  {
+   "key": "51",
+   "count": 5,
+   "name": "guruvandanam2"
+  },
+  {
+   "key": "53",
+   "count": 10,
+   "name": "gurustutiH2"
+  },
+  {
+   "key": "54",
+   "count": 12,
+   "name": "gurustutiH3"
+  },
+  {
+   "key": "55",
+   "count": 8,
+   "name": "gurustutiHrAmeshvarAchArya"
+  },
+  {
+   "key": "56",
+   "count": 14,
+   "name": "guru_1"
+  },
+  {
+   "key": "57",
+   "count": 29,
+   "name": "gurustotram2"
+  },
+  {
+   "key": "58",
+   "count": 12,
+   "name": "gurustotrambRihatpAkamhaMsa"
+  },
+  {
+   "key": "59",
+   "count": 8,
+   "name": "gurustotramkubjikAtantra"
+  },
+  {
+   "key": "60",
+   "count": 12,
+   "name": "gurustotraparameshvaratantra"
+  },
+  {
+   "key": "61",
+   "count": 11,
+   "name": "shANDilyakRRitaMgurustotram"
+  },
+  {
+   "key": "62",
+   "count": 17,
+   "name": "shachikRRitaMgurustotram"
+  },
+  {
+   "key": "63",
+   "count": 8,
+   "name": "gopAlagurugosvAmIprabhorAShTakam"
+  },
+  {
+   "key": "64",
+   "count": 27,
+   "name": "chandrashekharanakShatramAlA"
+  },
+  {
+   "key": "65",
+   "count": 10,
+   "name": "chandrashekharendrasarasvatistuti"
+  },
+  {
+   "key": "66",
+   "count": 53,
+   "name": "chArucharyA"
+  },
+  {
+   "key": "67",
+   "count": 74,
+   "name": "jagadguruparamparAstavaH"
+  },
+  {
+   "key": "68",
+   "count": 16,
+   "name": "jayatIrthastutiH"
+  },
+  {
+   "key": "69",
+   "count": 18,
+   "name": "jayendrasarasvatIshlokamAlikA"
+  },
+  {
+   "key": "70",
+   "count": 7,
+   "name": "tamantimaMguruMbhaje"
+  },
+  {
+   "key": "71",
+   "count": 8,
+   "name": "durlabhopaniShadstotram"
+  },
+  {
+   "key": "72",
+   "count": 11,
+   "name": "navanAthastotram"
+  },
+  {
+   "key": "73",
+   "count": 11,
+   "name": "navapadyasuratnamAlA"
+  },
+  {
+   "key": "74",
+   "count": 1,
+   "name": "nAradastutiH"
+  },
+  {
+   "key": "75",
+   "count": 30,
+   "name": "nAradastotramskanda"
+  },
+  {
+   "key": "76",
+   "count": 9,
+   "name": "nAradastotram2"
+  },
+  {
+   "key": "77",
+   "count": 13,
+   "name": "parijnAnAshramatrayodashI"
+  },
+  {
+   "key": "78",
+   "count": 19,
+   "name": "pUntAnamstotram"
+  },
+  {
+   "key": "79",
+   "count": 32,
+   "name": "pUrvadinacharyA"
+  },
+  {
+   "key": "80",
+   "count": 8,
+   "name": "pravachanapUrvastutiH"
+  },
+  {
+   "key": "81",
+   "count": 4,
+   "name": "bhAShyakArastutishlokAH"
+  },
+  {
+   "key": "82",
+   "count": 19,
+   "name": "bhUtarAjastotram"
+  },
+  {
+   "key": "84",
+   "count": 10,
+   "name": "yatirAjavijayashlokAH"
+  },
+  {
+   "key": "85",
+   "count": 27,
+   "name": "yatirAjastotram2"
+  },
+  {
+   "key": "86",
+   "count": 22,
+   "name": "raghunandanatIrthastutiH"
+  },
+  {
+   "key": "87",
+   "count": 22,
+   "name": "raghUttamagurustotram"
+  },
+  {
+   "key": "88",
+   "count": 9,
+   "name": "rAghavendraApatpariharaNastotram"
+  },
+  {
+   "key": "89",
+   "count": 10,
+   "name": "rAghavendraRRiNamochanastotram"
+  },
+  {
+   "key": "90",
+   "count": 8,
+   "name": "rAghavendrakarAvalambanastotram"
+  },
+  {
+   "key": "91",
+   "count": 34,
+   "name": "rAghavendragurustotram"
+  },
+  {
+   "key": "93",
+   "count": 9,
+   "name": "rAghavendradAridryamochanastotram"
+  },
+  {
+   "key": "94",
+   "count": 9,
+   "name": "rAghavendraduHkhaharaNastotram"
+  },
+  {
+   "key": "95",
+   "count": 9,
+   "name": "rAghavendrapratikUlasvAnukUlIkaraNastotram"
+  },
+  {
+   "key": "96",
+   "count": 9,
+   "name": "rAghavendrasaMsAroddharaNastotram"
+  },
+  {
+   "key": "97",
+   "count": 9,
+   "name": "rAghavendrasantoShapradastotram"
+  },
+  {
+   "key": "98",
+   "count": 31,
+   "name": "rAghavendra_stotra"
+  },
+  {
+   "key": "99",
+   "count": 9,
+   "name": "rAghavendraabhayapradAnam"
+  },
+  {
+   "key": "100",
+   "count": 9,
+   "name": "rAmAnujavarNanAshlokAH"
+  },
+  {
+   "key": "101",
+   "count": 24,
+   "name": "rAmAnujavaibhavastotram"
+  },
+  {
+   "key": "102",
+   "count": 1,
+   "name": "rAmAnujavaibhavahetushlokaH"
+  },
+  {
+   "key": "103",
+   "count": 4,
+   "name": "rAmAnujastutipadyAni"
+  },
+  {
+   "key": "104",
+   "count": 5,
+   "name": "rAmAnujastutishlokAH"
+  },
+  {
+   "key": "105",
+   "count": 8,
+   "name": "rAmAnujastotram"
+  },
+  {
+   "key": "106",
+   "count": 10,
+   "name": "vAdirAjastutiH"
+  },
+  {
+   "key": "107",
+   "count": 4,
+   "name": "vAlmIkiprashaMsA"
+  },
+  {
+   "key": "108",
+   "count": 15,
+   "name": "vivekAnandastotram"
+  },
+  {
+   "key": "109",
+   "count": 32,
+   "name": "venkaTanAthagurustotram"
+  },
+  {
+   "key": "110",
+   "count": 44,
+   "name": "vedavyAsakarAvalambanastotram"
+  },
+  {
+   "key": "111",
+   "count": 5,
+   "name": "vedavyAsalaghustotrANi"
+  },
+  {
+   "key": "113",
+   "count": 30,
+   "name": "vedavyAsastotram3"
+  },
+  {
+   "key": "114",
+   "count": 20,
+   "name": "vedavyAsastotram4dAridryahara"
+  },
+  {
+   "key": "115",
+   "count": 12,
+   "name": "vedavyAsastotram5"
+  },
+  {
+   "key": "116",
+   "count": 27,
+   "name": "vyAsanAmAvalIstotram"
+  },
+  {
+   "key": "117",
+   "count": 8,
+   "name": "vyAsarAjagurusArvabhaumacharitram"
+  },
+  {
+   "key": "118",
+   "count": 21,
+   "name": "vyAsarAjanavaratnapadyamAlA"
+  },
+  {
+   "key": "119",
+   "count": 24,
+   "name": "vyAsarAjastotram"
+  },
+  {
+   "key": "120",
+   "count": 4,
+   "name": "vyAsastutiH"
+  },
+  {
+   "key": "121",
+   "count": 6,
+   "name": "shankarabhagavatpAdastutiH"
+  },
+  {
+   "key": "123",
+   "count": 18,
+   "name": "sheShachandrikAchAryastotram"
+  },
+  {
+   "key": "124",
+   "count": 7,
+   "name": "shrIpAdarAjastotram"
+  },
+  {
+   "key": "125",
+   "count": 8,
+   "name": "shrIlaprabhupAdadevAShTakam"
+  },
+  {
+   "key": "127",
+   "count": 8,
+   "name": "sachchidAnandashivAbhinavanRRisiMhabhAratyaShTakam"
+  },
+  {
+   "key": "128",
+   "count": 6,
+   "name": "satyabodhastotram"
+  },
+  {
+   "key": "129",
+   "count": 9,
+   "name": "siddhamangalastotram"
+  },
+  {
+   "key": "130",
+   "count": 29,
+   "name": "sundararAjastotram"
+  },
+  {
+   "key": "131",
+   "count": 15,
+   "name": "jnAneshvarastotramAThavale"
+  },
+  {
+   "key": "132",
+   "count": 16,
+   "name": "granthamAlikAstotram"
+  },
+  {
+   "key": "133",
+   "count": 10,
+   "name": "shivagurustotram"
+  },
+  {
+   "key": "134",
+   "count": 16,
+   "name": "gurukRRitaMshivastotram"
+  },
+  {
+   "key": "135",
+   "count": 214,
+   "name": "shrIbhaktamAla"
+  }
+ ]
+}

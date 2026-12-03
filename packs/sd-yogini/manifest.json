@@ -1,0 +1,118 @@
+{
+ "id": "sd-yogini",
+ "title": "Yogini",
+ "title_dev": "",
+ "group": "Yoga",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 932,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 41,
+   "name": "DAkinIstotrarudrayAmalatantra"
+  },
+  {
+   "key": "3",
+   "count": 11,
+   "name": "chatuHShaShTiyoginIstotram"
+  },
+  {
+   "key": "4",
+   "count": 1,
+   "name": "kAkinIkavacham"
+  },
+  {
+   "key": "5",
+   "count": 20,
+   "name": "yoginInAyikAkavacham"
+  },
+  {
+   "key": "6",
+   "count": 1,
+   "name": "sadAshivashAkinIkavacham"
+  },
+  {
+   "key": "7",
+   "count": 1,
+   "name": "hAkinIshaktikavacham"
+  },
+  {
+   "key": "9",
+   "count": 179,
+   "name": "rAkiNIkeshavasahasra"
+  },
+  {
+   "key": "10",
+   "count": 212,
+   "name": "lAkinIsahasra"
+  },
+  {
+   "key": "11",
+   "count": 158,
+   "name": "shAkinIsadAshivasahasra"
+  },
+  {
+   "key": "12",
+   "count": 217,
+   "name": "hAkinIsahasra"
+  },
+  {
+   "key": "13",
+   "count": 1,
+   "name": "kAkinIstotram"
+  },
+  {
+   "key": "14",
+   "count": 1,
+   "name": "tritattvalAkinIstavanam"
+  },
+  {
+   "key": "15",
+   "count": 21,
+   "name": "yoginInAyikAstotram"
+  },
+  {
+   "key": "16",
+   "count": 1,
+   "name": "yoginIstotrasAram"
+  },
+  {
+   "key": "17",
+   "count": 1,
+   "name": "rAkiNIrAdhikAstavam"
+  },
+  {
+   "key": "18",
+   "count": 62,
+   "name": "rudrANIstotram"
+  },
+  {
+   "key": "19",
+   "count": 1,
+   "name": "lAkinIdevIstotram"
+  },
+  {
+   "key": "20",
+   "count": 1,
+   "name": "shAkinIsadAshivArchanam"
+  },
+  {
+   "key": "21",
+   "count": 1,
+   "name": "shAkinIstotram"
+  },
+  {
+   "key": "22",
+   "count": 1,
+   "name": "hAkinIparanAthastotram"
+  }
+ ]
+}

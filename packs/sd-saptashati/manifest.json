@@ -1,0 +1,43 @@
+{
+ "id": "sd-saptashati",
+ "title": "Saptashati stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1481,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 16,
+   "name": "laghusaptashatIstotram"
+  },
+  {
+   "key": "2",
+   "count": 48,
+   "name": "saptashatIdhyAnAtmakastotram"
+  },
+  {
+   "key": "5",
+   "count": 18,
+   "name": "saptashatIsArabhUtadurgAstotram"
+  },
+  {
+   "key": "8",
+   "count": 700,
+   "name": "indrANIsaptashatI"
+  },
+  {
+   "key": "9",
+   "count": 699,
+   "name": "skandasaptashatiH"
+  }
+ ]
+}

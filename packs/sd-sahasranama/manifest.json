@@ -1,0 +1,433 @@
+{
+ "id": "sd-sahasranama",
+ "title": "Sahasranamas",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 14114,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 152,
+   "name": "parashurAmasahasranAmastotra"
+  },
+  {
+   "key": "4",
+   "count": 191,
+   "name": "gangAsahasranAmastotrambrihaddharma"
+  },
+  {
+   "key": "5",
+   "count": 453,
+   "name": "kaaliisahasra"
+  },
+  {
+   "key": "7",
+   "count": 199,
+   "name": "kaalikaasahasra"
+  },
+  {
+   "key": "8",
+   "count": 173,
+   "name": "kAlIsahasranAmastotrambRRihannIla"
+  },
+  {
+   "key": "9",
+   "count": 206,
+   "name": "guhyakAlIsahasranAmastotram"
+  },
+  {
+   "key": "10",
+   "count": 196,
+   "name": "stotram"
+  },
+  {
+   "key": "12",
+   "count": 1,
+   "name": "tArAsahasranAmastotrambRRihannIla"
+  },
+  {
+   "key": "13",
+   "count": 225,
+   "name": "Stotra"
+  },
+  {
+   "key": "14",
+   "count": 4,
+   "name": "tripurabhairavIsahasranAmastotra"
+  },
+  {
+   "key": "16",
+   "count": 174,
+   "name": "dhUmAvatIsahasranAmastotra"
+  },
+  {
+   "key": "17",
+   "count": 187,
+   "name": "pItAmbarIsahasranAmastotra"
+  },
+  {
+   "key": "21",
+   "count": 324,
+   "name": "brahmalekhinIsahasranAmastotram"
+  },
+  {
+   "key": "22",
+   "count": 262,
+   "name": "bhadrakAlIsahasranAmastotram"
+  },
+  {
+   "key": "23",
+   "count": 202,
+   "name": "stotram"
+  },
+  {
+   "key": "24",
+   "count": 112,
+   "name": "bhuvaneshvarIsahasranAmastotra"
+  },
+  {
+   "key": "27",
+   "count": 201,
+   "name": "yoganAyikAsahasranAmastotram"
+  },
+  {
+   "key": "28",
+   "count": 189,
+   "name": "ShoDashIsahasranAmastotra"
+  },
+  {
+   "key": "29",
+   "count": 244,
+   "name": "nRisiMhasahasranAmastotra"
+  },
+  {
+   "key": "32",
+   "count": 42,
+   "name": "svAmIsamarthasahasranAmastotramarAThI"
+  },
+  {
+   "key": "33",
+   "count": 112,
+   "name": "agnisahasranAmastotram"
+  },
+  {
+   "key": "34",
+   "count": 124,
+   "name": "stotram"
+  },
+  {
+   "key": "35",
+   "count": 113,
+   "name": "chaitanyasahasra"
+  },
+  {
+   "key": "39",
+   "count": 152,
+   "name": "garuDasahasranAmastotra"
+  },
+  {
+   "key": "47",
+   "count": 147,
+   "name": "1"
+  },
+  {
+   "key": "48",
+   "count": 131,
+   "name": "2"
+  },
+  {
+   "key": "50",
+   "count": 264,
+   "name": "stotram"
+  },
+  {
+   "key": "51",
+   "count": 179,
+   "name": "guhyauchChiShTagaNeshapUrvapIThikAphalashrutiH"
+  },
+  {
+   "key": "55",
+   "count": 276,
+   "name": "nAmAvalI"
+  },
+  {
+   "key": "56",
+   "count": 146,
+   "name": "kRRiShNanArAyaNanAmasahasrastotram"
+  },
+  {
+   "key": "57",
+   "count": 127,
+   "name": "shrIkRiShNasahasranAmamgargasamhitA"
+  },
+  {
+   "key": "60",
+   "count": 169,
+   "name": "stotram"
+  },
+  {
+   "key": "62",
+   "count": 177,
+   "name": "gopAlasahasranAmastotra2"
+  },
+  {
+   "key": "63",
+   "count": 193,
+   "name": "gopaalasahasra"
+  },
+  {
+   "key": "64",
+   "count": 177,
+   "name": "stotram"
+  },
+  {
+   "key": "65",
+   "count": 265,
+   "name": "shivarAjnIshrIkRRitaMpuruShottamasahasranAmastotram"
+  },
+  {
+   "key": "66",
+   "count": 176,
+   "name": "stotra"
+  },
+  {
+   "key": "67",
+   "count": 195,
+   "name": "stotram"
+  },
+  {
+   "key": "68",
+   "count": 160,
+   "name": "aghoramUrtisahasranAmastotram"
+  },
+  {
+   "key": "69",
+   "count": 155,
+   "name": "indrAkShIsahasranAmastotram"
+  },
+  {
+   "key": "70",
+   "count": 190,
+   "name": "kAlabhairavasahasra"
+  },
+  {
+   "key": "71",
+   "count": 126,
+   "name": "kubjikAsahasranAmastotram"
+  },
+  {
+   "key": "73",
+   "count": 160,
+   "name": "gangAsahasranaAmastotram3"
+  },
+  {
+   "key": "74",
+   "count": 108,
+   "name": "gosahasranAmastotram"
+  },
+  {
+   "key": "78",
+   "count": 145,
+   "name": "turajAsahasranAmastotram"
+  },
+  {
+   "key": "80",
+   "count": 200,
+   "name": "durgAsahasranAmastotram"
+  },
+  {
+   "key": "81",
+   "count": 157,
+   "name": "durgAsahasranAmastotramrudrayAmala"
+  },
+  {
+   "key": "82",
+   "count": 194,
+   "name": "naTarAjakunchitapAdasahasranAmastotra"
+  },
+  {
+   "key": "84",
+   "count": 34,
+   "name": "uttarapIThikA"
+  },
+  {
+   "key": "87",
+   "count": 209,
+   "name": "padmAvatIsahasranAmastotram2"
+  },
+  {
+   "key": "89",
+   "count": 226,
+   "name": "parvatavardhinIsahasranAmastotram"
+  },
+  {
+   "key": "90",
+   "count": 141,
+   "name": "pratyangirAsahasranAmastotra"
+  },
+  {
+   "key": "91",
+   "count": 145,
+   "name": "baTukabhairavasahasrabhairavatantra"
+  },
+  {
+   "key": "92",
+   "count": 147,
+   "name": "baTukabhairavasahasranAmastotraMbhairavatantra"
+  },
+  {
+   "key": "93",
+   "count": 243,
+   "name": "baTukabhairavasahasranAmastotram"
+  },
+  {
+   "key": "94",
+   "count": 220,
+   "name": "stotram"
+  },
+  {
+   "key": "95",
+   "count": 259,
+   "name": "stotram"
+  },
+  {
+   "key": "96",
+   "count": 145,
+   "name": "baTukabhairavasahasranAmastotram4"
+  },
+  {
+   "key": "101",
+   "count": 134,
+   "name": "mahAkAlasahasranAmastotram2"
+  },
+  {
+   "key": "103",
+   "count": 153,
+   "name": "mahAmArIsahasranAmastotram"
+  },
+  {
+   "key": "106",
+   "count": 166,
+   "name": "mUkAmbikA1000str"
+  },
+  {
+   "key": "109",
+   "count": 200,
+   "name": "yogeshvarIsahasranAmastotram"
+  },
+  {
+   "key": "110",
+   "count": 166,
+   "name": "rAmasahasranAmastotramjayarAmadeva"
+  },
+  {
+   "key": "111",
+   "count": 119,
+   "name": "rama1000"
+  },
+  {
+   "key": "113",
+   "count": 152,
+   "name": "rAmasahasranAmastotram3"
+  },
+  {
+   "key": "115",
+   "count": 199,
+   "name": "rakArAtmakarAmasahasranAmastotram"
+  },
+  {
+   "key": "117",
+   "count": 150,
+   "name": "rukmiNIsahasranAmastotram"
+  },
+  {
+   "key": "119",
+   "count": 89,
+   "name": "lakShmaNasahasranAmastotrambhushuNDIrAmAyaNa"
+  },
+  {
+   "key": "120",
+   "count": 127,
+   "name": "vArAhIsahasranAmastotra"
+  },
+  {
+   "key": "121",
+   "count": 249,
+   "name": "vAsavIkanyakAparameshvarIsahasranAmastotram2"
+  },
+  {
+   "key": "122",
+   "count": 176,
+   "name": "vAsavIkanyakAparameshvarIsahasranAmastotram3"
+  },
+  {
+   "key": "123",
+   "count": 172,
+   "name": "vAsavIkanyakAparameshvarIsahasranAmastotram"
+  },
+  {
+   "key": "129",
+   "count": 181,
+   "name": "shaMkaranArAyaNasahasranAmastotram"
+  },
+  {
+   "key": "130",
+   "count": 137,
+   "name": "sharabhasahasra"
+  },
+  {
+   "key": "131",
+   "count": 145,
+   "name": "sharabhasahasranAmastotra"
+  },
+  {
+   "key": "135",
+   "count": 141,
+   "name": "shivasahasranAmastotravAyupurANa"
+  },
+  {
+   "key": "136",
+   "count": 134,
+   "name": "shivasahasranAmastotrashivapurANa"
+  },
+  {
+   "key": "137",
+   "count": 118,
+   "name": "shivasahasranAmastotramshivarahasya24"
+  },
+  {
+   "key": "138",
+   "count": 152,
+   "name": "shivasahasranAmastotramshivarahasya"
+  },
+  {
+   "key": "139",
+   "count": 192,
+   "name": "extended"
+  },
+  {
+   "key": "141",
+   "count": 148,
+   "name": "shivasahasranAmastotramskanda"
+  },
+  {
+   "key": "143",
+   "count": 156,
+   "name": "shivAShTottarasahasranAmastotram"
+  },
+  {
+   "key": "148",
+   "count": 134,
+   "name": "hAkinIshvarasahasra"
+  }
+ ]
+}

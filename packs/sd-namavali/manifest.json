@@ -1,0 +1,38 @@
+{
+ "id": "sd-namavali",
+ "title": "Namavali stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 27,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "6",
+   "count": 1,
+   "name": "nAradaproktaMviShNunAmAvaliH"
+  },
+  {
+   "key": "8",
+   "count": 15,
+   "name": "maheshvaraproktaMaruNAchaleshanAmAvaliH"
+  },
+  {
+   "key": "30",
+   "count": 7,
+   "name": "sudarshanaproktaMshivaikapanchAshatnAmAni"
+  },
+  {
+   "key": "31",
+   "count": 4,
+   "name": "sAmbasadAshivAyutanAmAvalI"
+  }
+ ]
+}

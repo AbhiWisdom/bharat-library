@@ -1,0 +1,64 @@
+{
+ "id": "khuddakapatha",
+ "title": "Khuddakapāṭha",
+ "title_dev": "खुद्दकपाठ",
+ "group": "Pali Canon",
+ "lang": "pi",
+ "format": "suttacentral",
+ "complete": true,
+ "source": {
+  "title": "SuttaCentral — Mahāsaṅgīti Pali; English by Bhikkhu Sujato",
+  "url": "https://suttacentral.net",
+  "licence": "CC0 1.0 (public domain)"
+ },
+ "public": true,
+ "verse_count": 105,
+ "has_english": 95,
+ "chapters": [
+  {
+   "key": "kp1",
+   "count": 5,
+   "name": "The Three Refuges"
+  },
+  {
+   "key": "kp2",
+   "count": 11,
+   "name": "The Ten Precepts"
+  },
+  {
+   "key": "kp3",
+   "count": 2,
+   "name": "The Thirty-Two Parts of the Body"
+  },
+  {
+   "key": "kp4",
+   "count": 11,
+   "name": "The Boy’s Questions"
+  },
+  {
+   "key": "kp5",
+   "count": 14,
+   "name": "Blessings"
+  },
+  {
+   "key": "kp6",
+   "count": 19,
+   "name": "Gems"
+  },
+  {
+   "key": "kp7",
+   "count": 14,
+   "name": "Outside the Walls"
+  },
+  {
+   "key": "kp8",
+   "count": 17,
+   "name": "A Treasure Trove"
+  },
+  {
+   "key": "kp9",
+   "count": 12,
+   "name": "The Discourse on Love"
+  }
+ ]
+}

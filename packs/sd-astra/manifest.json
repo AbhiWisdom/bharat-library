@@ -1,0 +1,33 @@
+{
+ "id": "sd-astra",
+ "title": "Astra stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 86,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "5",
+   "count": 43,
+   "name": "brahmAstrabagalAmukhIkavacham"
+  },
+  {
+   "key": "8",
+   "count": 20,
+   "name": "mahAnArAyaNAstram"
+  },
+  {
+   "key": "9",
+   "count": 23,
+   "name": "laanguulaastra"
+  }
+ ]
+}

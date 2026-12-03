@@ -1,0 +1,535 @@
+{"ref": "1.1.1", "chapter": "1.1", "dev": "प्रमाणप्रमेयसंशयप्रयोजनदृष्टान्तसिद्धान्तावयवतर्कनिर्णयवादजल्पवितण्डाहेत्वाभासच्छलजातिनिग्रहस्थानानाम् तत्त्वज्ञानात् निःश्रेयसाधिगमः ॥", "iast": "pramāṇaprameyasaṃśayaprayojanadṛṣṭāntasiddhāntāvayavatarkanirṇayavādajalpavitaṇḍāhetvābhāsacchalajātinigrahasthānānām tattvajñānāt niḥśreyasādhigamaḥ ||"}
+{"ref": "1.1.2", "chapter": "1.1", "dev": "दुःखजन्मप्रवृत्तिदोषमिथ्याज्ञानानाम् उत्तरोत्तरापाये तदनन्तरापायात् अपवर्गः ॥", "iast": "duḥkhajanmapravṛttidoṣamithyājñānānām uttarottarāpāye tadanantarāpāyāt apavargaḥ ||"}
+{"ref": "1.1.3", "chapter": "1.1", "dev": "प्रत्यक्षानुमानोपमानशब्दाः प्रमाणानि ॥", "iast": "pratyakṣānumānopamānaśabdāḥ pramāṇāni ||"}
+{"ref": "1.1.4", "chapter": "1.1", "dev": "इन्द्रियार्थसन्निकर्षोत्पन्नं ज्ञानम् अव्यपदेश्यम् अव्यभिचारि व्यवसायात्मकं प्रत्यक्षम् ॥", "iast": "indriyārthasannikarṣotpannaṃ jñānam avyapadeśyam avyabhicāri vyavasāyātmakaṃ pratyakṣam ||"}
+{"ref": "1.1.5", "chapter": "1.1", "dev": "अथ तत्पूर्वकं त्रिविधम् अनुमानं पूर्ववत् शेषवत् सामान्यतोदृष्टं च ॥", "iast": "atha tatpūrvakaṃ trividham anumānaṃ pūrvavat śeṣavat sāmānyatodṛṣṭaṃ ca ||"}
+{"ref": "1.1.6", "chapter": "1.1", "dev": "प्रसिद्धसाधर्म्यात् साध्यसाधनम् उपमानम् ॥", "iast": "prasiddhasādharmyāt sādhyasādhanam upamānam ||"}
+{"ref": "1.1.7", "chapter": "1.1", "dev": "आप्तोपदेशः शब्दः ॥", "iast": "āptopadeśaḥ śabdaḥ ||"}
+{"ref": "1.1.8", "chapter": "1.1", "dev": "सो द्विविधो दृष्टादृष्टार्थत्वात् ॥", "iast": "so dvividho dṛṣṭādṛṣṭārthatvāt ||"}
+{"ref": "1.1.9", "chapter": "1.1", "dev": "आत्मशरीरेन्द्रियार्थबुद्धिमनःप्रवृत्तिदोषप्रेत्यभावफलदुःखापवर्गाः तु प्रमेयम् ॥", "iast": "ātmaśarīrendriyārthabuddhimanaḥpravṛttidoṣapretyabhāvaphaladuḥkhāpavargāḥ tu prameyam ||"}
+{"ref": "1.1.10", "chapter": "1.1", "dev": "इच्छाद्वेषप्रयत्नसुखदुःखज्ञानानि आत्मनो लिङ्गम् इति ॥", "iast": "icchādveṣaprayatnasukhaduḥkhajñānāni ātmano liṅgam iti ||"}
+{"ref": "1.1.11", "chapter": "1.1", "dev": "चेष्टेन्द्रियार्थाश्रयः शरीरम् ॥", "iast": "ceṣṭendriyārthāśrayaḥ śarīram ||"}
+{"ref": "1.1.12", "chapter": "1.1", "dev": "घ्राणरसनचक्षुस्त्वक्श्रोत्राणीन्द्रियाणि भूतेभ्यः ॥", "iast": "ghrāṇarasanacakṣustvakśrotrāṇīndriyāṇi bhūtebhyaḥ ||"}
+{"ref": "1.1.13", "chapter": "1.1", "dev": "पृथिवी आपः तेजो वायुराकाशम् इति भूतानि ॥", "iast": "pṛthivī āpaḥ tejo vāyurākāśam iti bhūtāni ||"}
+{"ref": "1.1.14", "chapter": "1.1", "dev": "गन्धरसरूपस्पर्शशब्दाः पृथिव्यादिगुणाः तदर्थाः ॥", "iast": "gandharasarūpasparśaśabdāḥ pṛthivyādiguṇāḥ tadarthāḥ ||"}
+{"ref": "1.1.15", "chapter": "1.1", "dev": "बुद्धिरुपलब्धिर् ज्ञानम् इति अनर्थान्तरम् ॥", "iast": "buddhirupalabdhir jñānam iti anarthāntaram ||"}
+{"ref": "1.1.16", "chapter": "1.1", "dev": "युगपत् ज्ञानानुत्पत्तिर् मनसो लिङ्गम् ॥", "iast": "yugapat jñānānutpattir manaso liṅgam ||"}
+{"ref": "1.1.17", "chapter": "1.1", "dev": "प्रवृत्तिर् वाग्बुद्धिशरीरारम्भः ॥", "iast": "pravṛttir vāgbuddhiśarīrārambhaḥ ||"}
+{"ref": "1.1.18", "chapter": "1.1", "dev": "प्रवर्तनालक्षणाः दोषाः ॥", "iast": "pravartanālakṣaṇāḥ doṣāḥ ||"}
+{"ref": "1.1.19", "chapter": "1.1", "dev": "पुनरुत्पत्तिः प्रेत्यभावः ॥", "iast": "punarutpattiḥ pretyabhāvaḥ ||"}
+{"ref": "1.1.20", "chapter": "1.1", "dev": "प्रवृत्तिदोषजनितः अर्थः फलम् ॥", "iast": "pravṛttidoṣajanitaḥ arthaḥ phalam ||"}
+{"ref": "1.1.21", "chapter": "1.1", "dev": "बाधनालक्षणम् दुःखम् ॥", "iast": "bādhanālakṣaṇam duḥkham ||"}
+{"ref": "1.1.22", "chapter": "1.1", "dev": "तदत्यन्तविमोक्षः अपवर्गः ॥", "iast": "tadatyantavimokṣaḥ apavargaḥ ||"}
+{"ref": "1.1.23", "chapter": "1.1", "dev": "समानानेकधर्मोपपत्तेः विप्रतिपत्तेः उपलब्ध्यनुपलब्ध्यव्यवस्थातश्च विशेषापेक्षो विमर्शः संशयः ॥", "iast": "samānānekadharmopapatteḥ vipratipatteḥ upalabdhyanupalabdhyavyavasthātaśca viśeṣāpekṣo vimarśaḥ saṃśayaḥ ||"}
+{"ref": "1.1.24", "chapter": "1.1", "dev": "यम् अर्थम् अधिकृत्य प्रवर्तते तत् प्रयोजनम् ॥", "iast": "yam artham adhikṛtya pravartate tat prayojanam ||"}
+{"ref": "1.1.25", "chapter": "1.1", "dev": "लौकिकपरीक्षकाणां यस्मिन् अर्थे बुद्धिसाम्यं सो दृष्टान्तः ॥", "iast": "laukikaparīkṣakāṇāṃ yasmin arthe buddhisāmyaṃ so dṛṣṭāntaḥ ||"}
+{"ref": "1.1.26", "chapter": "1.1", "dev": "तन्त्राधिकरणाभ्युपगमसंस्थितिः सिद्धान्तः ॥", "iast": "tantrādhikaraṇābhyupagamasaṃsthitiḥ siddhāntaḥ ||"}
+{"ref": "1.1.27", "chapter": "1.1", "dev": "सश्चतुर्विधः सर्वतन्त्रप्रतितन्त्राधिकरणाभ्युपगमसंस्थित्यर्थान्तरभावात् ॥", "iast": "saścaturvidhaḥ sarvatantrapratitantrādhikaraṇābhyupagamasaṃsthityarthāntarabhāvāt ||"}
+{"ref": "1.1.28", "chapter": "1.1", "dev": "सर्वतन्त्राविरुद्धः तन्त्रे अधिकृतः अर्थः सर्वतन्त्रसिद्धान्तः ॥", "iast": "sarvatantrāviruddhaḥ tantre adhikṛtaḥ arthaḥ sarvatantrasiddhāntaḥ ||"}
+{"ref": "1.1.29", "chapter": "1.1", "dev": "समानतन्त्रसिद्धः परतन्त्रासिद्धः प्रतितन्त्रसिद्धान्तः ॥", "iast": "samānatantrasiddhaḥ paratantrāsiddhaḥ pratitantrasiddhāntaḥ ||"}
+{"ref": "1.1.30", "chapter": "1.1", "dev": "यत्सिद्धौ अन्यप्रकरणसिद्धिः सः अधिकरणसिद्धान्तः ॥", "iast": "yatsiddhau anyaprakaraṇasiddhiḥ saḥ adhikaraṇasiddhāntaḥ ||"}
+{"ref": "1.1.31", "chapter": "1.1", "dev": "अपरीक्षिताभ्युपगमात् तद्विशेषपरीक्षणम् अभ्युपगमसिद्धान्तः ॥", "iast": "aparīkṣitābhyupagamāt tadviśeṣaparīkṣaṇam abhyupagamasiddhāntaḥ ||"}
+{"ref": "1.1.32", "chapter": "1.1", "dev": "प्रतिज्ञाहेतूदाहरणोपनयनिगमनानि अवयवाः ॥", "iast": "pratijñāhetūdāharaṇopanayanigamanāni avayavāḥ ||"}
+{"ref": "1.1.33", "chapter": "1.1", "dev": "साध्यनिर्देशः प्रतिज्ञा ॥", "iast": "sādhyanirdeśaḥ pratijñā ||"}
+{"ref": "1.1.34", "chapter": "1.1", "dev": "उदाहरणसाधर्म्यात् साध्यसाधनं हेतुः ॥", "iast": "udāharaṇasādharmyāt sādhyasādhanaṃ hetuḥ ||"}
+{"ref": "1.1.35", "chapter": "1.1", "dev": "तथा वैधर्म्यात् ॥", "iast": "tathā vaidharmyāt ||"}
+{"ref": "1.1.36", "chapter": "1.1", "dev": "साध्यसाधर्म्यात् तद्धर्मभावी दृष्टान्तः उदाहरणम् ॥", "iast": "sādhyasādharmyāt taddharmabhāvī dṛṣṭāntaḥ udāharaṇam ||"}
+{"ref": "1.1.37", "chapter": "1.1", "dev": "तद्विपर्ययात् वा विपरीतम् ॥", "iast": "tadviparyayāt vā viparītam ||"}
+{"ref": "1.1.38", "chapter": "1.1", "dev": "उदाहरणापेक्षः तथा इति उपसंहारो न तथा इति वा साध्यस्य उपनयः ॥", "iast": "udāharaṇāpekṣaḥ tathā iti upasaṃhāro na tathā iti vā sādhyasya upanayaḥ ||"}
+{"ref": "1.1.39", "chapter": "1.1", "dev": "हेत्वपदेशात् प्रतिज्ञायाः पुनर्वचनं निगमनम् ॥", "iast": "hetvapadeśāt pratijñāyāḥ punarvacanaṃ nigamanam ||"}
+{"ref": "1.1.40", "chapter": "1.1", "dev": "अविज्ञाततत्त्वे अर्थे कारणोपपत्तितः तत्त्वज्ञानार्थम् ऊहः तर्कः ॥", "iast": "avijñātatattve arthe kāraṇopapattitaḥ tattvajñānārtham ūhaḥ tarkaḥ ||"}
+{"ref": "1.1.41", "chapter": "1.1", "dev": "विमृश्य पक्षप्रतिपक्षाभ्याम् अर्थावधारणं निर्णयः ॥", "iast": "vimṛśya pakṣapratipakṣābhyām arthāvadhāraṇaṃ nirṇayaḥ ||"}
+{"ref": "1.2.1", "chapter": "1.2", "dev": "प्रमाणतर्कसाधनोपालम्भः सिद्धान्ताविरुद्धः पञ्चावयवोपपन्नः पक्षप्रतिपक्षपरिग्रहो वादः ॥", "iast": "pramāṇatarkasādhanopālambhaḥ siddhāntāviruddhaḥ pañcāvayavopapannaḥ pakṣapratipakṣaparigraho vādaḥ ||"}
+{"ref": "1.2.2", "chapter": "1.2", "dev": "यथोक्तोपपन्नश् छलजातिनिग्रहस्थानसाधनोपालम्भो जल्पः ॥", "iast": "yathoktopapannaś chalajātinigrahasthānasādhanopālambho jalpaḥ ||"}
+{"ref": "1.2.3", "chapter": "1.2", "dev": "सः प्रतिपक्षस्थापनाहीनो वितण्डा ॥", "iast": "saḥ pratipakṣasthāpanāhīno vitaṇḍā ||"}
+{"ref": "1.2.4", "chapter": "1.2", "dev": "सव्यभिचारविरुद्धप्रकरणसमसाध्यसमकालातीताः हेत्वाभासाः ॥", "iast": "savyabhicāraviruddhaprakaraṇasamasādhyasamakālātītāḥ hetvābhāsāḥ ||"}
+{"ref": "1.2.5", "chapter": "1.2", "dev": "अनैकान्तिकः सव्यभिचारः ॥", "iast": "anaikāntikaḥ savyabhicāraḥ ||"}
+{"ref": "1.2.6", "chapter": "1.2", "dev": "सिद्धान्तम् अभ्युपेत्य तद्विरोधी विरुद्धः ॥", "iast": "siddhāntam abhyupetya tadvirodhī viruddhaḥ ||"}
+{"ref": "1.2.7", "chapter": "1.2", "dev": "यस्मात् प्रकरणचिन्ता सो निर्णयार्थमपदिष्टः प्रकरणसमः ॥", "iast": "yasmāt prakaraṇacintā so nirṇayārthamapadiṣṭaḥ prakaraṇasamaḥ ||"}
+{"ref": "1.2.8", "chapter": "1.2", "dev": "साध्याविशिष्टः साध्यत्वात् साध्यसमः ॥", "iast": "sādhyāviśiṣṭaḥ sādhyatvāt sādhyasamaḥ ||"}
+{"ref": "1.2.9", "chapter": "1.2", "dev": "कालात्ययापदिष्टः कालातीतः ॥", "iast": "kālātyayāpadiṣṭaḥ kālātītaḥ ||"}
+{"ref": "1.2.10", "chapter": "1.2", "dev": "वचनविघातः अर्थविकल्पोपपत्त्या छलम् ॥", "iast": "vacanavighātaḥ arthavikalpopapattyā chalam ||"}
+{"ref": "1.2.11", "chapter": "1.2", "dev": "तत् त्रिविधम् वाक्छलं सामान्यच्छलम् उपचारच्छलं च इति ॥", "iast": "tat trividham vākchalaṃ sāmānyacchalam upacāracchalaṃ ca iti ||"}
+{"ref": "1.2.12", "chapter": "1.2", "dev": "अविशेषाभिहिते अर्थे वक्तुर् अभिप्रायात् अर्थान्तरकल्पना वाक्छलम् ॥", "iast": "aviśeṣābhihite arthe vaktur abhiprāyāt arthāntarakalpanā vākchalam ||"}
+{"ref": "1.2.13", "chapter": "1.2", "dev": "सम्भवतः अर्थस्यातिसामान्ययोगात् असंभूतार्थकल्पना सामान्यच्छलम् ॥", "iast": "sambhavataḥ arthasyātisāmānyayogāt asaṃbhūtārthakalpanā sāmānyacchalam ||"}
+{"ref": "1.2.14", "chapter": "1.2", "dev": "धर्मविकल्पनिर्देशे अर्थसद्भावप्रतिषेधः उपचारच्छलम् ॥", "iast": "dharmavikalpanirdeśe arthasadbhāvapratiṣedhaḥ upacāracchalam ||"}
+{"ref": "1.2.15", "chapter": "1.2", "dev": "वाक्छलम् एव उपचारच्छलम् तत् अविशेषात् ॥", "iast": "vākchalam eva upacāracchalam tat aviśeṣāt ||"}
+{"ref": "1.2.16", "chapter": "1.2", "dev": "न तत् अर्थान्तरभावात् ॥", "iast": "na tat arthāntarabhāvāt ||"}
+{"ref": "1.2.17", "chapter": "1.2", "dev": "अविशेषे वा किंचित्साधर्म्यात् एकच्छलप्रसङ्गः ॥", "iast": "aviśeṣe vā kiṃcitsādharmyāt ekacchalaprasaṅgaḥ ||"}
+{"ref": "1.2.18", "chapter": "1.2", "dev": "साधर्म्यवैधर्म्याभ्यां प्रत्यवस्थानं जातिः ॥", "iast": "sādharmyavaidharmyābhyāṃ pratyavasthānaṃ jātiḥ ||"}
+{"ref": "1.2.19", "chapter": "1.2", "dev": "विप्रतिपत्तिर् अप्रतिपत्तिश्च निग्रहस्थानम् ॥", "iast": "vipratipattir apratipattiśca nigrahasthānam ||"}
+{"ref": "1.2.20", "chapter": "1.2", "dev": "तद्विकल्पात् जातिनिग्रहस्थानबहुत्वम् ॥", "iast": "tadvikalpāt jātinigrahasthānabahutvam ||"}
+{"ref": "2.1.1", "chapter": "2.1", "dev": "समानानेकधर्माध्यवसायात् अन्यतरधर्माध्यवसायात् वा न संशयः ॥", "iast": "samānānekadharmādhyavasāyāt anyataradharmādhyavasāyāt vā na saṃśayaḥ ||"}
+{"ref": "2.1.2", "chapter": "2.1", "dev": "विप्रतिपत्त्यव्यवस्थाध्यवसायात् च ॥", "iast": "vipratipattyavyavasthādhyavasāyāt ca ||"}
+{"ref": "2.1.3", "chapter": "2.1", "dev": "विप्रतिपत्तौ च संप्रतिपत्तेः ॥", "iast": "vipratipattau ca saṃpratipatteḥ ||"}
+{"ref": "2.1.4", "chapter": "2.1", "dev": "अव्यवस्थात्मनि व्यवस्थितत्वात् चाव्यवस्थायाः ॥", "iast": "avyavasthātmani vyavasthitatvāt cāvyavasthāyāḥ ||"}
+{"ref": "2.1.5", "chapter": "2.1", "dev": "तथात्यन्तसंशयः तद्धर्मसातत्योपपत्तेः ॥", "iast": "tathātyantasaṃśayaḥ taddharmasātatyopapatteḥ ||"}
+{"ref": "2.1.6", "chapter": "2.1", "dev": "यथोक्ताध्यवसायात् एव तद्विशेषापेक्षात् संशये नासंशयो नात्यन्तसंशयो वा ॥", "iast": "yathoktādhyavasāyāt eva tadviśeṣāpekṣāt saṃśaye nāsaṃśayo nātyantasaṃśayo vā ||"}
+{"ref": "2.1.7", "chapter": "2.1", "dev": "यत्र संशयः तत्र एवम् उत्तरोत्तरप्रसङ्गः ॥", "iast": "yatra saṃśayaḥ tatra evam uttarottaraprasaṅgaḥ ||"}
+{"ref": "2.1.8", "chapter": "2.1", "dev": "प्रत्यक्षादीनाम् अप्रामाण्यं त्रैकाल्यासिद्धेः ॥", "iast": "pratyakṣādīnām aprāmāṇyaṃ traikālyāsiddheḥ ||"}
+{"ref": "2.1.9", "chapter": "2.1", "dev": "पूर्वं हि प्रमाणसिद्धौ न इन्द्रियार्थसन्निकर्षात् प्रत्यक्षोत्पत्तिः ॥", "iast": "pūrvaṃ hi pramāṇasiddhau na indriyārthasannikarṣāt pratyakṣotpattiḥ ||"}
+{"ref": "2.1.10", "chapter": "2.1", "dev": "पश्चात्सिद्धौ न प्रमाणेभ्यः प्रमेयसिद्धिः ॥", "iast": "paścātsiddhau na pramāṇebhyaḥ prameyasiddhiḥ ||"}
+{"ref": "2.1.11", "chapter": "2.1", "dev": "युगपत्सिद्धौ प्रत्यर्थनियतत्वात् क्रमवृत्तित्वाभावो बुद्धीनाम् ॥", "iast": "yugapatsiddhau pratyarthaniyatatvāt kramavṛttitvābhāvo buddhīnām ||"}
+{"ref": "2.1.12", "chapter": "2.1", "dev": "त्रैकाल्यासिद्धेः प्रतिषेधानुपपत्तिः ॥", "iast": "traikālyāsiddheḥ pratiṣedhānupapattiḥ ||"}
+{"ref": "2.1.13", "chapter": "2.1", "dev": "सर्वप्रमाणप्रतिषेधात् च प्रतिषेधानुपपत्तिः ॥", "iast": "sarvapramāṇapratiṣedhāt ca pratiṣedhānupapattiḥ ||"}
+{"ref": "2.1.14", "chapter": "2.1", "dev": "तत्प्रामाण्ये वा न सर्वप्रमाणविप्रतिषेधः ॥", "iast": "tatprāmāṇye vā na sarvapramāṇavipratiṣedhaḥ ||"}
+{"ref": "2.1.15", "chapter": "2.1", "dev": "त्रैकाल्याप्रतिषेधश् च शब्दात् आतोद्यसिद्धिवत् तत्सिद्धेः ॥", "iast": "traikālyāpratiṣedhaś ca śabdāt ātodyasiddhivat tatsiddheḥ ||"}
+{"ref": "2.1.16", "chapter": "2.1", "dev": "प्रमेया च तुलाप्रामाण्यवत् ॥", "iast": "prameyā ca tulāprāmāṇyavat ||"}
+{"ref": "2.1.17", "chapter": "2.1", "dev": "प्रमाणतः सिद्धेः प्रमाणानां प्रमाणान्तरसिद्धिप्रसङ्गः ॥", "iast": "pramāṇataḥ siddheḥ pramāṇānāṃ pramāṇāntarasiddhiprasaṅgaḥ ||"}
+{"ref": "2.1.18", "chapter": "2.1", "dev": "तद्विनिवृत्तेः वा प्रमाणसिद्धिवत् प्रमेयसिद्धिः ॥", "iast": "tadvinivṛtteḥ vā pramāṇasiddhivat prameyasiddhiḥ ||"}
+{"ref": "2.1.19", "chapter": "2.1", "dev": "न प्रदीपप्रकाशसिद्धिवत् तत्सिद्धेः ॥", "iast": "na pradīpaprakāśasiddhivat tatsiddheḥ ||"}
+{"ref": "2.1.20", "chapter": "2.1", "dev": "क्वचित् निवृत्तिदर्शनात् अनिवृत्तिदर्शनाच् च क्वचित् अनेकान्तः ॥", "iast": "kvacit nivṛttidarśanāt anivṛttidarśanāc ca kvacit anekāntaḥ ||"}
+{"ref": "2.1.21", "chapter": "2.1", "dev": "प्रत्यक्षलक्षणानुपपत्तिर् असमग्रवचनात् ॥", "iast": "pratyakṣalakṣaṇānupapattir asamagravacanāt ||"}
+{"ref": "2.1.22", "chapter": "2.1", "dev": "नात्ममनसोः सन्निकर्षाभावे प्रत्यक्षोत्पत्तिः ॥", "iast": "nātmamanasoḥ sannikarṣābhāve pratyakṣotpattiḥ ||"}
+{"ref": "2.1.23", "chapter": "2.1", "dev": "दिग्देशकालाकाशेषु अपि एवं प्रसङ्गः ॥", "iast": "digdeśakālākāśeṣu api evaṃ prasaṅgaḥ ||"}
+{"ref": "2.1.24", "chapter": "2.1", "dev": "ज्ञानलिङ्गत्वात् आत्मनो नानवरोधः ॥", "iast": "jñānaliṅgatvāt ātmano nānavarodhaḥ ||"}
+{"ref": "2.1.25", "chapter": "2.1", "dev": "तदयौगपद्यलिङ्गत्वाच्च न मनसः ॥", "iast": "tadayaugapadyaliṅgatvācca na manasaḥ ||"}
+{"ref": "2.1.26", "chapter": "2.1", "dev": "प्रत्यक्षनिमित्तत्वाच्च इन्द्रियार्थयोः संनिकर्षस्य स्वशब्देन वचनम् ॥", "iast": "pratyakṣanimittatvācca indriyārthayoḥ saṃnikarṣasya svaśabdena vacanam ||"}
+{"ref": "2.1.27", "chapter": "2.1", "dev": "सुप्तव्यासक्तमनसां च इन्द्रियार्थयोः सन्निकर्षनिमित्तत्वात् ॥", "iast": "suptavyāsaktamanasāṃ ca indriyārthayoḥ sannikarṣanimittatvāt ||"}
+{"ref": "2.1.28", "chapter": "2.1", "dev": "तैश्चापदेशो ज्ञानविशेषाणाम् ॥", "iast": "taiścāpadeśo jñānaviśeṣāṇām ||"}
+{"ref": "2.1.29", "chapter": "2.1", "dev": "व्याहतत्वात् अहेतुः ॥", "iast": "vyāhatatvāt ahetuḥ ||"}
+{"ref": "2.1.30", "chapter": "2.1", "dev": "नार्थविशेषप्राबल्यात् ॥", "iast": "nārthaviśeṣaprābalyāt ||"}
+{"ref": "2.1.31", "chapter": "2.1", "dev": "प्रत्यक्षम् अनुमानम् एकदेशग्रहणात् उपलब्धेः ॥", "iast": "pratyakṣam anumānam ekadeśagrahaṇāt upalabdheḥ ||"}
+{"ref": "2.1.32", "chapter": "2.1", "dev": "न प्रत्यक्षेण यावत् तावत् अपि उपलम्भात् ॥", "iast": "na pratyakṣeṇa yāvat tāvat api upalambhāt ||"}
+{"ref": "2.1.33", "chapter": "2.1", "dev": "न चैकदेशोपलब्धिरवयविसद्भावात् ॥", "iast": "na caikadeśopalabdhiravayavisadbhāvāt ||"}
+{"ref": "2.1.34", "chapter": "2.1", "dev": "साध्यत्वात् अवयविनि सन्देहः ॥", "iast": "sādhyatvāt avayavini sandehaḥ ||"}
+{"ref": "2.1.35", "chapter": "2.1", "dev": "सर्वाग्रहणम् अवयव्यसिद्धेः ॥", "iast": "sarvāgrahaṇam avayavyasiddheḥ ||"}
+{"ref": "2.1.36", "chapter": "2.1", "dev": "धारणाकर्षणोपपत्तेश्च ॥", "iast": "dhāraṇākarṣaṇopapatteśca ||"}
+{"ref": "2.1.37", "chapter": "2.1", "dev": "सेनावनवत् ग्रहणम् इति चेत् नातीन्द्रियत्वात् अणूनाम् ॥", "iast": "senāvanavat grahaṇam iti cet nātīndriyatvāt aṇūnām ||"}
+{"ref": "2.1.38", "chapter": "2.1", "dev": "रोधोपघातसादृश्येभ्यो व्यभिचारात् अनुमानम् अप्रमाणम् ॥", "iast": "rodhopaghātasādṛśyebhyo vyabhicārāt anumānam apramāṇam ||"}
+{"ref": "2.1.39", "chapter": "2.1", "dev": "न एकदेशत्राससादृश्येभ्यः अर्थान्तरभावात् ॥", "iast": "na ekadeśatrāsasādṛśyebhyaḥ arthāntarabhāvāt ||"}
+{"ref": "2.1.40", "chapter": "2.1", "dev": "वर्तमानाभावः पततः पतितपतितव्यकालोपपत्तेः ॥", "iast": "vartamānābhāvaḥ patataḥ patitapatitavyakālopapatteḥ ||"}
+{"ref": "2.1.41", "chapter": "2.1", "dev": "तयोः अपि अभावो वर्तमानाभावे तदपेक्षत्वात् ॥", "iast": "tayoḥ api abhāvo vartamānābhāve tadapekṣatvāt ||"}
+{"ref": "2.1.42", "chapter": "2.1", "dev": "नातीतानागतयोः इतरेतरापेक्षा सिद्धिः ॥", "iast": "nātītānāgatayoḥ itaretarāpekṣā siddhiḥ ||"}
+{"ref": "2.1.43", "chapter": "2.1", "dev": "वर्तमानाभावे सर्वाग्रहणं प्रत्यक्षानुपपत्तेः ॥", "iast": "vartamānābhāve sarvāgrahaṇaṃ pratyakṣānupapatteḥ ||"}
+{"ref": "2.1.44", "chapter": "2.1", "dev": "कृतताकर्तव्यतोपपत्तेः तूभयथा ग्रहणम् ॥", "iast": "kṛtatākartavyatopapatteḥ tūbhayathā grahaṇam ||"}
+{"ref": "2.1.45", "chapter": "2.1", "dev": "अत्यन्तप्रायैकदेशसाधर्म्यात् उपमानासिद्धिः ॥", "iast": "atyantaprāyaikadeśasādharmyāt upamānāsiddhiḥ ||"}
+{"ref": "2.1.46", "chapter": "2.1", "dev": "प्रसिद्धसाधर्म्यात् उपमानसिद्धेः यथोक्तदोषानुपपत्तिः ॥", "iast": "prasiddhasādharmyāt upamānasiddheḥ yathoktadoṣānupapattiḥ ||"}
+{"ref": "2.1.47", "chapter": "2.1", "dev": "प्रत्यक्षेणाप्रत्यक्षसिद्धेः ॥", "iast": "pratyakṣeṇāpratyakṣasiddheḥ ||"}
+{"ref": "2.1.48", "chapter": "2.1", "dev": "नाप्रत्यक्षे गवये प्रमाणार्थम् उपमानस्य पश्यामः ॥", "iast": "nāpratyakṣe gavaye pramāṇārtham upamānasya paśyāmaḥ ||"}
+{"ref": "2.1.49", "chapter": "2.1", "dev": "तथा इति उपसंहारात् उपमानसिद्धेः नाविशेषः ॥", "iast": "tathā iti upasaṃhārāt upamānasiddheḥ nāviśeṣaḥ ||"}
+{"ref": "2.1.50", "chapter": "2.1", "dev": "शब्दः अनुमानम् अर्थस्यानुपलब्धेः अनुमेयत्वात् ॥", "iast": "śabdaḥ anumānam arthasyānupalabdheḥ anumeyatvāt ||"}
+{"ref": "2.1.51", "chapter": "2.1", "dev": "उपलब्धेः अद्विप्रवृत्तित्वात् ॥", "iast": "upalabdheḥ advipravṛttitvāt ||"}
+{"ref": "2.1.52", "chapter": "2.1", "dev": "सम्बन्धात् च ॥", "iast": "sambandhāt ca ||"}
+{"ref": "2.1.53", "chapter": "2.1", "dev": "आप्तोपदेशसामर्थ्यात् शब्दात् अर्थसम्प्रत्ययः ॥", "iast": "āptopadeśasāmarthyāt śabdāt arthasampratyayaḥ ||"}
+{"ref": "2.1.54", "chapter": "2.1", "dev": "पूरणप्रदाहपाटनानुपलब्धेश्च सम्बन्धाभावः ॥", "iast": "pūraṇapradāhapāṭanānupalabdheśca sambandhābhāvaḥ ||"}
+{"ref": "2.1.55", "chapter": "2.1", "dev": "शब्दार्थव्यवस्थानात् अप्रतिषेधः ॥", "iast": "śabdārthavyavasthānāt apratiṣedhaḥ ||"}
+{"ref": "2.1.56", "chapter": "2.1", "dev": "न सामयिकत्वात् शब्दार्थसम्प्रत्ययस्य ॥", "iast": "na sāmayikatvāt śabdārthasampratyayasya ||"}
+{"ref": "2.1.57", "chapter": "2.1", "dev": "जातिविशेषे चानियमात् ॥", "iast": "jātiviśeṣe cāniyamāt ||"}
+{"ref": "2.1.58", "chapter": "2.1", "dev": "तदप्रामाण्यम् अनृतव्याघातपुनरुक्तदोषेभ्यः ॥", "iast": "tadaprāmāṇyam anṛtavyāghātapunaruktadoṣebhyaḥ ||"}
+{"ref": "2.1.59", "chapter": "2.1", "dev": "न कर्मकर्तृसाधनवैगुण्यात् ॥", "iast": "na karmakartṛsādhanavaiguṇyāt ||"}
+{"ref": "2.1.60", "chapter": "2.1", "dev": "अभ्युपेत्य कालभेदे दोषवचनात् ॥", "iast": "abhyupetya kālabhede doṣavacanāt ||"}
+{"ref": "2.1.61", "chapter": "2.1", "dev": "अनुवादोपपत्तेश्च ॥", "iast": "anuvādopapatteśca ||"}
+{"ref": "2.1.62", "chapter": "2.1", "dev": "वाक्यविभागस्य चार्थग्रहणात् ॥", "iast": "vākyavibhāgasya cārthagrahaṇāt ||"}
+{"ref": "2.1.63", "chapter": "2.1", "dev": "विध्यर्थवादानुवादवचनविनियोगात् ॥", "iast": "vidhyarthavādānuvādavacanaviniyogāt ||"}
+{"ref": "2.1.64", "chapter": "2.1", "dev": "विधिर् विधायकः ॥", "iast": "vidhir vidhāyakaḥ ||"}
+{"ref": "2.1.65", "chapter": "2.1", "dev": "स्तुतिर् निन्दा परकृतिः पुराकल्पः इति अर्थवादः ॥", "iast": "stutir nindā parakṛtiḥ purākalpaḥ iti arthavādaḥ ||"}
+{"ref": "2.1.66", "chapter": "2.1", "dev": "विधिविहितस्यानुवचनम् अनुवादः ॥", "iast": "vidhivihitasyānuvacanam anuvādaḥ ||"}
+{"ref": "2.1.67", "chapter": "2.1", "dev": "नानुवादपुनरुक्तयोः विशेषः शब्दाभ्यासोपपत्तेः ॥", "iast": "nānuvādapunaruktayoḥ viśeṣaḥ śabdābhyāsopapatteḥ ||"}
+{"ref": "2.1.68", "chapter": "2.1", "dev": "शीघ्रतरगमनोपदेशवत् अभ्यासात् नाविशेषः ॥", "iast": "śīghrataragamanopadeśavat abhyāsāt nāviśeṣaḥ ||"}
+{"ref": "2.1.69", "chapter": "2.1", "dev": "मन्त्रायुर्वेदप्रामाण्यवत् च तत्प्रामाण्यम् आप्तप्रामाण्यात् ॥", "iast": "mantrāyurvedaprāmāṇyavat ca tatprāmāṇyam āptaprāmāṇyāt ||"}
+{"ref": "2.2.1", "chapter": "2.2", "dev": "न चतुष्ट्वम् ऐतिह्यार्थापत्तिसम्भवाभावप्रामाण्यात् ॥", "iast": "na catuṣṭvam aitihyārthāpattisambhavābhāvaprāmāṇyāt ||"}
+{"ref": "2.2.2", "chapter": "2.2", "dev": "शब्दे ऐतिह्यानर्थान्तरभावात् अनुमाने अर्थापत्तिसम्भवाभावानर्थान्तरभावात् चाप्रतिषेधः ॥", "iast": "śabde aitihyānarthāntarabhāvāt anumāne arthāpattisambhavābhāvānarthāntarabhāvāt cāpratiṣedhaḥ ||"}
+{"ref": "2.2.3", "chapter": "2.2", "dev": "अर्थापत्तिर् अप्रमाणम् अनैकान्तिकत्वात् ॥", "iast": "arthāpattir apramāṇam anaikāntikatvāt ||"}
+{"ref": "2.2.4", "chapter": "2.2", "dev": "अनर्थापत्तौ अर्थापत्त्यभिमानात् ॥", "iast": "anarthāpattau arthāpattyabhimānāt ||"}
+{"ref": "2.2.5", "chapter": "2.2", "dev": "प्रतिषेधाप्रामाण्यं चानैकान्तिकत्वात् ॥", "iast": "pratiṣedhāprāmāṇyaṃ cānaikāntikatvāt ||"}
+{"ref": "2.2.6", "chapter": "2.2", "dev": "तत्प्रामाण्ये वा नार्थापत्त्यप्रामाण्यम् ॥", "iast": "tatprāmāṇye vā nārthāpattyaprāmāṇyam ||"}
+{"ref": "2.2.7", "chapter": "2.2", "dev": "नाभावप्रामाण्यं प्रमेयासिद्धेः ॥", "iast": "nābhāvaprāmāṇyaṃ prameyāsiddheḥ ||"}
+{"ref": "2.2.8", "chapter": "2.2", "dev": "लक्षितेष्वलक्षणलक्षितत्वात् अलक्षितानां तत्प्रमेयसिद्धेः ॥", "iast": "lakṣiteṣvalakṣaṇalakṣitatvāt alakṣitānāṃ tatprameyasiddheḥ ||"}
+{"ref": "2.2.9", "chapter": "2.2", "dev": "असति अर्थे नाभावः इति चेत् नान्यलक्षणोपपत्तेः ॥", "iast": "asati arthe nābhāvaḥ iti cet nānyalakṣaṇopapatteḥ ||"}
+{"ref": "2.2.10", "chapter": "2.2", "dev": "तत्सिद्धेः अलक्षितेषु अहेतुः ॥", "iast": "tatsiddheḥ alakṣiteṣu ahetuḥ ||"}
+{"ref": "2.2.11", "chapter": "2.2", "dev": "न लक्षणावस्थितापेक्षसिद्धेः ॥", "iast": "na lakṣaṇāvasthitāpekṣasiddheḥ ||"}
+{"ref": "2.2.12", "chapter": "2.2", "dev": "प्राक् उत्पत्तेः अभावोपपत्तेश्च ॥", "iast": "prāk utpatteḥ abhāvopapatteśca ||"}
+{"ref": "2.2.13", "chapter": "2.2", "dev": "आदिमत्वात् ऐन्द्रियकत्वात् कृतकवत् उपचारात् च ॥", "iast": "ādimatvāt aindriyakatvāt kṛtakavat upacārāt ca ||"}
+{"ref": "2.2.14", "chapter": "2.2", "dev": "न घटाभावसामान्यनित्यत्वात् नित्येषु अपि अनित्यवत् उपचारात् च ॥", "iast": "na ghaṭābhāvasāmānyanityatvāt nityeṣu api anityavat upacārāt ca ||"}
+{"ref": "2.2.15", "chapter": "2.2", "dev": "तत्त्वभाक्तयोः नानात्वविभागात् अव्यभिचारः ॥", "iast": "tattvabhāktayoḥ nānātvavibhāgāt avyabhicāraḥ ||"}
+{"ref": "2.2.16", "chapter": "2.2", "dev": "संतानानुमानविशेषणात् ॥", "iast": "saṃtānānumānaviśeṣaṇāt ||"}
+{"ref": "2.2.17", "chapter": "2.2", "dev": "कारणद्रव्यस्य प्रदेशशब्देनाभिधानात् ॥", "iast": "kāraṇadravyasya pradeśaśabdenābhidhānāt ||"}
+{"ref": "2.2.18", "chapter": "2.2", "dev": "प्राक् उच्चारणात् अनुपलब्धेः आवरणाद्यनुपलब्धेश्च ॥", "iast": "prāk uccāraṇāt anupalabdheḥ āvaraṇādyanupalabdheśca ||"}
+{"ref": "2.2.19", "chapter": "2.2", "dev": "तदनुपलब्धेः अनुपलम्भात् आवरणोपपत्तिः ॥", "iast": "tadanupalabdheḥ anupalambhāt āvaraṇopapattiḥ ||"}
+{"ref": "2.2.20", "chapter": "2.2", "dev": "अनुपलम्भात् अनुपलब्धिसद्भावात् नावरणानुपपत्तिर् अनुपलम्भात् ॥", "iast": "anupalambhāt anupalabdhisadbhāvāt nāvaraṇānupapattir anupalambhāt ||"}
+{"ref": "2.2.21", "chapter": "2.2", "dev": "अनुपलम्भात्मकत्वात् अनुपलब्धेः अहेतुः ॥", "iast": "anupalambhātmakatvāt anupalabdheḥ ahetuḥ ||"}
+{"ref": "2.2.22", "chapter": "2.2", "dev": "अस्पर्शत्वात् ॥", "iast": "asparśatvāt ||"}
+{"ref": "2.2.23", "chapter": "2.2", "dev": "न कर्मानित्यत्वात् ॥", "iast": "na karmānityatvāt ||"}
+{"ref": "2.2.24", "chapter": "2.2", "dev": "नाणुनित्यत्वात् ॥", "iast": "nāṇunityatvāt ||"}
+{"ref": "2.2.25", "chapter": "2.2", "dev": "सम्प्रदानात् ॥", "iast": "sampradānāt ||"}
+{"ref": "2.2.26", "chapter": "2.2", "dev": "तदन्तरालानुपलब्धेः अहेतुः ॥", "iast": "tadantarālānupalabdheḥ ahetuḥ ||"}
+{"ref": "2.2.27", "chapter": "2.2", "dev": "अध्यापनात् अप्रतिषेधः ॥", "iast": "adhyāpanāt apratiṣedhaḥ ||"}
+{"ref": "2.2.28", "chapter": "2.2", "dev": "उभयोः पक्षयोः अन्यतरस्याध्यापनात् अप्रतिषेधः ॥", "iast": "ubhayoḥ pakṣayoḥ anyatarasyādhyāpanāt apratiṣedhaḥ ||"}
+{"ref": "2.2.29", "chapter": "2.2", "dev": "अभ्यासात् ॥", "iast": "abhyāsāt ||"}
+{"ref": "2.2.30", "chapter": "2.2", "dev": "नान्यत्वे अपि अभ्यासस्य उपचारात् ॥", "iast": "nānyatve api abhyāsasya upacārāt ||"}
+{"ref": "2.2.31", "chapter": "2.2", "dev": "अन्यत् अन्यस्मात् अनन्यत्वात् अनन्यत् इति अन्यताभावः ॥", "iast": "anyat anyasmāt ananyatvāt ananyat iti anyatābhāvaḥ ||"}
+{"ref": "2.2.32", "chapter": "2.2", "dev": "तदभावे नास्ति अनन्यता तयोः इतरेतरापेक्षसिद्धेः ॥", "iast": "tadabhāve nāsti ananyatā tayoḥ itaretarāpekṣasiddheḥ ||"}
+{"ref": "2.2.33", "chapter": "2.2", "dev": "विनाशकारणानुपलब्धेः ॥", "iast": "vināśakāraṇānupalabdheḥ ||"}
+{"ref": "2.2.34", "chapter": "2.2", "dev": "अश्रवणकारणानुपलब्धेः सततश्रवणप्रसङ्गः ॥", "iast": "aśravaṇakāraṇānupalabdheḥ satataśravaṇaprasaṅgaḥ ||"}
+{"ref": "2.2.35", "chapter": "2.2", "dev": "उपलभ्यमाने चानुपलब्धेः असत्त्वात् अनपदेशः ॥", "iast": "upalabhyamāne cānupalabdheḥ asattvāt anapadeśaḥ ||"}
+{"ref": "2.2.36", "chapter": "2.2", "dev": "पाणिनिमित्तप्रश्लेषात् शब्दाभावे नानुपलब्धिः ॥", "iast": "pāṇinimittapraśleṣāt śabdābhāve nānupalabdhiḥ ||"}
+{"ref": "2.2.37", "chapter": "2.2", "dev": "विनाशकारणानुपलब्धेश् चावस्थाने तन्नित्यत्वप्रसङ्गः ॥", "iast": "vināśakāraṇānupalabdheś cāvasthāne tannityatvaprasaṅgaḥ ||"}
+{"ref": "2.2.38", "chapter": "2.2", "dev": "अस्पर्शत्वात् अप्रतिषेधः ॥", "iast": "asparśatvāt apratiṣedhaḥ ||"}
+{"ref": "2.2.39", "chapter": "2.2", "dev": "विभक्त्यन्तरोपपत्तेश्च समासे ॥", "iast": "vibhaktyantaropapatteśca samāse ||"}
+{"ref": "2.2.40", "chapter": "2.2", "dev": "विकारादेशोपदेशात् संशयः ॥", "iast": "vikārādeśopadeśāt saṃśayaḥ ||"}
+{"ref": "2.2.41", "chapter": "2.2", "dev": "प्रकृतिविवृद्धौ विकारविवृद्धेः ॥", "iast": "prakṛtivivṛddhau vikāravivṛddheḥ ||"}
+{"ref": "2.2.42", "chapter": "2.2", "dev": "न्यूनसमाधिकोपलब्धेः विकाराणाम् अहेतुः ॥", "iast": "nyūnasamādhikopalabdheḥ vikārāṇām ahetuḥ ||"}
+{"ref": "2.2.43", "chapter": "2.2", "dev": "द्विविधस्यापि हेतोः अभावात् असाधनं दृष्टान्तः ॥", "iast": "dvividhasyāpi hetoḥ abhāvāt asādhanaṃ dṛṣṭāntaḥ ||"}
+{"ref": "2.2.44", "chapter": "2.2", "dev": "नातुल्यप्रकृतीनां विकारविकल्पात् ॥", "iast": "nātulyaprakṛtīnāṃ vikāravikalpāt ||"}
+{"ref": "2.2.45", "chapter": "2.2", "dev": "द्रव्यविकारवैषम्यवत् वर्णविकारविकलः ॥", "iast": "dravyavikāravaiṣamyavat varṇavikāravikalaḥ ||"}
+{"ref": "2.2.46", "chapter": "2.2", "dev": "न विकारधर्मानुपपत्तेः ॥", "iast": "na vikāradharmānupapatteḥ ||"}
+{"ref": "2.2.47", "chapter": "2.2", "dev": "विकारप्राप्तानाम् अपुनरापत्तेः ॥", "iast": "vikāraprāptānām apunarāpatteḥ ||"}
+{"ref": "2.2.48", "chapter": "2.2", "dev": "सुवर्णादीनां पुनरापत्तेः अहेतुः ॥", "iast": "suvarṇādīnāṃ punarāpatteḥ ahetuḥ ||"}
+{"ref": "2.2.49", "chapter": "2.2", "dev": "न तद्विकाराणां सुवर्णभावाव्यतिरेकात् ॥", "iast": "na tadvikārāṇāṃ suvarṇabhāvāvyatirekāt ||"}
+{"ref": "2.2.50", "chapter": "2.2", "dev": "वर्णत्वाव्यतिरेकात् वर्णविकाराणाम् अप्रतिषेधः ॥", "iast": "varṇatvāvyatirekāt varṇavikārāṇām apratiṣedhaḥ ||"}
+{"ref": "2.2.51", "chapter": "2.2", "dev": "सामान्यवतो धर्मयोगो न सामान्यस्य ॥", "iast": "sāmānyavato dharmayogo na sāmānyasya ||"}
+{"ref": "2.2.52", "chapter": "2.2", "dev": "नित्यत्वे अविकारात् अनित्यत्वे चानवस्थानात् ॥", "iast": "nityatve avikārāt anityatve cānavasthānāt ||"}
+{"ref": "2.2.53", "chapter": "2.2", "dev": "नित्यानाम् अतीन्द्रियत्वात् तद्धर्मविकल्पात् च वर्णविकाराणाम् अप्रतिषेधः ॥", "iast": "nityānām atīndriyatvāt taddharmavikalpāt ca varṇavikārāṇām apratiṣedhaḥ ||"}
+{"ref": "2.2.54", "chapter": "2.2", "dev": "अनवस्थायित्वे च वर्णोपलब्धिवत् तद्विकारोपपत्तिः ॥", "iast": "anavasthāyitve ca varṇopalabdhivat tadvikāropapattiḥ ||"}
+{"ref": "2.2.55", "chapter": "2.2", "dev": "विकारधर्मित्वे नित्यत्वाभावात् कालान्तरे विकारोपपत्तेश् चाप्रतिषेधः ॥", "iast": "vikāradharmitve nityatvābhāvāt kālāntare vikāropapatteś cāpratiṣedhaḥ ||"}
+{"ref": "2.2.56", "chapter": "2.2", "dev": "प्रकृत्यनियमात् ॥", "iast": "prakṛtyaniyamāt ||"}
+{"ref": "2.2.57", "chapter": "2.2", "dev": "अनियमे नियमात् नानियमः ॥", "iast": "aniyame niyamāt nāniyamaḥ ||"}
+{"ref": "2.2.58", "chapter": "2.2", "dev": "नियमानियमविरोधात् अनियमे नियमात् चाप्रतिषेधः ॥", "iast": "niyamāniyamavirodhāt aniyame niyamāt cāpratiṣedhaḥ ||"}
+{"ref": "2.2.59", "chapter": "2.2", "dev": "गुणान्तरापत्त्युपमर्दह्रासवृद्धिश्लेषेभ्यः तु विकारोपपत्तेः वर्णविकाराः ॥", "iast": "guṇāntarāpattyupamardahrāsavṛddhiśleṣebhyaḥ tu vikāropapatteḥ varṇavikārāḥ ||"}
+{"ref": "2.2.60", "chapter": "2.2", "dev": "ते विभक्त्यन्ताः पदम् ॥", "iast": "te vibhaktyantāḥ padam ||"}
+{"ref": "2.2.61", "chapter": "2.2", "dev": "व्यक्त्याकृतिजातिसंनिधोपचारात् संशयः ॥", "iast": "vyaktyākṛtijātisaṃnidhopacārāt saṃśayaḥ ||"}
+{"ref": "2.2.62", "chapter": "2.2", "dev": "या शब्दसमूहत्यागपरिग्रहसङ्ख्यावृद्ध्यपचयवर्णसमासानुबन्धानां व्यक्तोपचारात् व्यक्तिः ॥", "iast": "yā śabdasamūhatyāgaparigrahasaṅkhyāvṛddhyapacayavarṇasamāsānubandhānāṃ vyaktopacārāt vyaktiḥ ||"}
+{"ref": "2.2.63", "chapter": "2.2", "dev": "न तत् अनवस्थानात् ॥", "iast": "na tat anavasthānāt ||"}
+{"ref": "2.2.64", "chapter": "2.2", "dev": "सहचरणस्थानतादर्थ्यवृत्तमानधारणसामीप्ययोगसाधनाधिपत्येभ्यो ब्राह्मणमञ्चकटराजसक्तुचन्दनगङ्गाशाटकान्नपुरुषेष्व् अतद्भावे अपि तदुपचारः ॥", "iast": "sahacaraṇasthānatādarthyavṛttamānadhāraṇasāmīpyayogasādhanādhipatyebhyo brāhmaṇamañcakaṭarājasaktucandanagaṅgāśāṭakānnapuruṣeṣv atadbhāve api tadupacāraḥ ||"}
+{"ref": "2.2.65", "chapter": "2.2", "dev": "आकृतिः तदपेक्षत्वात् सत्त्वव्यवस्थानसिद्धेः ॥", "iast": "ākṛtiḥ tadapekṣatvāt sattvavyavasthānasiddheḥ ||"}
+{"ref": "2.2.66", "chapter": "2.2", "dev": "व्यक्त्याकृतियुक्ते अपि अप्रसङ्गात् प्रोक्षणादिनां मृद्गवके जातिः ॥", "iast": "vyaktyākṛtiyukte api aprasaṅgāt prokṣaṇādināṃ mṛdgavake jātiḥ ||"}
+{"ref": "2.2.67", "chapter": "2.2", "dev": "नाकृतिव्यक्त्यपेक्षत्वात् जात्यभिव्यक्तेः ॥", "iast": "nākṛtivyaktyapekṣatvāt jātyabhivyakteḥ ||"}
+{"ref": "2.2.68", "chapter": "2.2", "dev": "व्यक्त्याकृतिजातयः तु पदार्थः ॥", "iast": "vyaktyākṛtijātayaḥ tu padārthaḥ ||"}
+{"ref": "2.2.69", "chapter": "2.2", "dev": "व्यक्तिर् गुणविशेषाश्रयो मूर्तिः ॥", "iast": "vyaktir guṇaviśeṣāśrayo mūrtiḥ ||"}
+{"ref": "2.2.70", "chapter": "2.2", "dev": "आकृतिर् जातिलिङ्गाख्या ॥", "iast": "ākṛtir jātiliṅgākhyā ||"}
+{"ref": "2.2.71", "chapter": "2.2", "dev": "समानप्रसवात्मिका जातिः ॥", "iast": "samānaprasavātmikā jātiḥ ||"}
+{"ref": "3.1.1", "chapter": "3.1", "dev": "दर्शनस्पर्शनाभ्याम् एकार्थग्रहणात् ॥", "iast": "darśanasparśanābhyām ekārthagrahaṇāt ||"}
+{"ref": "3.1.2", "chapter": "3.1", "dev": "न विषयव्यवस्थानात् ॥", "iast": "na viṣayavyavasthānāt ||"}
+{"ref": "3.1.3", "chapter": "3.1", "dev": "तद्व्यवस्थानात् एवात्मसद्भावात् अप्रतिषेधः ॥", "iast": "tadvyavasthānāt evātmasadbhāvāt apratiṣedhaḥ ||"}
+{"ref": "3.1.4", "chapter": "3.1", "dev": "शरीरदाहे पातकाभावात् ॥", "iast": "śarīradāhe pātakābhāvāt ||"}
+{"ref": "3.1.5", "chapter": "3.1", "dev": "तदभावः सात्मकप्रदाहे अपि तन्नित्यत्वात् ॥", "iast": "tadabhāvaḥ sātmakapradāhe api tannityatvāt ||"}
+{"ref": "3.1.6", "chapter": "3.1", "dev": "न कार्याश्रयकर्तृवधात् ॥", "iast": "na kāryāśrayakartṛvadhāt ||"}
+{"ref": "3.1.7", "chapter": "3.1", "dev": "सव्यदृष्टस्य इतरेण प्रत्यभिज्ञानात् ॥", "iast": "savyadṛṣṭasya itareṇa pratyabhijñānāt ||"}
+{"ref": "3.1.8", "chapter": "3.1", "dev": "न एकस्मिन् नासास्थिव्यवहिते द्वित्वाभिमानात् ॥", "iast": "na ekasmin nāsāsthivyavahite dvitvābhimānāt ||"}
+{"ref": "3.1.9", "chapter": "3.1", "dev": "एकविनाशे द्वितीयाविनाशात् न एकत्वम् ॥", "iast": "ekavināśe dvitīyāvināśāt na ekatvam ||"}
+{"ref": "3.1.10", "chapter": "3.1", "dev": "अवयवनाशे अपि अवयव्युपलब्धेः अहेतुः ॥", "iast": "avayavanāśe api avayavyupalabdheḥ ahetuḥ ||"}
+{"ref": "3.1.11", "chapter": "3.1", "dev": "दृष्टान्तविरोधात् अप्रतिषेधः ॥", "iast": "dṛṣṭāntavirodhāt apratiṣedhaḥ ||"}
+{"ref": "3.1.12", "chapter": "3.1", "dev": "इन्द्रियान्तरविकारात् ॥", "iast": "indriyāntaravikārāt ||"}
+{"ref": "3.1.13", "chapter": "3.1", "dev": "न स्मृतेः स्मर्तव्यविषयत्वात् ॥", "iast": "na smṛteḥ smartavyaviṣayatvāt ||"}
+{"ref": "3.1.14", "chapter": "3.1", "dev": "तदात्मगुणसद्भावात् अप्रतिषेधः ॥", "iast": "tadātmaguṇasadbhāvāt apratiṣedhaḥ ||"}
+{"ref": "3.1.15", "chapter": "3.1", "dev": "नात्मप्रतिपत्तिहेतूनां मनसि सम्भवात् ॥", "iast": "nātmapratipattihetūnāṃ manasi sambhavāt ||"}
+{"ref": "3.1.16", "chapter": "3.1", "dev": "ज्ञातुर् ज्ञानसाधनोपपत्तेः संज्ञाभेदमात्रम् ॥", "iast": "jñātur jñānasādhanopapatteḥ saṃjñābhedamātram ||"}
+{"ref": "3.1.17", "chapter": "3.1", "dev": "नियमश्च निरनुमानः ॥", "iast": "niyamaśca niranumānaḥ ||"}
+{"ref": "3.1.18", "chapter": "3.1", "dev": "पूर्वाभ्यस्तस्मृत्यनुबन्धात् जातस्य हर्षभयशोकसम्प्रतिपत्तेः ॥", "iast": "pūrvābhyastasmṛtyanubandhāt jātasya harṣabhayaśokasampratipatteḥ ||"}
+{"ref": "3.1.19", "chapter": "3.1", "dev": "पद्मादिषु प्रबोधसम्मीलनविकारवत् तद्विकारः ॥", "iast": "padmādiṣu prabodhasammīlanavikāravat tadvikāraḥ ||"}
+{"ref": "3.1.20", "chapter": "3.1", "dev": "न उष्णशीतवर्षाकालनिमित्तत्वात् पञ्चात्मकविकाराणाम् ॥", "iast": "na uṣṇaśītavarṣākālanimittatvāt pañcātmakavikārāṇām ||"}
+{"ref": "3.1.21", "chapter": "3.1", "dev": "प्रेत्याहाराभ्यासकृतात् स्तन्याभिलाषात् ॥", "iast": "pretyāhārābhyāsakṛtāt stanyābhilāṣāt ||"}
+{"ref": "3.1.22", "chapter": "3.1", "dev": "अयसः अयस्कान्ताभिगमनवत् तदुपसर्पणम् ॥", "iast": "ayasaḥ ayaskāntābhigamanavat tadupasarpaṇam ||"}
+{"ref": "3.1.23", "chapter": "3.1", "dev": "नान्यत्र प्रवृत्त्यभावात् ॥", "iast": "nānyatra pravṛttyabhāvāt ||"}
+{"ref": "3.1.24", "chapter": "3.1", "dev": "वीतरागजन्मादर्शनात् ॥", "iast": "vītarāgajanmādarśanāt ||"}
+{"ref": "3.1.25", "chapter": "3.1", "dev": "सगुणद्रव्योत्पत्तिवत् तदुत्पत्तिः ॥", "iast": "saguṇadravyotpattivat tadutpattiḥ ||"}
+{"ref": "3.1.26", "chapter": "3.1", "dev": "न सङ्कल्पनिमित्तत्वात् रागादीनाम् ॥", "iast": "na saṅkalpanimittatvāt rāgādīnām ||"}
+{"ref": "3.1.27", "chapter": "3.1", "dev": "पार्थिवं गुणान्तरोपलब्धेः ॥", "iast": "pārthivaṃ guṇāntaropalabdheḥ ||"}
+{"ref": "3.1.28", "chapter": "3.1", "dev": "पार्थिवाप्यतैजसं तद्गुणोपलब्धेः ॥", "iast": "pārthivāpyataijasaṃ tadguṇopalabdheḥ ||"}
+{"ref": "3.1.29", "chapter": "3.1", "dev": "निःश्वासोच्छ्वासोपलब्धेश्चातुर्भौतिकम् ॥", "iast": "niḥśvāsocchvāsopalabdheścāturbhautikam ||"}
+{"ref": "3.1.30", "chapter": "3.1", "dev": "गन्धक्लेदपाकव्यूहावकाशदानेभ्यः पाञ्चभौतिकम् ॥", "iast": "gandhakledapākavyūhāvakāśadānebhyaḥ pāñcabhautikam ||"}
+{"ref": "3.1.31", "chapter": "3.1", "dev": "श्रुतिप्रामाण्यात् च ॥", "iast": "śrutiprāmāṇyāt ca ||"}
+{"ref": "3.1.32", "chapter": "3.1", "dev": "कृष्णसारे सति उपलम्भात् व्यतिरिच्य च उपलम्भात् संशयः ॥", "iast": "kṛṣṇasāre sati upalambhāt vyatiricya ca upalambhāt saṃśayaḥ ||"}
+{"ref": "3.1.33", "chapter": "3.1", "dev": "महदणुग्रहणात् ॥", "iast": "mahadaṇugrahaṇāt ||"}
+{"ref": "3.1.34", "chapter": "3.1", "dev": "रश्म्यर्थसन्निकर्षविशेषात् तद्ग्रहणम् ॥", "iast": "raśmyarthasannikarṣaviśeṣāt tadgrahaṇam ||"}
+{"ref": "3.1.35", "chapter": "3.1", "dev": "तदनुपलब्धेः अहेतुः ॥", "iast": "tadanupalabdheḥ ahetuḥ ||"}
+{"ref": "3.1.36", "chapter": "3.1", "dev": "नानुमीयमानस्य प्रत्यक्षतः अनुपलब्धिर् अभावहेतुः ॥", "iast": "nānumīyamānasya pratyakṣataḥ anupalabdhir abhāvahetuḥ ||"}
+{"ref": "3.1.37", "chapter": "3.1", "dev": "द्रव्यगुणधर्मभेदात् च उपलब्धिनियमः ॥", "iast": "dravyaguṇadharmabhedāt ca upalabdhiniyamaḥ ||"}
+{"ref": "3.1.38", "chapter": "3.1", "dev": "अनेकद्रव्यसमवायात् रूपविशेषात् च रूपोपलब्धिः ॥", "iast": "anekadravyasamavāyāt rūpaviśeṣāt ca rūpopalabdhiḥ ||"}
+{"ref": "3.1.39", "chapter": "3.1", "dev": "कर्मकारितश्च इन्द्रियाणां व्यूहः पुरुषार्थतन्त्रः ॥", "iast": "karmakāritaśca indriyāṇāṃ vyūhaḥ puruṣārthatantraḥ ||"}
+{"ref": "3.1.40", "chapter": "3.1", "dev": "मध्यन्दिनोल्काप्रकाशानुपलब्धिवत् तदनुपलब्धिः ॥", "iast": "madhyandinolkāprakāśānupalabdhivat tadanupalabdhiḥ ||"}
+{"ref": "3.1.41", "chapter": "3.1", "dev": "न रात्रौ अपि अनुपलब्धेः ॥", "iast": "na rātrau api anupalabdheḥ ||"}
+{"ref": "3.1.42", "chapter": "3.1", "dev": "बाह्यप्रकाशानुग्रहात् विषयोपलब्धेः अनभिव्यक्तितः अनुपलब्धिः ॥", "iast": "bāhyaprakāśānugrahāt viṣayopalabdheḥ anabhivyaktitaḥ anupalabdhiḥ ||"}
+{"ref": "3.1.43", "chapter": "3.1", "dev": "अभिव्यक्तौ चाभिभवात् ॥", "iast": "abhivyaktau cābhibhavāt ||"}
+{"ref": "3.1.44", "chapter": "3.1", "dev": "नक्तंचरनयनरश्मिदर्शनात् च ॥", "iast": "naktaṃcaranayanaraśmidarśanāt ca ||"}
+{"ref": "3.1.45", "chapter": "3.1", "dev": "अप्राप्यग्रहणं काचाभ्रपटलस्फटिकान्तरितोपलब्धेः ॥", "iast": "aprāpyagrahaṇaṃ kācābhrapaṭalasphaṭikāntaritopalabdheḥ ||"}
+{"ref": "3.1.46", "chapter": "3.1", "dev": "कुड्यान्तरितानुपलब्धेः अप्रतिषेधः ॥", "iast": "kuḍyāntaritānupalabdheḥ apratiṣedhaḥ ||"}
+{"ref": "3.1.47", "chapter": "3.1", "dev": "अप्रतीघातात् सन्निकर्षोपपत्तिः ॥", "iast": "apratīghātāt sannikarṣopapattiḥ ||"}
+{"ref": "3.1.48", "chapter": "3.1", "dev": "आदित्यरश्मेः स्फटिकान्तरिते अपि दाह्ये अविघातात् ॥", "iast": "ādityaraśmeḥ sphaṭikāntarite api dāhye avighātāt ||"}
+{"ref": "3.1.49", "chapter": "3.1", "dev": "न इतरेतरधर्मप्रसङ्गात् ॥", "iast": "na itaretaradharmaprasaṅgāt ||"}
+{"ref": "3.1.50", "chapter": "3.1", "dev": "आदर्शोदकयोः प्रसादस्वाभाव्यात् रूपोपलब्धिः ॥", "iast": "ādarśodakayoḥ prasādasvābhāvyāt rūpopalabdhiḥ ||"}
+{"ref": "3.1.51", "chapter": "3.1", "dev": "दृष्टानुमितानां हि नियोगप्रतिषेधानुपपत्तिः ॥", "iast": "dṛṣṭānumitānāṃ hi niyogapratiṣedhānupapattiḥ ||"}
+{"ref": "3.1.52", "chapter": "3.1", "dev": "स्थानान्यत्वे नानात्वात् अवयविनानास्थानत्वात् च संशयः ॥", "iast": "sthānānyatve nānātvāt avayavinānāsthānatvāt ca saṃśayaḥ ||"}
+{"ref": "3.1.53", "chapter": "3.1", "dev": "त्वग् अव्यतिरेकात् ॥", "iast": "tvag avyatirekāt ||"}
+{"ref": "3.1.54", "chapter": "3.1", "dev": "न युगपत् अर्थानुपलब्धेः ॥", "iast": "na yugapat arthānupalabdheḥ ||"}
+{"ref": "3.1.55", "chapter": "3.1", "dev": "विप्रतिषेधात् च न त्वक् एका ॥", "iast": "vipratiṣedhāt ca na tvak ekā ||"}
+{"ref": "3.1.56", "chapter": "3.1", "dev": "इन्द्रियार्थपञ्चत्वात् ॥", "iast": "indriyārthapañcatvāt ||"}
+{"ref": "3.1.57", "chapter": "3.1", "dev": "न तदर्थबहुत्वात् ॥", "iast": "na tadarthabahutvāt ||"}
+{"ref": "3.1.58", "chapter": "3.1", "dev": "गन्धत्वाद्यव्यतिरेकात् गन्धादीनामप्रतिषेधः ॥", "iast": "gandhatvādyavyatirekāt gandhādīnāmapratiṣedhaḥ ||"}
+{"ref": "3.1.59", "chapter": "3.1", "dev": "विषयत्वाव्यतिरेकात् एकत्वम् ॥", "iast": "viṣayatvāvyatirekāt ekatvam ||"}
+{"ref": "3.1.60", "chapter": "3.1", "dev": "न बुद्धिलक्षणाधिष्ठानगत्याकृतिजातिपञ्चत्वेभ्यः ॥", "iast": "na buddhilakṣaṇādhiṣṭhānagatyākṛtijātipañcatvebhyaḥ ||"}
+{"ref": "3.1.61", "chapter": "3.1", "dev": "भूतगुणविशेषोपलब्धेः तादात्म्यम् ॥", "iast": "bhūtaguṇaviśeṣopalabdheḥ tādātmyam ||"}
+{"ref": "3.1.62", "chapter": "3.1", "dev": "गन्धरसरूपस्पर्शशब्दानां स्पर्शपर्यन्ताः पृथिव्याः ॥", "iast": "gandharasarūpasparśaśabdānāṃ sparśaparyantāḥ pṛthivyāḥ ||"}
+{"ref": "3.1.63", "chapter": "3.1", "dev": "अप्तेजोवायूनां पूर्वं पूर्वम् अपोह्याकाशस्य उत्तरः ॥", "iast": "aptejovāyūnāṃ pūrvaṃ pūrvam apohyākāśasya uttaraḥ ||"}
+{"ref": "3.1.64", "chapter": "3.1", "dev": "न सर्वगुणानुपलब्धेः ॥", "iast": "na sarvaguṇānupalabdheḥ ||"}
+{"ref": "3.1.65", "chapter": "3.1", "dev": "एकैकश्येन उत्तरगुणासद्भावात् उत्तरोत्तराणां तदनुपलब्धिः ॥", "iast": "ekaikaśyena uttaraguṇāsadbhāvāt uttarottarāṇāṃ tadanupalabdhiḥ ||"}
+{"ref": "3.1.66", "chapter": "3.1", "dev": "विष्टं हि अपरं परेण ॥", "iast": "viṣṭaṃ hi aparaṃ pareṇa ||"}
+{"ref": "3.1.67", "chapter": "3.1", "dev": "न पार्थिवाप्ययोः प्रत्यक्षत्वात् ॥", "iast": "na pārthivāpyayoḥ pratyakṣatvāt ||"}
+{"ref": "3.1.68", "chapter": "3.1", "dev": "पूर्वपूर्वगुणोत्कर्षात् तत्तत् प्रधानम् ॥", "iast": "pūrvapūrvaguṇotkarṣāt tattat pradhānam ||"}
+{"ref": "3.1.69", "chapter": "3.1", "dev": "तद्ध्यवस्थानं तु भूयस्त्वात् ॥", "iast": "taddhyavasthānaṃ tu bhūyastvāt ||"}
+{"ref": "3.1.70", "chapter": "3.1", "dev": "सगुणानाम् इन्द्रियभावात् ॥", "iast": "saguṇānām indriyabhāvāt ||"}
+{"ref": "3.1.71", "chapter": "3.1", "dev": "तेन एव तस्याग्रहणात् च ॥", "iast": "tena eva tasyāgrahaṇāt ca ||"}
+{"ref": "3.1.72", "chapter": "3.1", "dev": "न शब्दगुणोपलब्धेः ॥", "iast": "na śabdaguṇopalabdheḥ ||"}
+{"ref": "3.1.73", "chapter": "3.1", "dev": "तदुपलब्धिर् इतरेतरद्रव्यगुणवैधर्म्यात् ॥", "iast": "tadupalabdhir itaretaradravyaguṇavaidharmyāt ||"}
+{"ref": "3.2.1", "chapter": "3.2", "dev": "कर्माकाशसाधर्म्यात् संशयः ॥", "iast": "karmākāśasādharmyāt saṃśayaḥ ||"}
+{"ref": "3.2.2", "chapter": "3.2", "dev": "विषयप्रत्यभिज्ञानात् ॥", "iast": "viṣayapratyabhijñānāt ||"}
+{"ref": "3.2.3", "chapter": "3.2", "dev": "साध्यसमत्वात् अहेतुः ॥", "iast": "sādhyasamatvāt ahetuḥ ||"}
+{"ref": "3.2.4", "chapter": "3.2", "dev": "न युगपत् अग्रहणात् ॥", "iast": "na yugapat agrahaṇāt ||"}
+{"ref": "3.2.5", "chapter": "3.2", "dev": "अप्रत्यभिज्ञाने च विनाशप्रसङ्गः ॥", "iast": "apratyabhijñāne ca vināśaprasaṅgaḥ ||"}
+{"ref": "3.2.6", "chapter": "3.2", "dev": "क्रमवृत्तित्वात् अयुगपत् ग्रहणम् ॥", "iast": "kramavṛttitvāt ayugapat grahaṇam ||"}
+{"ref": "3.2.7", "chapter": "3.2", "dev": "अप्रत्यभिज्ञानं च विषयान्तरव्यासङ्गात् ॥", "iast": "apratyabhijñānaṃ ca viṣayāntaravyāsaṅgāt ||"}
+{"ref": "3.2.8", "chapter": "3.2", "dev": "न गत्यभावात् ॥", "iast": "na gatyabhāvāt ||"}
+{"ref": "3.2.9", "chapter": "3.2", "dev": "स्फटिकान्यत्वाभिमानवत् तदन्यत्वाभिमानः ॥", "iast": "sphaṭikānyatvābhimānavat tadanyatvābhimānaḥ ||"}
+{"ref": "3.2.10", "chapter": "3.2", "dev": "स्फटिके अपि अपरापरोत्पत्तेः क्षणिकत्वात् व्यक्तीनाम् अहेतुः ॥", "iast": "sphaṭike api aparāparotpatteḥ kṣaṇikatvāt vyaktīnām ahetuḥ ||"}
+{"ref": "3.2.11", "chapter": "3.2", "dev": "नियमहेत्वभावात् यथादर्शनम् अभ्यनुज्ञा ॥", "iast": "niyamahetvabhāvāt yathādarśanam abhyanujñā ||"}
+{"ref": "3.2.12", "chapter": "3.2", "dev": "न उत्पत्तिविनाशकारणोपलब्धेः ॥", "iast": "na utpattivināśakāraṇopalabdheḥ ||"}
+{"ref": "3.2.13", "chapter": "3.2", "dev": "क्षीरविनाशे कारणानुपलब्धिवत् दध्युत्पत्तिवत् च तदुत्पत्तिः ॥", "iast": "kṣīravināśe kāraṇānupalabdhivat dadhyutpattivat ca tadutpattiḥ ||"}
+{"ref": "3.2.14", "chapter": "3.2", "dev": "लिङ्गतो ग्रहणात् नानुपलब्धिः ॥", "iast": "liṅgato grahaṇāt nānupalabdhiḥ ||"}
+{"ref": "3.2.15", "chapter": "3.2", "dev": "न पयसः परिणामगुणान्तरप्रादुर्भावात् ॥", "iast": "na payasaḥ pariṇāmaguṇāntaraprādurbhāvāt ||"}
+{"ref": "3.2.16", "chapter": "3.2", "dev": "व्यूहान्तरात् द्रव्यान्तरोत्पत्तिदर्शनं पूर्वद्रव्यनिवृत्तेः अनुमानम् ॥", "iast": "vyūhāntarāt dravyāntarotpattidarśanaṃ pūrvadravyanivṛtteḥ anumānam ||"}
+{"ref": "3.2.17", "chapter": "3.2", "dev": "क्वचित् विनाशकारणानुपलब्धेः क्वचित् च उपलब्धेः अनेकान्तः ॥", "iast": "kvacit vināśakāraṇānupalabdheḥ kvacit ca upalabdheḥ anekāntaḥ ||"}
+{"ref": "3.2.18", "chapter": "3.2", "dev": "न इन्द्रियार्थयोः तद्विनाशे अपि ज्ञानावस्थानात् ॥", "iast": "na indriyārthayoḥ tadvināśe api jñānāvasthānāt ||"}
+{"ref": "3.2.19", "chapter": "3.2", "dev": "युगपत् ज्ञानानुपलब्धेश्च न मनसः ॥", "iast": "yugapat jñānānupalabdheśca na manasaḥ ||"}
+{"ref": "3.2.20", "chapter": "3.2", "dev": "तत् आत्मगुणत्वे अपि तुल्यम् ॥", "iast": "tat ātmaguṇatve api tulyam ||"}
+{"ref": "3.2.21", "chapter": "3.2", "dev": "इन्द्रियैर् मनसः सन्निकर्षाभावात् तदनुत्पत्तिः ॥", "iast": "indriyair manasaḥ sannikarṣābhāvāt tadanutpattiḥ ||"}
+{"ref": "3.2.22", "chapter": "3.2", "dev": "न उत्पत्तिकारणानपदेशात् ॥", "iast": "na utpattikāraṇānapadeśāt ||"}
+{"ref": "3.2.23", "chapter": "3.2", "dev": "विनाशकारणानुपलब्धेश्चावस्थाने तन्नित्यत्वप्रसङ्गः ॥", "iast": "vināśakāraṇānupalabdheścāvasthāne tannityatvaprasaṅgaḥ ||"}
+{"ref": "3.2.24", "chapter": "3.2", "dev": "अनित्यत्वग्रहात् बुद्धेः बुद्ध्यन्तरात् विनाशः शब्दवत् ॥", "iast": "anityatvagrahāt buddheḥ buddhyantarāt vināśaḥ śabdavat ||"}
+{"ref": "3.2.25", "chapter": "3.2", "dev": "ज्ञानसमवेतात्मप्रदेशसन्निकर्षात् मनसः स्मृत्युत्पत्तेः न युगपत् उत्पत्तिः ॥", "iast": "jñānasamavetātmapradeśasannikarṣāt manasaḥ smṛtyutpatteḥ na yugapat utpattiḥ ||"}
+{"ref": "3.2.26", "chapter": "3.2", "dev": "नान्तःशरीरवृत्तित्वात् मनसः ॥", "iast": "nāntaḥśarīravṛttitvāt manasaḥ ||"}
+{"ref": "3.2.27", "chapter": "3.2", "dev": "साध्यत्वात् अहेतुः ॥", "iast": "sādhyatvāt ahetuḥ ||"}
+{"ref": "3.2.28", "chapter": "3.2", "dev": "स्मरतः शरीरधारणोपपत्तेः अप्रतिषेधः ॥", "iast": "smarataḥ śarīradhāraṇopapatteḥ apratiṣedhaḥ ||"}
+{"ref": "3.2.29", "chapter": "3.2", "dev": "न तद् आशुगतित्वान्मनसः ॥", "iast": "na tad āśugatitvānmanasaḥ ||"}
+{"ref": "3.2.30", "chapter": "3.2", "dev": "न स्मरणकालानियमात् ॥", "iast": "na smaraṇakālāniyamāt ||"}
+{"ref": "3.2.31", "chapter": "3.2", "dev": "आत्मप्रेरणयदृच्छाज्ञताभिश्च न संयोगविशेषः ॥", "iast": "ātmapreraṇayadṛcchājñatābhiśca na saṃyogaviśeṣaḥ ||"}
+{"ref": "3.2.32", "chapter": "3.2", "dev": "व्यासक्तमनसः पादव्यथनेन संयोगविशेषेण समानम् ॥", "iast": "vyāsaktamanasaḥ pādavyathanena saṃyogaviśeṣeṇa samānam ||"}
+{"ref": "3.2.33", "chapter": "3.2", "dev": "प्रणिधानलिङ्गादिज्ञानानाम् अयुगपद्भावात् अयुगपत्स्मरणम् ॥", "iast": "praṇidhānaliṅgādijñānānām ayugapadbhāvāt ayugapatsmaraṇam ||"}
+{"ref": "3.2.34", "chapter": "3.2", "dev": "ज्ञस्य इच्छाद्वेषनिमित्तत्वात् आरम्भनिवृत्त्योः ॥", "iast": "jñasya icchādveṣanimittatvāt ārambhanivṛttyoḥ ||"}
+{"ref": "3.2.35", "chapter": "3.2", "dev": "तल्लिङ्गत्वात् इच्छाद्वेषयोः पार्थिवाद्येषु अप्रतिषेधः ॥", "iast": "talliṅgatvāt icchādveṣayoḥ pārthivādyeṣu apratiṣedhaḥ ||"}
+{"ref": "3.2.36", "chapter": "3.2", "dev": "परश्वादिषु आरम्भनिवृत्तिदर्शनात् ॥", "iast": "paraśvādiṣu ārambhanivṛttidarśanāt ||"}
+{"ref": "3.2.37", "chapter": "3.2", "dev": "नियमानियमौ तु तद्विशेषकौ ॥", "iast": "niyamāniyamau tu tadviśeṣakau ||"}
+{"ref": "3.2.38", "chapter": "3.2", "dev": "यथोक्तहेतुत्वात् पारतन्त्र्यात् अकृताभ्यागमाच्च न मनसः ॥", "iast": "yathoktahetutvāt pāratantryāt akṛtābhyāgamācca na manasaḥ ||"}
+{"ref": "3.2.39", "chapter": "3.2", "dev": "परिशेषात् यथोक्तहेतूपपत्तेश्च ॥", "iast": "pariśeṣāt yathoktahetūpapatteśca ||"}
+{"ref": "3.2.40", "chapter": "3.2", "dev": "स्मरणं तु आत्मनो ज्ञस्वाभाव्यात् ॥", "iast": "smaraṇaṃ tu ātmano jñasvābhāvyāt ||"}
+{"ref": "3.2.41", "chapter": "3.2", "dev": "प्रणिधाननिबन्धाभ्यासलिङ्गलक्षणसादृश्यपरिग्रहाश्रयाश्रितसम्बन्धानन्तर्यवियोगैककार्यविरोधातिशयप्राप्तिव्यवधानसुखदुःखेच्छाद्वेषभयार्थित्वक्रियारागधर्माधर्मनिमित्तेभ्यः ॥", "iast": "praṇidhānanibandhābhyāsaliṅgalakṣaṇasādṛśyaparigrahāśrayāśritasambandhānantaryaviyogaikakāryavirodhātiśayaprāptivyavadhānasukhaduḥkhecchādveṣabhayārthitvakriyārāgadharmādharmanimittebhyaḥ ||"}
+{"ref": "3.2.42", "chapter": "3.2", "dev": "कर्मानवस्थायिग्रहणात् ॥", "iast": "karmānavasthāyigrahaṇāt ||"}
+{"ref": "3.2.43", "chapter": "3.2", "dev": "अव्यक्तग्रहणम् अनवस्थायित्वात् विद्युत्सम्पाते रूपाव्यक्तग्रहणवत् ॥", "iast": "avyaktagrahaṇam anavasthāyitvāt vidyutsampāte rūpāvyaktagrahaṇavat ||"}
+{"ref": "3.2.44", "chapter": "3.2", "dev": "हेतूपादानात् प्रतिषेद्धव्याभ्यनुज्ञा ॥", "iast": "hetūpādānāt pratiṣeddhavyābhyanujñā ||"}
+{"ref": "3.2.45", "chapter": "3.2", "dev": "न प्रदीपार्चिःसन्तत्यभिव्यक्तग्रहणवत् तद्ग्रहणम् ॥", "iast": "na pradīpārciḥsantatyabhivyaktagrahaṇavat tadgrahaṇam ||"}
+{"ref": "3.2.46", "chapter": "3.2", "dev": "द्रव्ये स्वगुणपरगुणोपलब्धेः संशयः ॥", "iast": "dravye svaguṇaparaguṇopalabdheḥ saṃśayaḥ ||"}
+{"ref": "3.2.47", "chapter": "3.2", "dev": "यावच्छरीरभावित्वात् रूपादीनाम् ॥", "iast": "yāvaccharīrabhāvitvāt rūpādīnām ||"}
+{"ref": "3.2.48", "chapter": "3.2", "dev": "न पाकजगुणान्तरोत्पत्तेः ॥", "iast": "na pākajaguṇāntarotpatteḥ ||"}
+{"ref": "3.2.49", "chapter": "3.2", "dev": "प्रतिद्वन्द्विसिद्धेः पाकजानाम् अप्रतिषेधः ॥", "iast": "pratidvandvisiddheḥ pākajānām apratiṣedhaḥ ||"}
+{"ref": "3.2.50", "chapter": "3.2", "dev": "शरीरव्यापित्वात् ॥", "iast": "śarīravyāpitvāt ||"}
+{"ref": "3.2.51", "chapter": "3.2", "dev": "न केशनखादिषु अनुपलब्धेः ॥", "iast": "na keśanakhādiṣu anupalabdheḥ ||"}
+{"ref": "3.2.52", "chapter": "3.2", "dev": "त्वक्पर्यन्तत्वात् शरीरस्य केशनखादिषु अप्रसङ्गः ॥", "iast": "tvakparyantatvāt śarīrasya keśanakhādiṣu aprasaṅgaḥ ||"}
+{"ref": "3.2.53", "chapter": "3.2", "dev": "शरीरगुणवैधर्म्यात् ॥", "iast": "śarīraguṇavaidharmyāt ||"}
+{"ref": "3.2.54", "chapter": "3.2", "dev": "न रूपादीनाम् इतरेतरवैधर्म्यात् ॥", "iast": "na rūpādīnām itaretaravaidharmyāt ||"}
+{"ref": "3.2.55", "chapter": "3.2", "dev": "ऐन्द्रियकत्वात् रूपादीनाम् अप्रतिषेधः ॥", "iast": "aindriyakatvāt rūpādīnām apratiṣedhaḥ ||"}
+{"ref": "3.2.56", "chapter": "3.2", "dev": "ज्ञानायौगपद्यात् एकं मनः ॥", "iast": "jñānāyaugapadyāt ekaṃ manaḥ ||"}
+{"ref": "3.2.57", "chapter": "3.2", "dev": "न युगपत् अनेकक्रियोपलब्धेः ॥", "iast": "na yugapat anekakriyopalabdheḥ ||"}
+{"ref": "3.2.58", "chapter": "3.2", "dev": "अलातचक्रदर्शनवत् तदुपलब्धिर् आशुसञ्चारात् ॥", "iast": "alātacakradarśanavat tadupalabdhir āśusañcārāt ||"}
+{"ref": "3.2.59", "chapter": "3.2", "dev": "यथोक्तहेतुत्वात् चाणु ॥", "iast": "yathoktahetutvāt cāṇu ||"}
+{"ref": "3.2.60", "chapter": "3.2", "dev": "पूर्वकृतफलानुबन्धात् तदुत्पत्तिः ॥", "iast": "pūrvakṛtaphalānubandhāt tadutpattiḥ ||"}
+{"ref": "3.2.61", "chapter": "3.2", "dev": "भूतेभ्यो मूर्त्युपादानवत् तदुपादानम् ॥", "iast": "bhūtebhyo mūrtyupādānavat tadupādānam ||"}
+{"ref": "3.2.62", "chapter": "3.2", "dev": "न साध्यसमत्वात् ॥", "iast": "na sādhyasamatvāt ||"}
+{"ref": "3.2.63", "chapter": "3.2", "dev": "न उत्पत्तिनिमित्तत्वात् मातापित्रोः ॥", "iast": "na utpattinimittatvāt mātāpitroḥ ||"}
+{"ref": "3.2.64", "chapter": "3.2", "dev": "तथाहारस्य ॥", "iast": "tathāhārasya ||"}
+{"ref": "3.2.65", "chapter": "3.2", "dev": "प्राप्तौ चानियमात् ॥", "iast": "prāptau cāniyamāt ||"}
+{"ref": "3.2.66", "chapter": "3.2", "dev": "शरीरोत्पत्तिनिमित्तवत् संयोगोत्पत्तिनिमित्तं कर्म ॥", "iast": "śarīrotpattinimittavat saṃyogotpattinimittaṃ karma ||"}
+{"ref": "3.2.67", "chapter": "3.2", "dev": "एतेनानियमः प्रत्युक्तः ॥", "iast": "etenāniyamaḥ pratyuktaḥ ||"}
+{"ref": "3.2.68", "chapter": "3.2", "dev": "तत् अदृष्टकारितम् इति चेत् पुनः तत्प्रसङ्गः अपवर्गे ॥", "iast": "tat adṛṣṭakāritam iti cet punaḥ tatprasaṅgaḥ apavarge ||"}
+{"ref": "3.2.69", "chapter": "3.2", "dev": "मनःकर्मनिमित्तत्वात् च संयोगाव्युच्छेदः ॥", "iast": "manaḥkarmanimittatvāt ca saṃyogāvyucchedaḥ ||"}
+{"ref": "3.2.70", "chapter": "3.2", "dev": "नित्यत्वप्रसङ्गश्च प्रायणानुपपत्तेः ॥", "iast": "nityatvaprasaṅgaśca prāyaṇānupapatteḥ ||"}
+{"ref": "3.2.71", "chapter": "3.2", "dev": "अणुश्यामतानित्यत्ववत् एतत् स्यात् ॥", "iast": "aṇuśyāmatānityatvavat etat syāt ||"}
+{"ref": "3.2.72", "chapter": "3.2", "dev": "नाकृताभ्यागमप्रसङ्गात् ॥", "iast": "nākṛtābhyāgamaprasaṅgāt ||"}
+{"ref": "4.1.1", "chapter": "4.1", "dev": "प्रवृत्तिर्यथोक्ता ॥", "iast": "pravṛttiryathoktā ||"}
+{"ref": "4.1.2", "chapter": "4.1", "dev": "तथा दोषाः ॥", "iast": "tathā doṣāḥ ||"}
+{"ref": "4.1.3", "chapter": "4.1", "dev": "त्रैराश्यं रागद्वेषमोहार्थान्तर्भावात् ॥", "iast": "trairāśyaṃ rāgadveṣamohārthāntarbhāvāt ||"}
+{"ref": "4.1.4", "chapter": "4.1", "dev": "न एकप्रत्यनीकभावात् ॥", "iast": "na ekapratyanīkabhāvāt ||"}
+{"ref": "4.1.5", "chapter": "4.1", "dev": "व्यभिचारादहेतुः ॥", "iast": "vyabhicārādahetuḥ ||"}
+{"ref": "4.1.6", "chapter": "4.1", "dev": "तेषां मोहः पापीयान् नामूढस्येतरोत्पत्तेः ॥", "iast": "teṣāṃ mohaḥ pāpīyān nāmūḍhasyetarotpatteḥ ||"}
+{"ref": "4.1.7", "chapter": "4.1", "dev": "निमित्तनैमित्तिकभावादर्थान्तरभावो दोषेभ्यः ॥", "iast": "nimittanaimittikabhāvādarthāntarabhāvo doṣebhyaḥ ||"}
+{"ref": "4.1.8", "chapter": "4.1", "dev": "न दोषलक्षणावरोधान्मोहस्य ॥", "iast": "na doṣalakṣaṇāvarodhānmohasya ||"}
+{"ref": "4.1.9", "chapter": "4.1", "dev": "निमित्तनैमित्तिकोपपत्तेश्च तुल्यजातीयानाम् अप्रतिषेधः ॥", "iast": "nimittanaimittikopapatteśca tulyajātīyānām apratiṣedhaḥ ||"}
+{"ref": "4.1.10", "chapter": "4.1", "dev": "आत्मनित्यत्वे प्रेत्यभावसिद्धिः ॥", "iast": "ātmanityatve pretyabhāvasiddhiḥ ||"}
+{"ref": "4.1.11", "chapter": "4.1", "dev": "व्यक्ताद् व्यक्तानाम् प्रत्यक्षप्रामाण्यात् ॥", "iast": "vyaktād vyaktānām pratyakṣaprāmāṇyāt ||"}
+{"ref": "4.1.12", "chapter": "4.1", "dev": "न घटाद् घटनिष्पत्तेः ॥", "iast": "na ghaṭād ghaṭaniṣpatteḥ ||"}
+{"ref": "4.1.13", "chapter": "4.1", "dev": "व्यक्ताद् घटनिष्पत्तेर् अप्रतिषेधः ॥", "iast": "vyaktād ghaṭaniṣpatter apratiṣedhaḥ ||"}
+{"ref": "4.1.14", "chapter": "4.1", "dev": "अभावाद् भावोत्पत्तिः नानुपमृद्य प्रादुर्भावात् ॥", "iast": "abhāvād bhāvotpattiḥ nānupamṛdya prādurbhāvāt ||"}
+{"ref": "4.1.15", "chapter": "4.1", "dev": "व्याघातादप्रयोगः ॥", "iast": "vyāghātādaprayogaḥ ||"}
+{"ref": "4.1.16", "chapter": "4.1", "dev": "न अतीतानागतयोः कारकशब्दप्रयोगात् ॥", "iast": "na atītānāgatayoḥ kārakaśabdaprayogāt ||"}
+{"ref": "4.1.17", "chapter": "4.1", "dev": "न विनष्टेभ्यो ऽनिष्पत्तेः ॥", "iast": "na vinaṣṭebhyo 'niṣpatteḥ ||"}
+{"ref": "4.1.18", "chapter": "4.1", "dev": "क्रमनिर्देशाद् अप्रतिषेधः ॥", "iast": "kramanirdeśād apratiṣedhaḥ ||"}
+{"ref": "4.1.19", "chapter": "4.1", "dev": "ईश्वरः कारणम् पुरुषकर्माफल्यदर्शनात् ॥", "iast": "īśvaraḥ kāraṇam puruṣakarmāphalyadarśanāt ||"}
+{"ref": "4.1.20", "chapter": "4.1", "dev": "न पुरुषकर्माभावे फलानिष्पत्तेः ॥", "iast": "na puruṣakarmābhāve phalāniṣpatteḥ ||"}
+{"ref": "4.1.21", "chapter": "4.1", "dev": "तत्कारितत्वाद् अहेतुः ॥", "iast": "tatkāritatvād ahetuḥ ||"}
+{"ref": "4.1.22", "chapter": "4.1", "dev": "अनिमित्ततो भावोत्पत्तिः कण्टकतैक्ष्ण्यादिदर्शनात् ॥", "iast": "animittato bhāvotpattiḥ kaṇṭakataikṣṇyādidarśanāt ||"}
+{"ref": "4.1.23", "chapter": "4.1", "dev": "अनिमित्तनिमित्तत्वान् नानिमित्ततः ॥", "iast": "animittanimittatvān nānimittataḥ ||"}
+{"ref": "4.1.24", "chapter": "4.1", "dev": "निमित्तानिमित्तयोर् अर्थान्तरभावाद् अप्रतिषेधः ॥", "iast": "nimittānimittayor arthāntarabhāvād apratiṣedhaḥ ||"}
+{"ref": "4.1.25", "chapter": "4.1", "dev": "सर्वम् अनित्यम् उत्पत्तिविनाशधर्मकत्वात् ॥", "iast": "sarvam anityam utpattivināśadharmakatvāt ||"}
+{"ref": "4.1.26", "chapter": "4.1", "dev": "न अनित्यतानित्यत्वात् ॥", "iast": "na anityatānityatvāt ||"}
+{"ref": "4.1.27", "chapter": "4.1", "dev": "तदनित्यत्वमग्नेर्दाह्यं विनाश्यानुविनाशवत् ॥", "iast": "tadanityatvamagnerdāhyaṃ vināśyānuvināśavat ||"}
+{"ref": "4.1.28", "chapter": "4.1", "dev": "नित्यस्याप्रत्याख्यानम् यथोपलब्धिव्यवस्थानात् ॥", "iast": "nityasyāpratyākhyānam yathopalabdhivyavasthānāt ||"}
+{"ref": "4.1.29", "chapter": "4.1", "dev": "सर्वं नित्यम् पञ्चभूतनित्यत्वात् ॥", "iast": "sarvaṃ nityam pañcabhūtanityatvāt ||"}
+{"ref": "4.1.30", "chapter": "4.1", "dev": "न उत्पत्तिविनाशकारणोपलब्धेः ॥", "iast": "na utpattivināśakāraṇopalabdheḥ ||"}
+{"ref": "4.1.31", "chapter": "4.1", "dev": "तल्लक्षणावरोधादप्रतिषेधः ॥", "iast": "tallakṣaṇāvarodhādapratiṣedhaḥ ||"}
+{"ref": "4.1.32", "chapter": "4.1", "dev": "न उत्पत्तितत्कारणोपलब्धेः ॥", "iast": "na utpattitatkāraṇopalabdheḥ ||"}
+{"ref": "4.1.33", "chapter": "4.1", "dev": "न व्यवस्थानुपपत्तेः ॥", "iast": "na vyavasthānupapatteḥ ||"}
+{"ref": "4.1.34", "chapter": "4.1", "dev": "सर्वं पृथग् भावलक्षणपृथक्त्वात् ॥", "iast": "sarvaṃ pṛthag bhāvalakṣaṇapṛthaktvāt ||"}
+{"ref": "4.1.35", "chapter": "4.1", "dev": "न अनेकलक्षणैरेकभावनिष्पत्तेः ॥", "iast": "na anekalakṣaṇairekabhāvaniṣpatteḥ ||"}
+{"ref": "4.1.36", "chapter": "4.1", "dev": "लक्षणव्यवस्थानादेवाप्रतिषेधः ॥", "iast": "lakṣaṇavyavasthānādevāpratiṣedhaḥ ||"}
+{"ref": "4.1.37", "chapter": "4.1", "dev": "सर्वम् अभावो भावेष्वितरेतराभावसिद्धेः ॥", "iast": "sarvam abhāvo bhāveṣvitaretarābhāvasiddheḥ ||"}
+{"ref": "4.1.38", "chapter": "4.1", "dev": "न स्वभावसिद्धेर्भावानाम् ॥", "iast": "na svabhāvasiddherbhāvānām ||"}
+{"ref": "4.1.39", "chapter": "4.1", "dev": "न स्वभावसिद्धिः आपेक्षिकत्वात् ॥", "iast": "na svabhāvasiddhiḥ āpekṣikatvāt ||"}
+{"ref": "4.1.40", "chapter": "4.1", "dev": "व्याहतत्वादयुक्तम् ॥", "iast": "vyāhatatvādayuktam ||"}
+{"ref": "4.1.41", "chapter": "4.1", "dev": "संख्यैकान्तासिद्धिः कारणानुपपत्त्युपपत्तिभ्याम् ॥", "iast": "saṃkhyaikāntāsiddhiḥ kāraṇānupapattyupapattibhyām ||"}
+{"ref": "4.1.42", "chapter": "4.1", "dev": "न कारणावयवाभावात् ॥", "iast": "na kāraṇāvayavābhāvāt ||"}
+{"ref": "4.1.43", "chapter": "4.1", "dev": "निरवयवत्वादहेतुः ॥", "iast": "niravayavatvādahetuḥ ||"}
+{"ref": "4.1.44", "chapter": "4.1", "dev": "सद्यः कालान्तरे च फलनिष्पत्तेः संशयः ॥", "iast": "sadyaḥ kālāntare ca phalaniṣpatteḥ saṃśayaḥ ||"}
+{"ref": "4.1.45", "chapter": "4.1", "dev": "न सद्यः कालान्तरोपभोग्यत्वात् ॥", "iast": "na sadyaḥ kālāntaropabhogyatvāt ||"}
+{"ref": "4.1.46", "chapter": "4.1", "dev": "कालान्तरेणानिष्पत्तिहेतुर्विनाशात् ॥", "iast": "kālāntareṇāniṣpattiheturvināśāt ||"}
+{"ref": "4.1.47", "chapter": "4.1", "dev": "प्राङ्निष्पत्तेर्वृक्षफलवत् तत्स्यात् ॥", "iast": "prāṅniṣpattervṛkṣaphalavat tatsyāt ||"}
+{"ref": "4.1.48", "chapter": "4.1", "dev": "नासन्न सन्न सदसत् सदसतोर् वैधर्म्यात् ॥", "iast": "nāsanna sanna sadasat sadasator vaidharmyāt ||"}
+{"ref": "4.1.49", "chapter": "4.1", "dev": "उत्पादव्ययदर्शनात् ॥", "iast": "utpādavyayadarśanāt ||"}
+{"ref": "4.1.50", "chapter": "4.1", "dev": "बुद्धिसिद्धं तु तदसत् ॥", "iast": "buddhisiddhaṃ tu tadasat ||"}
+{"ref": "4.1.51", "chapter": "4.1", "dev": "आश्रयव्यतिरेकाद् वृक्षफलोत्पत्तिवद् इत्यहेतुः ॥", "iast": "āśrayavyatirekād vṛkṣaphalotpattivad ityahetuḥ ||"}
+{"ref": "4.1.52", "chapter": "4.1", "dev": "प्रीतेरात्माश्रयत्वादप्रतिषेधः ॥", "iast": "prīterātmāśrayatvādapratiṣedhaḥ ||"}
+{"ref": "4.1.53", "chapter": "4.1", "dev": "न पुत्रपशुस्त्रीपरिच्छेदहिरण्यान्नादिफलनिर्देशात् ॥", "iast": "na putrapaśustrīparicchedahiraṇyānnādiphalanirdeśāt ||"}
+{"ref": "4.1.54", "chapter": "4.1", "dev": "तत्सम्बन्धात् फलनिष्पत्तेस्तेषु फलवदुपचारः ॥", "iast": "tatsambandhāt phalaniṣpattesteṣu phalavadupacāraḥ ||"}
+{"ref": "4.1.55", "chapter": "4.1", "dev": "विविधबाधनायोगाद् दुःखमेव जन्मोत्पत्तिः ॥", "iast": "vividhabādhanāyogād duḥkhameva janmotpattiḥ ||"}
+{"ref": "4.1.56", "chapter": "4.1", "dev": "न सुखस्याप्यन्तरालनिष्पत्तेः ॥", "iast": "na sukhasyāpyantarālaniṣpatteḥ ||"}
+{"ref": "4.1.57", "chapter": "4.1", "dev": "बाधनानिवृत्तेर् वेदयतः पर्येषणदोषाद् अप्रतिषेधः ॥", "iast": "bādhanānivṛtter vedayataḥ paryeṣaṇadoṣād apratiṣedhaḥ ||"}
+{"ref": "4.1.58", "chapter": "4.1", "dev": "दुःखविकल्पे सुखाभिमानाच्च ॥", "iast": "duḥkhavikalpe sukhābhimānācca ||"}
+{"ref": "4.1.59", "chapter": "4.1", "dev": "ऋणक्लेशप्रवृत्त्यनुबन्धाद् अपवर्गाभावः ॥", "iast": "ṛṇakleśapravṛttyanubandhād apavargābhāvaḥ ||"}
+{"ref": "4.1.60", "chapter": "4.1", "dev": "प्रधानशब्दानुपपत्तेर् गुणशब्देनानुवादो निन्दाप्रशंसोपपत्तेः ॥", "iast": "pradhānaśabdānupapatter guṇaśabdenānuvādo nindāpraśaṃsopapatteḥ ||"}
+{"ref": "4.1.61", "chapter": "4.1", "dev": "समारोपणादात्मन्यप्रतिषेधः ॥", "iast": "samāropaṇādātmanyapratiṣedhaḥ ||"}
+{"ref": "4.1.62", "chapter": "4.1", "dev": "पात्रचयान्तानुपपत्तेश्च फलाभावः ॥", "iast": "pātracayāntānupapatteśca phalābhāvaḥ ||"}
+{"ref": "4.1.63", "chapter": "4.1", "dev": "सुषुप्तस्य स्वप्नादर्शने क्लेशाभावादपवर्गः ॥", "iast": "suṣuptasya svapnādarśane kleśābhāvādapavargaḥ ||"}
+{"ref": "4.1.64", "chapter": "4.1", "dev": "न प्रवृत्तिः प्रतिसन्धानाय हीनक्लेशस्य ॥", "iast": "na pravṛttiḥ pratisandhānāya hīnakleśasya ||"}
+{"ref": "4.1.65", "chapter": "4.1", "dev": "न क्लेशसन्ततेः स्वाभाविकत्वात् ॥", "iast": "na kleśasantateḥ svābhāvikatvāt ||"}
+{"ref": "4.1.66", "chapter": "4.1", "dev": "प्रागुत्पत्तेर् अभावानित्यत्ववत् स्वाभाविके ऽप्यनित्यत्वम् ॥", "iast": "prāgutpatter abhāvānityatvavat svābhāvike 'pyanityatvam ||"}
+{"ref": "4.1.67", "chapter": "4.1", "dev": "अणुश्यामतानित्यत्ववद् वा ॥", "iast": "aṇuśyāmatānityatvavad vā ||"}
+{"ref": "4.1.68", "chapter": "4.1", "dev": "न सङ्कल्पनिमित्तत्वाच्च रागादीनाम् ॥", "iast": "na saṅkalpanimittatvācca rāgādīnām ||"}
+{"ref": "4.2.1", "chapter": "4.2", "dev": "दोषनिमित्तानां तत्त्वज्ञानादहङ्कारनिवृत्तिः ॥", "iast": "doṣanimittānāṃ tattvajñānādahaṅkāranivṛttiḥ ||"}
+{"ref": "4.2.2", "chapter": "4.2", "dev": "दोषनिमित्तं रूपादयो विषयः सङ्कल्पकृताः ॥", "iast": "doṣanimittaṃ rūpādayo viṣayaḥ saṅkalpakṛtāḥ ||"}
+{"ref": "4.2.3", "chapter": "4.2", "dev": "तन्निमित्तं त्ववयव्यभिमानः ॥", "iast": "tannimittaṃ tvavayavyabhimānaḥ ||"}
+{"ref": "4.2.4", "chapter": "4.2", "dev": "विद्याविद्याद्वैविध्यात् संशयः ॥", "iast": "vidyāvidyādvaividhyāt saṃśayaḥ ||"}
+{"ref": "4.2.5", "chapter": "4.2", "dev": "तदसंशयः पूर्वहेतुप्रसिद्धत्वात् ॥", "iast": "tadasaṃśayaḥ pūrvahetuprasiddhatvāt ||"}
+{"ref": "4.2.6", "chapter": "4.2", "dev": "वृत्त्यनुपपत्तेरपि तर्हि न संशयः ॥", "iast": "vṛttyanupapatterapi tarhi na saṃśayaḥ ||"}
+{"ref": "4.2.7", "chapter": "4.2", "dev": "कृत्स्नैकदेशावृत्तित्वाद् अवयवानाम् अवयव्यभावः ॥", "iast": "kṛtsnaikadeśāvṛttitvād avayavānām avayavyabhāvaḥ ||"}
+{"ref": "4.2.8", "chapter": "4.2", "dev": "तेषु चावृत्तेरवयव्यभावः ॥", "iast": "teṣu cāvṛtteravayavyabhāvaḥ ||"}
+{"ref": "4.2.9", "chapter": "4.2", "dev": "पृथक् चावयवेभ्यो ऽवृत्तेः ॥", "iast": "pṛthak cāvayavebhyo 'vṛtteḥ ||"}
+{"ref": "4.2.10", "chapter": "4.2", "dev": "न चावयव्यवयवाः ॥", "iast": "na cāvayavyavayavāḥ ||"}
+{"ref": "4.2.11", "chapter": "4.2", "dev": "एकस्मिन् भेदाभावाद् भेदशब्दप्रयोगानुपपत्तेरप्रश्नः ॥", "iast": "ekasmin bhedābhāvād bhedaśabdaprayogānupapatterapraśnaḥ ||"}
+{"ref": "4.2.12", "chapter": "4.2", "dev": "अवयवान्तरभावे ऽप्यवृत्तेरहेतुः ॥", "iast": "avayavāntarabhāve 'pyavṛtterahetuḥ ||"}
+{"ref": "4.2.13", "chapter": "4.2", "dev": "केशसमूहे तैमिरिकोपलब्धिवत् तदुपलब्धिः ॥", "iast": "keśasamūhe taimirikopalabdhivat tadupalabdhiḥ ||"}
+{"ref": "4.2.14", "chapter": "4.2", "dev": "स्वविषयानतिक्रमेणेन्द्रियस्य पटुमन्दभावाद्विषयग्रहणस्य तथाभाबो नाविषये प्रवृत्तिः ॥", "iast": "svaviṣayānatikrameṇendriyasya paṭumandabhāvādviṣayagrahaṇasya tathābhābo nāviṣaye pravṛttiḥ ||"}
+{"ref": "4.2.15", "chapter": "4.2", "dev": "अवयवावयविप्रसङ्गश्चैवम् आ प्रलयात् ॥", "iast": "avayavāvayaviprasaṅgaścaivam ā pralayāt ||"}
+{"ref": "4.2.16", "chapter": "4.2", "dev": "न प्रलयो ऽणुसद्भावात् ॥", "iast": "na pralayo 'ṇusadbhāvāt ||"}
+{"ref": "4.2.17", "chapter": "4.2", "dev": "परं वा त्रुटेः ॥", "iast": "paraṃ vā truṭeḥ ||"}
+{"ref": "4.2.18", "chapter": "4.2", "dev": "आकाशव्यतिभेदात् तदनुपपत्तिः ॥", "iast": "ākāśavyatibhedāt tadanupapattiḥ ||"}
+{"ref": "4.2.19", "chapter": "4.2", "dev": "आकाशासर्वगतत्वं वा ॥", "iast": "ākāśāsarvagatatvaṃ vā ||"}
+{"ref": "4.2.20", "chapter": "4.2", "dev": "अन्तर्बहिश्च कार्यद्रव्यस्य कारणान्तरवचनाद् अकार्ये तदभावः ॥", "iast": "antarbahiśca kāryadravyasya kāraṇāntaravacanād akārye tadabhāvaḥ ||"}
+{"ref": "4.2.21", "chapter": "4.2", "dev": "शब्दसंयोगविभावाच्च सर्वगतम् ॥", "iast": "śabdasaṃyogavibhāvācca sarvagatam ||"}
+{"ref": "4.2.22", "chapter": "4.2", "dev": "अव्यूहाविष्टम्भविभुत्वानि चाकाशधर्माः ॥", "iast": "avyūhāviṣṭambhavibhutvāni cākāśadharmāḥ ||"}
+{"ref": "4.2.23", "chapter": "4.2", "dev": "मूर्तिमतां च संस्थानोपपत्तेर् अवयवसद्भावः ॥", "iast": "mūrtimatāṃ ca saṃsthānopapatter avayavasadbhāvaḥ ||"}
+{"ref": "4.2.24", "chapter": "4.2", "dev": "संयोगोपपत्तेश्च ॥", "iast": "saṃyogopapatteśca ||"}
+{"ref": "4.2.25", "chapter": "4.2", "dev": "अनवस्थाकारित्वाद् अनवस्थानुपपत्तेश् चाप्रतिषेधः ॥", "iast": "anavasthākāritvād anavasthānupapatteś cāpratiṣedhaḥ ||"}
+{"ref": "4.2.26", "chapter": "4.2", "dev": "बुद्ध्या विवेचनात्तु भावानां याथात्म्यानुपलब्धिस्तन्त्वपकर्षणे पटसद्भावानुपलब्धिवत् तदनुपलब्धिः ॥", "iast": "buddhyā vivecanāttu bhāvānāṃ yāthātmyānupalabdhistantvapakarṣaṇe paṭasadbhāvānupalabdhivat tadanupalabdhiḥ ||"}
+{"ref": "4.2.27", "chapter": "4.2", "dev": "व्याहतत्वादहेतुः ॥", "iast": "vyāhatatvādahetuḥ ||"}
+{"ref": "4.2.28", "chapter": "4.2", "dev": "तदाश्रयत्वादपृथग्ग्रहणम् ॥", "iast": "tadāśrayatvādapṛthaggrahaṇam ||"}
+{"ref": "4.2.29", "chapter": "4.2", "dev": "प्रमाणतश्चार्थप्रतिपत्तेः ॥", "iast": "pramāṇataścārthapratipatteḥ ||"}
+{"ref": "4.2.30", "chapter": "4.2", "dev": "प्रमाणानुपपत्त्युपपत्तिभ्याम् ॥", "iast": "pramāṇānupapattyupapattibhyām ||"}
+{"ref": "4.2.31", "chapter": "4.2", "dev": "स्वप्नविषयाभिमानवदयं प्रमाणप्रमेयाभिमानः ॥", "iast": "svapnaviṣayābhimānavadayaṃ pramāṇaprameyābhimānaḥ ||"}
+{"ref": "4.2.32", "chapter": "4.2", "dev": "मायागन्धर्वनगरमृगतृष्णिकावद्वा ॥", "iast": "māyāgandharvanagaramṛgatṛṣṇikāvadvā ||"}
+{"ref": "4.2.33", "chapter": "4.2", "dev": "हेत्वभावादसिद्धिः ॥", "iast": "hetvabhāvādasiddhiḥ ||"}
+{"ref": "4.2.34", "chapter": "4.2", "dev": "स्मृतिसंकल्पवच्च स्वप्नविषयाभिमानः ॥", "iast": "smṛtisaṃkalpavacca svapnaviṣayābhimānaḥ ||"}
+{"ref": "4.2.35", "chapter": "4.2", "dev": "मिथ्योपलब्धेर् विनाशस्तत्त्वज्ञानात् स्वप्नविषयाभिमानप्रणाशवत् प्रतिबोधे ॥", "iast": "mithyopalabdher vināśastattvajñānāt svapnaviṣayābhimānapraṇāśavat pratibodhe ||"}
+{"ref": "4.2.36", "chapter": "4.2", "dev": "बुद्धेश्चैवं निमित्तसद्भावोपलम्भात् ॥", "iast": "buddheścaivaṃ nimittasadbhāvopalambhāt ||"}
+{"ref": "4.2.37", "chapter": "4.2", "dev": "तत्त्वप्रधानभेदाच्च मिथ्याबुद्धेर्द्वैविध्योपपत्तिः ॥", "iast": "tattvapradhānabhedācca mithyābuddherdvaividhyopapattiḥ ||"}
+{"ref": "4.2.38", "chapter": "4.2", "dev": "समाधिविशेषाभ्यासात् ॥", "iast": "samādhiviśeṣābhyāsāt ||"}
+{"ref": "4.2.39", "chapter": "4.2", "dev": "नार्थविशेषप्राबल्यात् ॥", "iast": "nārthaviśeṣaprābalyāt ||"}
+{"ref": "4.2.40", "chapter": "4.2", "dev": "क्षुदादिभिः प्रवर्तनाच्च ॥", "iast": "kṣudādibhiḥ pravartanācca ||"}
+{"ref": "4.2.41", "chapter": "4.2", "dev": "पूर्वकृतफलानुबन्धात् तदुत्पत्तिः ॥", "iast": "pūrvakṛtaphalānubandhāt tadutpattiḥ ||"}
+{"ref": "4.2.42", "chapter": "4.2", "dev": "अरण्यगुहापुलिनादिषु योगाभ्यासोपदेशः ॥", "iast": "araṇyaguhāpulinādiṣu yogābhyāsopadeśaḥ ||"}
+{"ref": "4.2.43", "chapter": "4.2", "dev": "अपवर्गे ऽप्येवं प्रसङ्गः ॥", "iast": "apavarge 'pyevaṃ prasaṅgaḥ ||"}
+{"ref": "4.2.44", "chapter": "4.2", "dev": "न निष्पन्नावश्यम्भावित्वात् ॥", "iast": "na niṣpannāvaśyambhāvitvāt ||"}
+{"ref": "4.2.45", "chapter": "4.2", "dev": "तदभावश्चापवर्गे ॥", "iast": "tadabhāvaścāpavarge ||"}
+{"ref": "4.2.46", "chapter": "4.2", "dev": "तदर्थं यमनियमाभ्यासात्मसंस्कारो योगाच्चाध्यात्मविध्युपायैः ॥", "iast": "tadarthaṃ yamaniyamābhyāsātmasaṃskāro yogāccādhyātmavidhyupāyaiḥ ||"}
+{"ref": "4.2.47", "chapter": "4.2", "dev": "ज्ञानग्रहणाभ्यासस् तद्विद्यैश्च सह संवादः ॥", "iast": "jñānagrahaṇābhyāsas tadvidyaiśca saha saṃvādaḥ ||"}
+{"ref": "4.2.48", "chapter": "4.2", "dev": "तं शिष्यगुरुसब्रह्मचारिविशिष्टश्रेयोऽर्थिभिर् अनसूयिभिर् अभ्युपेयात् ॥", "iast": "taṃ śiṣyagurusabrahmacāriviśiṣṭaśreyo'rthibhir anasūyibhir abhyupeyāt ||"}
+{"ref": "4.2.49", "chapter": "4.2", "dev": "प्रतिपक्षहीनम् अपि वा प्रयोजनार्थमर्थित्वे ॥", "iast": "pratipakṣahīnam api vā prayojanārthamarthitve ||"}
+{"ref": "4.2.50", "chapter": "4.2", "dev": "तत्त्वाध्यवसायसंरक्षणार्थं जल्पवितण्डे बीजप्ररोहसंरक्षणार्थं कण्टकशाखावरणवत् ॥", "iast": "tattvādhyavasāyasaṃrakṣaṇārthaṃ jalpavitaṇḍe bījaprarohasaṃrakṣaṇārthaṃ kaṇṭakaśākhāvaraṇavat ||"}
+{"ref": "4.2.51", "chapter": "4.2", "dev": "ताभ्यां विगृह्यकथनम् ॥", "iast": "tābhyāṃ vigṛhyakathanam ||"}
+{"ref": "5.1.1", "chapter": "5.1", "dev": "साधर्म्यवैधर्म्योत्कर्षापकर्षवर्ण्यावर्ण्यविकल्पसाध्यप्राप्त्यप्राप्तिप्रषङ्गप्रतिदृष्टान्तानुत्पत्तिसंशयप्रकरणहेत्वर्थापत्त्यविशेषोपपत्त्युपलब्ध्यनुपलब्धिनित्यानित्यकार्यसमाः ॥", "iast": "sādharmyavaidharmyotkarṣāpakarṣavarṇyāvarṇyavikalpasādhyaprāptyaprāptipraṣaṅgapratidṛṣṭāntānutpattisaṃśayaprakaraṇahetvarthāpattyaviśeṣopapattyupalabdhyanupalabdhinityānityakāryasamāḥ ||"}
+{"ref": "5.1.2", "chapter": "5.1", "dev": "साधर्म्यवैधर्म्याभ्यामुपसंहारे तद्धर्मविपर्ययोपपत्तेः साधर्म्यवैधर्म्यसमौ ॥", "iast": "sādharmyavaidharmyābhyāmupasaṃhāre taddharmaviparyayopapatteḥ sādharmyavaidharmyasamau ||"}
+{"ref": "5.1.3", "chapter": "5.1", "dev": "गोत्वाद् गोसिद्धिवत् तत्सिद्धिः ॥", "iast": "gotvād gosiddhivat tatsiddhiḥ ||"}
+{"ref": "5.1.4", "chapter": "5.1", "dev": "उत्कर्षसमादिजातिषट्कप्रकरणम् ॥", "iast": "utkarṣasamādijātiṣaṭkaprakaraṇam ||"}
+{"ref": "5.1.5", "chapter": "5.1", "dev": "साध्यदृष्टान्तयोर् धर्मविकल्पाद् उभयसाध्यत्वाच् चोत्कर्षापकर्षवर्ण्यविकल्पसाध्यसमाः ॥", "iast": "sādhyadṛṣṭāntayor dharmavikalpād ubhayasādhyatvāc cotkarṣāpakarṣavarṇyavikalpasādhyasamāḥ ||"}
+{"ref": "5.1.6", "chapter": "5.1", "dev": "किंचित्साधर्म्याद् उपसंहारसिद्धेर् वैधर्म्याद् अप्रतिषेधः ॥", "iast": "kiṃcitsādharmyād upasaṃhārasiddher vaidharmyād apratiṣedhaḥ ||"}
+{"ref": "5.1.7", "chapter": "5.1", "dev": "साध्यातिदेशाच्च दृष्टान्तोपपत्तेः ॥", "iast": "sādhyātideśācca dṛṣṭāntopapatteḥ ||"}
+{"ref": "5.1.8", "chapter": "5.1", "dev": "प्राप्य साध्यम् अप्राप्य वा हेतोः प्राप्त्याविशिष्टत्वाद् अप्राप्त्यासाधकत्वाच्च प्राप्त्यप्राप्तिसमौ ॥", "iast": "prāpya sādhyam aprāpya vā hetoḥ prāptyāviśiṣṭatvād aprāptyāsādhakatvācca prāptyaprāptisamau ||"}
+{"ref": "5.1.9", "chapter": "5.1", "dev": "घटादिनिष्पत्तिदर्शनात् पीडने चाभिचाराद् अप्रतिषेधः ॥", "iast": "ghaṭādiniṣpattidarśanāt pīḍane cābhicārād apratiṣedhaḥ ||"}
+{"ref": "5.1.10", "chapter": "5.1", "dev": "दृष्टान्तस्य कारणानपदेशात् प्रत्यवस्थानाच्च प्रतिदृष्टान्तेन प्रसङ्गप्रतिदृष्टान्तसमौ ॥", "iast": "dṛṣṭāntasya kāraṇānapadeśāt pratyavasthānācca pratidṛṣṭāntena prasaṅgapratidṛṣṭāntasamau ||"}
+{"ref": "5.1.11", "chapter": "5.1", "dev": "प्रदीपोपादानप्रसङ्गनिवृत्तिवत् तद्विनिवृत्तिः ॥", "iast": "pradīpopādānaprasaṅganivṛttivat tadvinivṛttiḥ ||"}
+{"ref": "5.1.12", "chapter": "5.1", "dev": "प्रतिदृष्टान्तहेतुत्वे च नाहेतुर्दृष्टान्तः ॥", "iast": "pratidṛṣṭāntahetutve ca nāheturdṛṣṭāntaḥ ||"}
+{"ref": "5.1.13", "chapter": "5.1", "dev": "प्रागुत्पत्तेः कारणाभावाद् अनुत्पत्तिसमः ॥", "iast": "prāgutpatteḥ kāraṇābhāvād anutpattisamaḥ ||"}
+{"ref": "5.1.14", "chapter": "5.1", "dev": "तथाभावादुत्पन्नस्य कारणोपपत्तेर्न कारणप्रतिषेधः ॥", "iast": "tathābhāvādutpannasya kāraṇopapatterna kāraṇapratiṣedhaḥ ||"}
+{"ref": "5.1.15", "chapter": "5.1", "dev": "सामान्यदृष्टान्तयोर् ऐन्द्रियकत्वे समाने नित्यानित्यसाधर्म्यात् संशयसमः ॥", "iast": "sāmānyadṛṣṭāntayor aindriyakatve samāne nityānityasādharmyāt saṃśayasamaḥ ||"}
+{"ref": "5.1.16", "chapter": "5.1", "dev": "साधर्म्यात्संशये न संशयो वैधर्म्यादुभयथा वा संशये ऽत्यन्तसंशयप्रसङ्गो नित्यत्वानभ्युपगमाच्च सामान्यस्याप्रतिषेधः ॥", "iast": "sādharmyātsaṃśaye na saṃśayo vaidharmyādubhayathā vā saṃśaye 'tyantasaṃśayaprasaṅgo nityatvānabhyupagamācca sāmānyasyāpratiṣedhaḥ ||"}
+{"ref": "5.1.17", "chapter": "5.1", "dev": "उभयसाधर्म्यात् प्रक्रियासिद्धेः प्रकरणसमः ॥", "iast": "ubhayasādharmyāt prakriyāsiddheḥ prakaraṇasamaḥ ||"}
+{"ref": "5.1.18", "chapter": "5.1", "dev": "प्रतिपक्षात् प्रकरणसिद्धेः प्रतिषेधानुपपत्तिः प्रतिपक्षोपपत्तेः ॥", "iast": "pratipakṣāt prakaraṇasiddheḥ pratiṣedhānupapattiḥ pratipakṣopapatteḥ ||"}
+{"ref": "5.1.19", "chapter": "5.1", "dev": "त्रैकाल्यासिद्धेर्हेतोरहेतुसमः ॥", "iast": "traikālyāsiddherhetorahetusamaḥ ||"}
+{"ref": "5.1.20", "chapter": "5.1", "dev": "न हेतुतः साध्यसिद्धेस् त्रैकाल्यास्सिद्धिः ॥", "iast": "na hetutaḥ sādhyasiddhes traikālyāssiddhiḥ ||"}
+{"ref": "5.1.21", "chapter": "5.1", "dev": "प्रतिषेधानुपपत्तेश्च प्रतिषेद्धव्याप्रतिषेधः ॥", "iast": "pratiṣedhānupapatteśca pratiṣeddhavyāpratiṣedhaḥ ||"}
+{"ref": "5.1.22", "chapter": "5.1", "dev": "अर्थापत्तितः प्रतिपक्षसिद्धेरर्थापत्तिसमः ॥", "iast": "arthāpattitaḥ pratipakṣasiddherarthāpattisamaḥ ||"}
+{"ref": "5.1.23", "chapter": "5.1", "dev": "अनुक्तस्यार्थापत्तेः पक्षहानेर् उपपत्तिर् अनुक्तत्वाद् अनैकान्तिकत्वाच् चार्थापत्तेः ॥", "iast": "anuktasyārthāpatteḥ pakṣahāner upapattir anuktatvād anaikāntikatvāc cārthāpatteḥ ||"}
+{"ref": "5.1.24", "chapter": "5.1", "dev": "एकधर्मोपपत्तेरविशेषे सर्वाविशेषप्रसङ्गात् सद्भावोपपत्तेः ॥", "iast": "ekadharmopapatteraviśeṣe sarvāviśeṣaprasaṅgāt sadbhāvopapatteḥ ||"}
+{"ref": "5.1.25", "chapter": "5.1", "dev": "अविशेषसमः ॥", "iast": "aviśeṣasamaḥ ||"}
+{"ref": "5.1.26", "chapter": "5.1", "dev": "क्वचिद्धर्मानुपपत्तेः क्वचिच्चोपपत्तेः प्रतिषेधाभावः ॥", "iast": "kvaciddharmānupapatteḥ kvaciccopapatteḥ pratiṣedhābhāvaḥ ||"}
+{"ref": "5.1.27", "chapter": "5.1", "dev": "उभयोकारणोपपत्तेर् उपपत्तिसमः ॥", "iast": "ubhayokāraṇopapatter upapattisamaḥ ||"}
+{"ref": "5.1.28", "chapter": "5.1", "dev": "उअपपत्तिकारणाभ्यनिञ्जानाद् अप्रतिषेधः ॥", "iast": "uapapattikāraṇābhyaniñjānād apratiṣedhaḥ ||"}
+{"ref": "5.1.29", "chapter": "5.1", "dev": "निर्दिष्टकारणाभावे ऽप्युपलम्भादुपलब्धिसमः ॥", "iast": "nirdiṣṭakāraṇābhāve 'pyupalambhādupalabdhisamaḥ ||"}
+{"ref": "5.1.30", "chapter": "5.1", "dev": "कारणान्तरादपि तद्धर्मोपपत्तेर् अप्रतिषेधः ॥", "iast": "kāraṇāntarādapi taddharmopapatter apratiṣedhaḥ ||"}
+{"ref": "5.1.31", "chapter": "5.1", "dev": "तदनुपलब्धेर् अनुपलम्भाद् अभावसिद्धौ तद्विपरीतोपपत्तेर् अनुपलब्धिसमः ॥", "iast": "tadanupalabdher anupalambhād abhāvasiddhau tadviparītopapatter anupalabdhisamaḥ ||"}
+{"ref": "5.1.32", "chapter": "5.1", "dev": "अनुपलम्भात्मकत्वाद् अनुपलब्धेर् अहेतुः ॥", "iast": "anupalambhātmakatvād anupalabdher ahetuḥ ||"}
+{"ref": "5.1.33", "chapter": "5.1", "dev": "ज्ञानविकल्पानां च भावाभावसंवेदनाद् अध्यात्मम् ॥", "iast": "jñānavikalpānāṃ ca bhāvābhāvasaṃvedanād adhyātmam ||"}
+{"ref": "5.1.34", "chapter": "5.1", "dev": "साधर्म्यात्तुल्यधर्मोपपत्तेः सर्वानित्यत्वप्रसङ्गादनित्यसमः ॥", "iast": "sādharmyāttulyadharmopapatteḥ sarvānityatvaprasaṅgādanityasamaḥ ||"}
+{"ref": "5.1.35", "chapter": "5.1", "dev": "साधर्म्यादसिद्धेः प्रतिषेधासिद्धिः प्रतिषेध्यसाधर्म्याच्च ॥", "iast": "sādharmyādasiddheḥ pratiṣedhāsiddhiḥ pratiṣedhyasādharmyācca ||"}
+{"ref": "5.1.36", "chapter": "5.1", "dev": "दृष्टान्ते च साध्यसाधनभावेन प्रज्ञातस्य धर्मस्य तस्य चोभयथा भावान्नाविशेषः ॥", "iast": "dṛṣṭānte ca sādhyasādhanabhāvena prajñātasya dharmasya tasya cobhayathā bhāvānnāviśeṣaḥ ||"}
+{"ref": "5.1.37", "chapter": "5.1", "dev": "नित्यमनित्यभावादनित्ये नित्यत्वोपपत्तेर्नित्यसमः ॥", "iast": "nityamanityabhāvādanitye nityatvopapatternityasamaḥ ||"}
+{"ref": "5.1.38", "chapter": "5.1", "dev": "प्रतिषेध्ये नित्यमनित्यभावादनित्ये ऽनित्यत्वोपपत्तेः प्रतिषेधाभावः ॥", "iast": "pratiṣedhye nityamanityabhāvādanitye 'nityatvopapatteḥ pratiṣedhābhāvaḥ ||"}
+{"ref": "5.1.39", "chapter": "5.1", "dev": "प्रयत्नकार्यानेकत्वात् कार्यसमः ॥", "iast": "prayatnakāryānekatvāt kāryasamaḥ ||"}
+{"ref": "5.1.40", "chapter": "5.1", "dev": "कार्यान्यत्वे प्रयत्नाहेतुत्वम् अनुपलब्धिकारणोपपत्तेः ॥", "iast": "kāryānyatve prayatnāhetutvam anupalabdhikāraṇopapatteḥ ||"}
+{"ref": "5.1.41", "chapter": "5.1", "dev": "प्रतिषेधे ऽपि समानदोषः ॥", "iast": "pratiṣedhe 'pi samānadoṣaḥ ||"}
+{"ref": "5.1.42", "chapter": "5.1", "dev": "सर्वत्रैवम् ॥", "iast": "sarvatraivam ||"}
+{"ref": "5.1.43", "chapter": "5.1", "dev": "प्रतिषेधविप्रतिषेधे प्रतिषेधदोषवद् दोषः ॥", "iast": "pratiṣedhavipratiṣedhe pratiṣedhadoṣavad doṣaḥ ||"}
+{"ref": "5.1.44", "chapter": "5.1", "dev": "प्रतिषेधं सदोषमभ्युपेत्य प्रतिषेधविप्रतिषेधे समानो दोषप्रसङ्गो मतानुज्ञा ॥", "iast": "pratiṣedhaṃ sadoṣamabhyupetya pratiṣedhavipratiṣedhe samāno doṣaprasaṅgo matānujñā ||"}
+{"ref": "5.1.45", "chapter": "5.1", "dev": "स्वपक्षलक्षणापेक्षोपपत्त्युपसंहारे हेतुनिर्देशे परपक्षदोषाभ्युपगमात् समानो दोष इति ॥", "iast": "svapakṣalakṣaṇāpekṣopapattyupasaṃhāre hetunirdeśe parapakṣadoṣābhyupagamāt samāno doṣa iti ||"}
+{"ref": "5.2.1", "chapter": "5.2", "dev": "प्रतिज्ञाहानिः प्रतिज्ञान्तरं प्रतिज्ञाविरोधः प्रतिज्ञासंन्यासो हेत्वन्तरम् अर्थान्तरं निरर्थकम् अविज्ञातार्थम् अपार्थकम् अप्राप्तकालं न्यूनम् अधिकं पुनरुक्तम् अननुभाषणम् अज्ञानम् अप्रतिभा विक्षेपो मतानुज्ञा पर्यनुयोज्योपेक्षणं निरनुयोज्यानुयोगो ऽपसिद्धान्तो हेत्वाभासाश्च निग्रहस्थानानि ॥", "iast": "pratijñāhāniḥ pratijñāntaraṃ pratijñāvirodhaḥ pratijñāsaṃnyāso hetvantaram arthāntaraṃ nirarthakam avijñātārtham apārthakam aprāptakālaṃ nyūnam adhikaṃ punaruktam ananubhāṣaṇam ajñānam apratibhā vikṣepo matānujñā paryanuyojyopekṣaṇaṃ niranuyojyānuyogo 'pasiddhānto hetvābhāsāśca nigrahasthānāni ||"}
+{"ref": "5.2.2", "chapter": "5.2", "dev": "प्रतिदृष्टान्तधर्माभ्यनुज्ञा स्वदृष्टान्ते प्रतिज्ञाहानिः ॥", "iast": "pratidṛṣṭāntadharmābhyanujñā svadṛṣṭānte pratijñāhāniḥ ||"}
+{"ref": "5.2.3", "chapter": "5.2", "dev": "प्रतिज्ञातार्थप्रतिषेधधर्मविकल्पात् तदर्थनिर्देशः प्रतिज्ञान्तरम् ॥", "iast": "pratijñātārthapratiṣedhadharmavikalpāt tadarthanirdeśaḥ pratijñāntaram ||"}
+{"ref": "5.2.4", "chapter": "5.2", "dev": "प्रतिज्ञाहेत्वोर्विरोधः प्रतिज्ञाविरोधः ॥", "iast": "pratijñāhetvorvirodhaḥ pratijñāvirodhaḥ ||"}
+{"ref": "5.2.5", "chapter": "5.2", "dev": "पक्षप्रतिषेधे प्रतिज्ञातार्थापनयनं प्रतिज्ञासंन्यासः ॥", "iast": "pakṣapratiṣedhe pratijñātārthāpanayanaṃ pratijñāsaṃnyāsaḥ ||"}
+{"ref": "5.2.6", "chapter": "5.2", "dev": "अविशेषोक्ते हेतौ प्रतिषिद्धे विशेषमिच्छतो हेत्वन्तरम् ॥", "iast": "aviśeṣokte hetau pratiṣiddhe viśeṣamicchato hetvantaram ||"}
+{"ref": "5.2.7", "chapter": "5.2", "dev": "प्रकृतादर्थाद् अप्रतिसम्बद्धार्थम् अर्थान्तरम् ॥", "iast": "prakṛtādarthād apratisambaddhārtham arthāntaram ||"}
+{"ref": "5.2.8", "chapter": "5.2", "dev": "वर्णक्रमनिर्देशवन्निरर्थकम् ॥", "iast": "varṇakramanirdeśavannirarthakam ||"}
+{"ref": "5.2.9", "chapter": "5.2", "dev": "परिषत्प्रतिवादिभ्यां त्रिरभिहितम् अप्य् अविज्ञातम् अविज्ञातार्थम् ॥", "iast": "pariṣatprativādibhyāṃ trirabhihitam apy avijñātam avijñātārtham ||"}
+{"ref": "5.2.10", "chapter": "5.2", "dev": "पौर्वापर्यायोगाद् अप्रतिसम्बद्धार्थम् अपार्थकम् ॥", "iast": "paurvāparyāyogād apratisambaddhārtham apārthakam ||"}
+{"ref": "5.2.11", "chapter": "5.2", "dev": "अवयवविपर्यासवचनम् अप्राप्तकालम् ॥", "iast": "avayavaviparyāsavacanam aprāptakālam ||"}
+{"ref": "5.2.12", "chapter": "5.2", "dev": "हीनम् अन्यतमेनाप्यवयवेन न्यूनम् ॥", "iast": "hīnam anyatamenāpyavayavena nyūnam ||"}
+{"ref": "5.2.13", "chapter": "5.2", "dev": "हेतूदाहरणाधिकम् अधिकम् ॥", "iast": "hetūdāharaṇādhikam adhikam ||"}
+{"ref": "5.2.14", "chapter": "5.2", "dev": "शब्दार्थयोः पुनर्वचनं पुनरुक्तम् अन्यत्रानुवादात् ॥", "iast": "śabdārthayoḥ punarvacanaṃ punaruktam anyatrānuvādāt ||"}
+{"ref": "5.2.15", "chapter": "5.2", "dev": "अनुवादे तु अपुनरुक्तं शब्दाभ्यासात् अर्थविशेषोपपत्तेः ॥", "iast": "anuvāde tu apunaruktaṃ śabdābhyāsāt arthaviśeṣopapatteḥ ||"}
+{"ref": "5.2.16", "chapter": "5.2", "dev": "अर्थात् आपन्नस्य स्वशब्देन पुनर्वचनम् ॥", "iast": "arthāt āpannasya svaśabdena punarvacanam ||"}
+{"ref": "5.2.17", "chapter": "5.2", "dev": "विज्ञातस्य परिषदा त्रिर् अभिहितस्यापि अप्रत्युच्चारणम् अननुभाषणम् ॥", "iast": "vijñātasya pariṣadā trir abhihitasyāpi apratyuccāraṇam ananubhāṣaṇam ||"}
+{"ref": "5.2.18", "chapter": "5.2", "dev": "अविज्ञातं चाज्ञानम् ॥", "iast": "avijñātaṃ cājñānam ||"}
+{"ref": "5.2.19", "chapter": "5.2", "dev": "उत्तरस्याप्रतिपत्तिर् अप्रतिभा ॥", "iast": "uttarasyāpratipattir apratibhā ||"}
+{"ref": "5.2.20", "chapter": "5.2", "dev": "कार्यव्यासङ्गात् कथाविच्छेदो विक्षेपः ॥", "iast": "kāryavyāsaṅgāt kathāvicchedo vikṣepaḥ ||"}
+{"ref": "5.2.21", "chapter": "5.2", "dev": "स्वपक्षे दोषाभ्युपगमात् परपक्षे दोषप्रसङ्गो मतानुज्ञा ॥", "iast": "svapakṣe doṣābhyupagamāt parapakṣe doṣaprasaṅgo matānujñā ||"}
+{"ref": "5.2.22", "chapter": "5.2", "dev": "निग्रहस्थानप्राप्तस्यानिग्रहः पर्यनुयोज्योपेक्षणम् ॥", "iast": "nigrahasthānaprāptasyānigrahaḥ paryanuyojyopekṣaṇam ||"}
+{"ref": "5.2.23", "chapter": "5.2", "dev": "अनिग्रहस्थाने निग्रहस्थानाभियोगो निरनुयोज्यानुयोगः ॥", "iast": "anigrahasthāne nigrahasthānābhiyogo niranuyojyānuyogaḥ ||"}
+{"ref": "5.2.24", "chapter": "5.2", "dev": "सिद्धान्तम् अभ्युपेत्यानियमात् कथाप्रसङ्गः अपसिद्धान्तः ॥", "iast": "siddhāntam abhyupetyāniyamāt kathāprasaṅgaḥ apasiddhāntaḥ ||"}
+{"ref": "5.2.25", "chapter": "5.2", "dev": "हेत्वाभासाश्च यथोक्ताः ॥", "iast": "hetvābhāsāśca yathoktāḥ ||"}

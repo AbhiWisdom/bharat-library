@@ -1,0 +1,28 @@
+{
+ "id": "sd-raghavendra",
+ "title": "Raghavendra",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 61,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "3",
+   "count": 29,
+   "name": "kRRiShNachAritramanjarI"
+  },
+  {
+   "key": "4",
+   "count": 32,
+   "name": "mahAbhAratatAtparyanirNayabhAvasangrahaH"
+  }
+ ]
+}

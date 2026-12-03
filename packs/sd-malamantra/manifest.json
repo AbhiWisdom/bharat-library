@@ -1,0 +1,98 @@
+{
+ "id": "sd-malamantra",
+ "title": "Malamantra stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 203,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 21,
+   "name": "dakShiNakAlIkhaDgamAlAstotram"
+  },
+  {
+   "key": "5",
+   "count": 1,
+   "name": "bAlAhRRidayam3"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "bhuvaneshvarIshuddhashaktikhaDgamAlA"
+  },
+  {
+   "key": "7",
+   "count": 25,
+   "name": "gaNDabheruNDanRRisiMhamAlAmantravidhiH"
+  },
+  {
+   "key": "9",
+   "count": 21,
+   "name": "lakShmInRRisiMhamAlAmantraH3"
+  },
+  {
+   "key": "15",
+   "count": 15,
+   "name": "mahAgaNapatimUlamantrapadamAlAstotram"
+  },
+  {
+   "key": "19",
+   "count": 1,
+   "name": "aShTalakShmImAlAmantram"
+  },
+  {
+   "key": "20",
+   "count": 32,
+   "name": "lakShmIhayavadanaratnamAlAstotram"
+  },
+  {
+   "key": "21",
+   "count": 11,
+   "name": "ambAnavamaNimAlA"
+  },
+  {
+   "key": "22",
+   "count": 4,
+   "name": "chitramAlAmantram"
+  },
+  {
+   "key": "23",
+   "count": 5,
+   "name": "puruShottamamAlAstotram"
+  },
+  {
+   "key": "24",
+   "count": 4,
+   "name": "mahAmRRityunjayamAlAmantraH"
+  },
+  {
+   "key": "29",
+   "count": 1,
+   "name": "sudarshanamAlAmantrastotram"
+  },
+  {
+   "key": "30",
+   "count": 6,
+   "name": "subrahmaNyaprasannamAlAmantram"
+  },
+  {
+   "key": "31",
+   "count": 29,
+   "name": "subrahmaNyamAlAmantraH"
+  },
+  {
+   "key": "33",
+   "count": 18,
+   "name": "harinAmamAlA"
+  }
+ ]
+}

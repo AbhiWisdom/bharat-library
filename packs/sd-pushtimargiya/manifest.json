@@ -1,0 +1,178 @@
+{
+ "id": "sd-pushtimargiya",
+ "title": "Pushtimargiya",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 375,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 7,
+   "name": "aShTapadI"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "garvApahArAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "gokulanAthAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "gokuleshadvAtriMshannAmAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "gokuleshAShTakam4"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "gopAlalAlAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "gopIjanavallabhAShTakam2"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "pAdukAShTakam"
+  },
+  {
+   "key": "9",
+   "count": 8,
+   "name": "bAlakRRiShNaprArthanAShTakam"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "bAlakRRiShNAShTakam"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "bAlakRRiShNAShTakam2"
+  },
+  {
+   "key": "13",
+   "count": 8,
+   "name": "bAlalIlAShTakam"
+  },
+  {
+   "key": "14",
+   "count": 9,
+   "name": "mukundarAyAShTakam"
+  },
+  {
+   "key": "15",
+   "count": 9,
+   "name": "yamunAShTakam2"
+  },
+  {
+   "key": "16",
+   "count": 8,
+   "name": "rAdhAShTakam2"
+  },
+  {
+   "key": "17",
+   "count": 9,
+   "name": "vallabhasharaNAShTakam"
+  },
+  {
+   "key": "18",
+   "count": 8,
+   "name": "vallabhAShTakam1"
+  },
+  {
+   "key": "19",
+   "count": 8,
+   "name": "vallabhAShTakam2"
+  },
+  {
+   "key": "20",
+   "count": 8,
+   "name": "vallabhAShTakam3"
+  },
+  {
+   "key": "21",
+   "count": 9,
+   "name": "vallabhAShTakam4"
+  },
+  {
+   "key": "22",
+   "count": 9,
+   "name": "vaishvAnarAShTakam"
+  },
+  {
+   "key": "23",
+   "count": 31,
+   "name": "gokuleshAShTottarashatanAmastotram"
+  },
+  {
+   "key": "24",
+   "count": 15,
+   "name": "vallabhagItam"
+  },
+  {
+   "key": "26",
+   "count": 10,
+   "name": "vallabhastotram"
+  },
+  {
+   "key": "27",
+   "count": 22,
+   "name": "sudarshanakavacham4"
+  },
+  {
+   "key": "29",
+   "count": 18,
+   "name": "chaturashItivaiShNavanAmAvalIstotram"
+  },
+  {
+   "key": "30",
+   "count": 15,
+   "name": "tAtparyabodhaH"
+  },
+  {
+   "key": "31",
+   "count": 6,
+   "name": "naivedyasamarpaNaprArthanA"
+  },
+  {
+   "key": "32",
+   "count": 8,
+   "name": "panchAkSharamantragarbhastotram"
+  },
+  {
+   "key": "33",
+   "count": 8,
+   "name": "mangalAcharaNam3"
+  },
+  {
+   "key": "34",
+   "count": 37,
+   "name": "vijnaptishlokAH"
+  },
+  {
+   "key": "35",
+   "count": 27,
+   "name": "sannAmabhUShaNastotram"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "sd-vishnu-misc",
+ "title": "Vishnu Misc stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 458,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 12,
+   "name": "karpuuraarati"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "badarInAtha8"
+  },
+  {
+   "key": "3",
+   "count": 18,
+   "name": "hayagrIvAShTottarashatanAmastotram"
+  },
+  {
+   "key": "4",
+   "count": 12,
+   "name": "garuDadhvaja"
+  },
+  {
+   "key": "5",
+   "count": 24,
+   "name": "narasiMhamantrarAjastotram"
+  },
+  {
+   "key": "6",
+   "count": 77,
+   "name": "bhArgavakavacham"
+  },
+  {
+   "key": "7",
+   "count": 41,
+   "name": "trailokyamangalakavacham"
+  },
+  {
+   "key": "8",
+   "count": 73,
+   "name": "shAlagrAmakavacham"
+  },
+  {
+   "key": "9",
+   "count": 1,
+   "name": "sumangala"
+  },
+  {
+   "key": "10",
+   "count": 10,
+   "name": "tIrthasnAnaphalapradamviShNustotramNP"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "varadarajapancharatnam"
+  },
+  {
+   "key": "12",
+   "count": 8,
+   "name": "bAlarakShA"
+  },
+  {
+   "key": "14",
+   "count": 49,
+   "name": "mAngalyastava"
+  },
+  {
+   "key": "15",
+   "count": 8,
+   "name": "garbhastuti"
+  },
+  {
+   "key": "17",
+   "count": 10,
+   "name": "phaNIndrakShmAbhRitstotram"
+  },
+  {
+   "key": "18",
+   "count": 6,
+   "name": "laghu_vAyu_stuti"
+  },
+  {
+   "key": "19",
+   "count": 45,
+   "name": "vAyu_stuti"
+  },
+  {
+   "key": "20",
+   "count": 36,
+   "name": "shAlagrAmastotram"
+  },
+  {
+   "key": "21",
+   "count": 10,
+   "name": "shrirangastotram"
+  }
+ ]
+}

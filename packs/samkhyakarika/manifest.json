@@ -1,0 +1,23 @@
+{
+ "id": "samkhyakarika",
+ "title": "Sāṃkhyakārikā",
+ "group": "Darshana",
+ "format": "dcs",
+ "title_dev": "सांख्यकारिका",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 73,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 73
+  }
+ ],
+ "complete": true
+}

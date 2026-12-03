@@ -1,0 +1,48 @@
+{
+ "id": "sd-kashmirashaivadarshanam",
+ "title": "Kashmirashaivadarshanam",
+ "title_dev": "",
+ "group": "Tantra & Agama",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 677,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 34,
+   "name": "kapaTeshvarAvatArashivastotrarAjaH"
+  },
+  {
+   "key": "2",
+   "count": 34,
+   "name": "2"
+  },
+  {
+   "key": "4",
+   "count": 50,
+   "name": "parApanchAshikA"
+  },
+  {
+   "key": "6",
+   "count": 101,
+   "name": "shivatattvavimarshaH"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "1"
+  },
+  {
+   "key": "8",
+   "count": 450,
+   "name": "shivastotrAvalIutapaladeva"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "sd-tantra",
+ "title": "Tantra texts",
+ "title_dev": "",
+ "group": "Tantra & Agama",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 2386,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "tantrAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 52,
+   "name": "manasAdevIkavacham"
+  },
+  {
+   "key": "5",
+   "count": 7,
+   "name": "navagrahamantrajapaprayogaHtantrokta"
+  },
+  {
+   "key": "6",
+   "count": 126,
+   "name": "mAtRRikAchakravivekaH"
+  },
+  {
+   "key": "7",
+   "count": 203,
+   "name": "manasAdevIsahasranAmastotram"
+  },
+  {
+   "key": "8",
+   "count": 103,
+   "name": "anantashaktistavaH"
+  },
+  {
+   "key": "10",
+   "count": 154,
+   "name": "akulviiratantra"
+  },
+  {
+   "key": "11",
+   "count": 60,
+   "name": "kulaanandatantra"
+  },
+  {
+   "key": "14",
+   "count": 1673,
+   "name": "vArbelAtantram"
+  }
+ ]
+}

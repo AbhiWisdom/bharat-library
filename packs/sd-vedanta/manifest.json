@@ -1,0 +1,163 @@
+{
+ "id": "sd-vedanta",
+ "title": "Vedanta texts",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1144,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 18,
+   "name": "bhraShTAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "vIreshvarAbhilAShAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 7,
+   "name": "shukAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "haMsAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 5,
+   "name": "salutedawn"
+  },
+  {
+   "key": "6",
+   "count": 1,
+   "name": "praNavopaniShat"
+  },
+  {
+   "key": "8",
+   "count": 18,
+   "name": "brahmastotram2"
+  },
+  {
+   "key": "9",
+   "count": 13,
+   "name": "vedAntadeshikamaNgalAshAsanam"
+  },
+  {
+   "key": "10",
+   "count": 95,
+   "name": "advaitamakaranda"
+  },
+  {
+   "key": "12",
+   "count": 91,
+   "name": "tarkasangraha"
+  },
+  {
+   "key": "13",
+   "count": 46,
+   "name": "drigdrishyaviveka"
+  },
+  {
+   "key": "14",
+   "count": 426,
+   "name": "naishk"
+  },
+  {
+   "key": "15",
+   "count": 94,
+   "name": "vedAntaDiNDimaH"
+  },
+  {
+   "key": "17",
+   "count": 179,
+   "name": "shrutisAra"
+  },
+  {
+   "key": "18",
+   "count": 5,
+   "name": "kAmanApanchakam"
+  },
+  {
+   "key": "19",
+   "count": 5,
+   "name": "brahmavidyApanchakam"
+  },
+  {
+   "key": "21",
+   "count": 9,
+   "name": "Atmopadesha"
+  },
+  {
+   "key": "23",
+   "count": 7,
+   "name": "jagatjIvaHparamAtmA"
+  },
+  {
+   "key": "25",
+   "count": 12,
+   "name": "tattvamasistotram"
+  },
+  {
+   "key": "36",
+   "count": 9,
+   "name": "jIvayAtrA"
+  },
+  {
+   "key": "37",
+   "count": 1,
+   "name": "turIyopaniShat"
+  },
+  {
+   "key": "38",
+   "count": 1,
+   "name": "dvayopaniShat"
+  },
+  {
+   "key": "41",
+   "count": 9,
+   "name": "piNDopaniShat"
+  },
+  {
+   "key": "42",
+   "count": 49,
+   "name": "bAShkalpaniShat"
+  },
+  {
+   "key": "43",
+   "count": 1,
+   "name": "vishrAmopaniShat"
+  },
+  {
+   "key": "44",
+   "count": 1,
+   "name": "vedAntastotram"
+  },
+  {
+   "key": "45",
+   "count": 10,
+   "name": "shiShTastotram"
+  },
+  {
+   "key": "47",
+   "count": 6,
+   "name": "mithyAvidyA"
+  },
+  {
+   "key": "48",
+   "count": 9,
+   "name": "satyasiddhAnta"
+  }
+ ]
+}

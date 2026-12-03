@@ -1,0 +1,99 @@
+{
+ "id": "therigatha",
+ "title": "Therīgāthā",
+ "title_dev": "थेरीगाथा",
+ "group": "Pali Canon",
+ "lang": "pi",
+ "format": "suttacentral",
+ "complete": true,
+ "source": {
+  "title": "SuttaCentral — Mahāsaṅgīti Pali; English by Bhikkhu Sujato",
+  "url": "https://suttacentral.net",
+  "licence": "CC0 1.0 (public domain)"
+ },
+ "public": true,
+ "verse_count": 613,
+ "has_english": 533,
+ "chapters": [
+  {
+   "key": "thig1",
+   "count": 37,
+   "name": "An Unnamed Nun (1st)"
+  },
+  {
+   "key": "thig2",
+   "count": 31,
+   "name": "Abhirūpanandā"
+  },
+  {
+   "key": "thig3",
+   "count": 33,
+   "name": "Another Sāmā"
+  },
+  {
+   "key": "thig4",
+   "count": 6,
+   "name": "Bhaddā Daughter of Kapila"
+  },
+  {
+   "key": "thig5",
+   "count": 73,
+   "name": "An Unnamed Nun (2nd)"
+  },
+  {
+   "key": "thig6",
+   "count": 57,
+   "name": "Five Hundred Students of Paṭācārā"
+  },
+  {
+   "key": "thig7",
+   "count": 25,
+   "name": "Uttarā (2nd)"
+  },
+  {
+   "key": "thig8",
+   "count": 10,
+   "name": "Sīsūpacālā"
+  },
+  {
+   "key": "thig9",
+   "count": 11,
+   "name": "Vaḍḍha’s Mother"
+  },
+  {
+   "key": "thig10",
+   "count": 13,
+   "name": "Kisāgotamī"
+  },
+  {
+   "key": "thig11",
+   "count": 14,
+   "name": "Uppalavaṇṇā"
+  },
+  {
+   "key": "thig12",
+   "count": 18,
+   "name": "Puṇṇikā"
+  },
+  {
+   "key": "thig13",
+   "count": 122,
+   "name": "Ambapālī"
+  },
+  {
+   "key": "thig14",
+   "count": 36,
+   "name": "Subhā of Jīvaka’s Mango Grove"
+  },
+  {
+   "key": "thig15",
+   "count": 50,
+   "name": "Isidāsī"
+  },
+  {
+   "key": "thig16",
+   "count": 77,
+   "name": "Sumedhā"
+  }
+ ]
+}

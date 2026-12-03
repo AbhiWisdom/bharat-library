@@ -1,0 +1,263 @@
+{
+ "id": "sd-tirthakshetra",
+ "title": "Tirthakshetra stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1163,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 5,
+   "name": "bhAratatIrthasmaraNam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "shrIchitrakUTamangalam"
+  },
+  {
+   "key": "3",
+   "count": 102,
+   "name": "puruShottamakShetrayAtrAphalavarNanam"
+  },
+  {
+   "key": "5",
+   "count": 18,
+   "name": "gaNeshakuNDatIrthastotram"
+  },
+  {
+   "key": "6",
+   "count": 14,
+   "name": "brahmakamaNDalutIrthastotram"
+  },
+  {
+   "key": "7",
+   "count": 7,
+   "name": "sadgurutIrthastotram"
+  },
+  {
+   "key": "8",
+   "count": 4,
+   "name": "dvAravatIpuNyakShetravarNanam"
+  },
+  {
+   "key": "9",
+   "count": 7,
+   "name": "lakShmIproktAshivakShetramahimA"
+  },
+  {
+   "key": "10",
+   "count": 20,
+   "name": "shivaproktaMkAshImantramahimAvarNanam"
+  },
+  {
+   "key": "11",
+   "count": 6,
+   "name": "ayodhyApanchakam"
+  },
+  {
+   "key": "12",
+   "count": 42,
+   "name": "kAshIvishveshvarashivapUjopadeshambrahmAproktaM"
+  },
+  {
+   "key": "13",
+   "count": 8,
+   "name": "shivaproktaMaruNAchalakShetravarNanam"
+  },
+  {
+   "key": "14",
+   "count": 18,
+   "name": "shivaproktAkAnchIkShetraprashastiH"
+  },
+  {
+   "key": "15",
+   "count": 22,
+   "name": "kAshIsthitaMkArkoTakakShetrakathAnakam"
+  },
+  {
+   "key": "17",
+   "count": 8,
+   "name": "kAshIprAptisAdhanopadeshamIshvara"
+  },
+  {
+   "key": "18",
+   "count": 15,
+   "name": "kAshIprAptisAdhanopadeshambrahmA"
+  },
+  {
+   "key": "19",
+   "count": 33,
+   "name": "shivaproktaMkAshImahimAvarNanam"
+  },
+  {
+   "key": "20",
+   "count": 9,
+   "name": "vipraiHproktaMkAshImahimopadesham"
+  },
+  {
+   "key": "21",
+   "count": 16,
+   "name": "kAshImAhAtmyamnAradaproktaM"
+  },
+  {
+   "key": "22",
+   "count": 37,
+   "name": "kAshImAhAtmyam"
+  },
+  {
+   "key": "24",
+   "count": 24,
+   "name": "vipraiHproktaMkAshIyAtropadesham"
+  },
+  {
+   "key": "25",
+   "count": 12,
+   "name": "shivaproktaMkAshIvAsaphalopadesham"
+  },
+  {
+   "key": "26",
+   "count": 22,
+   "name": "vipraiHproktaMkAshIvAsopadesham"
+  },
+  {
+   "key": "27",
+   "count": 100,
+   "name": "kAshIkShetramahimAkhyAnam"
+  },
+  {
+   "key": "29",
+   "count": 95,
+   "name": "kAshIkShetramAhAtmyam"
+  },
+  {
+   "key": "30",
+   "count": 52,
+   "name": "shivaproktaMkAshIkShetramAhAtmyavarNanam"
+  },
+  {
+   "key": "31",
+   "count": 4,
+   "name": "kAlAgnirudrakRRitAkAshIkShetrastutiH"
+  },
+  {
+   "key": "32",
+   "count": 23,
+   "name": "kAshyipanchakroshIyAtropadesham"
+  },
+  {
+   "key": "33",
+   "count": 8,
+   "name": "sadAshivaproktaMkumbhaghoNakShetravarNanam"
+  },
+  {
+   "key": "35",
+   "count": 8,
+   "name": "shivaproktaMmadhyArjunakShetramahimAnuvarNanam"
+  },
+  {
+   "key": "36",
+   "count": 6,
+   "name": "shivaproktaMvRRiddhAchalakShetravarNanam"
+  },
+  {
+   "key": "38",
+   "count": 36,
+   "name": "kAshIsthitAnshivatIrthakShetramAhAtmyam2"
+  },
+  {
+   "key": "39",
+   "count": 16,
+   "name": "kAshyipApashAntyArthaMshivaprArthanA"
+  },
+  {
+   "key": "40",
+   "count": 171,
+   "name": "skandaproktaMshivashaktikShetravarNanam"
+  },
+  {
+   "key": "43",
+   "count": 26,
+   "name": "IshvaraproktaMshivakShetraprabhAvarNanam"
+  },
+  {
+   "key": "44",
+   "count": 21,
+   "name": "jambUdvIpeshivakShetravarNanambrahmAproktaM"
+  },
+  {
+   "key": "45",
+   "count": 83,
+   "name": "kAshImAhAtmyejnAnavApIprashaMsAkathanam"
+  },
+  {
+   "key": "46",
+   "count": 6,
+   "name": "aruNAchalastutiH"
+  },
+  {
+   "key": "47",
+   "count": 1,
+   "name": "ghaTaprabhAstutiH"
+  },
+  {
+   "key": "48",
+   "count": 4,
+   "name": "chidambarastutiH"
+  },
+  {
+   "key": "50",
+   "count": 5,
+   "name": "nRRisiMhavATikAsthashuklAdyaShTatIrthastotram"
+  },
+  {
+   "key": "52",
+   "count": 1,
+   "name": "malApahAstutiH"
+  },
+  {
+   "key": "53",
+   "count": 5,
+   "name": "kShetradevatAbhiHkRRitaMviShNustotram"
+  },
+  {
+   "key": "54",
+   "count": 1,
+   "name": "vedagangAstutiH"
+  },
+  {
+   "key": "55",
+   "count": 18,
+   "name": "saptapurIstotram"
+  },
+  {
+   "key": "56",
+   "count": 1,
+   "name": "hiraNyakeshIstutiH"
+  },
+  {
+   "key": "57",
+   "count": 6,
+   "name": "tIrthastutiH"
+  },
+  {
+   "key": "58",
+   "count": 4,
+   "name": "bhArgavIbhArgavakShetrastutiH"
+  },
+  {
+   "key": "59",
+   "count": 5,
+   "name": "tIrtharAjaprayAgaH"
+  }
+ ]
+}

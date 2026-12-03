@@ -1,0 +1,93 @@
+{
+ "id": "sd-radhakalpatantra",
+ "title": "Radhakalpatantra",
+ "title_dev": "",
+ "group": "Tantra & Agama",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 2660,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 37,
+   "name": "rAdhAShTottarashatanAmastotram2"
+  },
+  {
+   "key": "2",
+   "count": 25,
+   "name": "mahAvidyAmAlAmantraH"
+  },
+  {
+   "key": "3",
+   "count": 80,
+   "name": "aShTasakhImantroddhAradhyAnakavacham"
+  },
+  {
+   "key": "4",
+   "count": 43,
+   "name": "gaNapatikavacham"
+  },
+  {
+   "key": "5",
+   "count": 45,
+   "name": "rAdhikAhRRidayastotram"
+  },
+  {
+   "key": "6",
+   "count": 32,
+   "name": "bhairavamantroddhAramUlamantrAtmakakavacham"
+  },
+  {
+   "key": "7",
+   "count": 87,
+   "name": "rAdhAkavacham4"
+  },
+  {
+   "key": "8",
+   "count": 68,
+   "name": "rAdhAkarpUrastotram"
+  },
+  {
+   "key": "9",
+   "count": 1801,
+   "name": "rAdhAkalpatantram"
+  },
+  {
+   "key": "10",
+   "count": 62,
+   "name": "rAdhAkubjikAstotram"
+  },
+  {
+   "key": "11",
+   "count": 109,
+   "name": "rAdhAtattvam"
+  },
+  {
+   "key": "12",
+   "count": 80,
+   "name": "rAdhAshuddhashaktimAlAkhaDgamAlAstotram"
+  },
+  {
+   "key": "13",
+   "count": 134,
+   "name": "rAdhAsahasranAmastotrambIjAtmaka"
+  },
+  {
+   "key": "14",
+   "count": 19,
+   "name": "rAdhAstotram9"
+  },
+  {
+   "key": "15",
+   "count": 38,
+   "name": "sampradAyastotram"
+  }
+ ]
+}

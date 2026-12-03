@@ -1,0 +1,68 @@
+{
+ "id": "sd-nilakanthadikshita",
+ "title": "Nilakanthadikshita stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 524,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 102,
+   "name": "kaliviDambanam"
+  },
+  {
+   "key": "3",
+   "count": 28,
+   "name": "gurutattvamAlikA"
+  },
+  {
+   "key": "4",
+   "count": 36,
+   "name": "chaNDIrahasyanIlakaNThadIkShita"
+  },
+  {
+   "key": "5",
+   "count": 101,
+   "name": "anyApadeshashatakam"
+  },
+  {
+   "key": "6",
+   "count": 107,
+   "name": "anandasagarastava"
+  },
+  {
+   "key": "7",
+   "count": 43,
+   "name": "chatuHShaShTilIlAstutiH"
+  },
+  {
+   "key": "8",
+   "count": 1,
+   "name": "nIlakaNThavijayachampUkAvya"
+  },
+  {
+   "key": "9",
+   "count": 21,
+   "name": "mRRidbharaNalIlAstutiH"
+  },
+  {
+   "key": "10",
+   "count": 33,
+   "name": "rAmAyaNasArasangraharaghuvIrastavaH"
+  },
+  {
+   "key": "13",
+   "count": 52,
+   "name": "shivotkarShamanjarI"
+  }
+ ]
+}

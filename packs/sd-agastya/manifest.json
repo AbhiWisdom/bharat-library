@@ -1,0 +1,78 @@
+{
+ "id": "sd-agastya",
+ "title": "Agastya stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 128,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 4,
+   "name": "agastyastotram1"
+  },
+  {
+   "key": "3",
+   "count": 4,
+   "name": "devaiHkRRitaMagastyastotram2"
+  },
+  {
+   "key": "4",
+   "count": 6,
+   "name": "devaiHkRRitaMagastyastotram4"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "agastyeshalingAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 18,
+   "name": "agastyakRRitAparashurAmastutiH"
+  },
+  {
+   "key": "8",
+   "count": 14,
+   "name": "agastyAdimunibhiHkRRitaMrAmanAthastotram"
+  },
+  {
+   "key": "11",
+   "count": 7,
+   "name": "RRiShiagastyakRRitaMshivastavaH"
+  },
+  {
+   "key": "12",
+   "count": 16,
+   "name": "shivArchanopadeshamagastyaproktaM"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "agastyAShTakam"
+  },
+  {
+   "key": "14",
+   "count": 21,
+   "name": "sarasvatiAgastya"
+  },
+  {
+   "key": "15",
+   "count": 11,
+   "name": "sundareshastutiHagastya"
+  },
+  {
+   "key": "16",
+   "count": 9,
+   "name": "agastikRRitaMskandastotram"
+  }
+ ]
+}

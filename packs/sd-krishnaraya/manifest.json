@@ -1,0 +1,48 @@
+{
+ "id": "sd-krishnaraya",
+ "title": "Krishnaraya stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 79,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 10,
+   "name": "gokuleshashayanAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "gokuleshAShTakam2"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "gokuleshAShTakam3"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "ruchirAShTakam1"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "gokuleshastavaH"
+  },
+  {
+   "key": "6",
+   "count": 33,
+   "name": "gokuleshotsavavarNanam"
+  }
+ ]
+}

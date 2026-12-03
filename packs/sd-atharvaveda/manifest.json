@@ -1,0 +1,108 @@
+{
+ "id": "sd-atharvaveda",
+ "title": "Atharvaveda texts",
+ "title_dev": "",
+ "group": "Veda",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1171,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 31,
+   "name": "atma"
+  },
+  {
+   "key": "3",
+   "count": 26,
+   "name": "krishnopan"
+  },
+  {
+   "key": "4",
+   "count": 14,
+   "name": "ganapati"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "garuda"
+  },
+  {
+   "key": "6",
+   "count": 83,
+   "name": "gopala"
+  },
+  {
+   "key": "7",
+   "count": 27,
+   "name": "trip-tapi"
+  },
+  {
+   "key": "8",
+   "count": 22,
+   "name": "devi"
+  },
+  {
+   "key": "9",
+   "count": 244,
+   "name": "naradparivra"
+  },
+  {
+   "key": "10",
+   "count": 70,
+   "name": "nrisinha"
+  },
+  {
+   "key": "11",
+   "count": 15,
+   "name": "parabrahma"
+  },
+  {
+   "key": "13",
+   "count": 46,
+   "name": "pashupata"
+  },
+  {
+   "key": "14",
+   "count": 67,
+   "name": "prashna"
+  },
+  {
+   "key": "16",
+   "count": 1,
+   "name": "bhasma"
+  },
+  {
+   "key": "19",
+   "count": 64,
+   "name": "mundaka"
+  },
+  {
+   "key": "20",
+   "count": 189,
+   "name": "ramatapini"
+  },
+  {
+   "key": "21",
+   "count": 147,
+   "name": "ramarahasya"
+  },
+  {
+   "key": "22",
+   "count": 35,
+   "name": "sharabha"
+  },
+  {
+   "key": "23",
+   "count": 81,
+   "name": "shandilya"
+  }
+ ]
+}

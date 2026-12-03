@@ -1,0 +1,58 @@
+{
+ "id": "sd-atharvashirsha",
+ "title": "Atharvashirsha stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 164,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "svAmIsamarthAtharvashIrSham"
+  },
+  {
+   "key": "2",
+   "count": 38,
+   "name": "atharvashira"
+  },
+  {
+   "key": "3",
+   "count": 14,
+   "name": "atharva"
+  },
+  {
+   "key": "4",
+   "count": 14,
+   "name": "1"
+  },
+  {
+   "key": "5",
+   "count": 14,
+   "name": "with Vedic accents"
+  },
+  {
+   "key": "6",
+   "count": 42,
+   "name": "gAyatryatharvashIrSham"
+  },
+  {
+   "key": "7",
+   "count": 7,
+   "name": "dattAtharvashIrSha"
+  },
+  {
+   "key": "8",
+   "count": 27,
+   "name": "deviiatharva"
+  }
+ ]
+}

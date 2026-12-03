@@ -1,0 +1,113 @@
+{
+ "id": "sd-brahmananda",
+ "title": "Brahmananda",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 211,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 10,
+   "name": "viShNunIrAjanam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "abhilaashha8"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "kamalApatyaShTakam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "brahmaanandakrishna8"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "kRRiShNAShTakam9"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "gopAlAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "govindAShTakambrahmAnanda"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "dInabandhvaShTakam"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "ramApatyaShTakam"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "raamaashhTaka2"
+  },
+  {
+   "key": "11",
+   "count": 8,
+   "name": "vyasa-8"
+  },
+  {
+   "key": "12",
+   "count": 9,
+   "name": "shankarAShTakam"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "harinAmAShTakam"
+  },
+  {
+   "key": "14",
+   "count": 8,
+   "name": "harisharaNAShTakam"
+  },
+  {
+   "key": "15",
+   "count": 15,
+   "name": "parameshvarastutisArastotram"
+  },
+  {
+   "key": "16",
+   "count": 22,
+   "name": "bhagavachCharaNastotram"
+  },
+  {
+   "key": "17",
+   "count": 4,
+   "name": "bhagavatprAtahsmaraNam"
+  },
+  {
+   "key": "18",
+   "count": 38,
+   "name": "rAmadhAmastavaH"
+  },
+  {
+   "key": "19",
+   "count": 9,
+   "name": "haristotra"
+  }
+ ]
+}

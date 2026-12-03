@@ -1,0 +1,313 @@
+{
+ "id": "sd-dattatreya",
+ "title": "Dattatreya stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1445,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "chaturthAShTakasthArjunakRRitastotram"
+  },
+  {
+   "key": "2",
+   "count": 17,
+   "name": "dattasharaNAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 18,
+   "name": "datta"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "dattAtreyAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "nRRisiMhavADIdattapAdukAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "panchamAShTakasthAlarkakRRitastotram"
+  },
+  {
+   "key": "7",
+   "count": 24,
+   "name": "mantragarbhadatta108str"
+  },
+  {
+   "key": "8",
+   "count": 17,
+   "name": "dattAtreyAShTottarashatanAmastotram2"
+  },
+  {
+   "key": "9",
+   "count": 12,
+   "name": "dakArAdidattAtreyAShTottarashatanAmastotram"
+  },
+  {
+   "key": "13",
+   "count": 14,
+   "name": "ajapAjapastotram"
+  },
+  {
+   "key": "15",
+   "count": 9,
+   "name": "audumbarapAdukAstotram"
+  },
+  {
+   "key": "16",
+   "count": 26,
+   "name": "kAthabodhaH"
+  },
+  {
+   "key": "17",
+   "count": 53,
+   "name": "gurucharitrAdhyAyasArAMshashlokAH"
+  },
+  {
+   "key": "20",
+   "count": 4,
+   "name": "dattapratiShThAstotram"
+  },
+  {
+   "key": "21",
+   "count": 10,
+   "name": "dattaprabodhaH"
+  },
+  {
+   "key": "22",
+   "count": 4,
+   "name": "dattaprArthanAchatuShkam"
+  },
+  {
+   "key": "23",
+   "count": 28,
+   "name": "dattaprArthanAtArAvalI"
+  },
+  {
+   "key": "24",
+   "count": 60,
+   "name": "dattaprArthanA"
+  },
+  {
+   "key": "25",
+   "count": 8,
+   "name": "dattaprArthanAstotram"
+  },
+  {
+   "key": "26",
+   "count": 52,
+   "name": "dattabAvanIgujarAtI"
+  },
+  {
+   "key": "27",
+   "count": 51,
+   "name": "dattabAvanImarAThI"
+  },
+  {
+   "key": "29",
+   "count": 110,
+   "name": "dattabhaavasudhaarasastotram"
+  },
+  {
+   "key": "30",
+   "count": 28,
+   "name": "dattamAnasapUjA"
+  },
+  {
+   "key": "31",
+   "count": 68,
+   "name": "dattavedapAdastutiH"
+  },
+  {
+   "key": "33",
+   "count": 167,
+   "name": "stotram"
+  },
+  {
+   "key": "35",
+   "count": 9,
+   "name": "dattastavastotram"
+  },
+  {
+   "key": "36",
+   "count": 20,
+   "name": "dattAtmapUjAstotram"
+  },
+  {
+   "key": "37",
+   "count": 12,
+   "name": "dattAtreyakavacham"
+  },
+  {
+   "key": "38",
+   "count": 18,
+   "name": "dattAtreyakavachastotram"
+  },
+  {
+   "key": "39",
+   "count": 9,
+   "name": "dattAtreyadvAdashanAmastotram"
+  },
+  {
+   "key": "41",
+   "count": 6,
+   "name": "dattAtreyadhyAnam"
+  },
+  {
+   "key": "42",
+   "count": 10,
+   "name": "dattAtreyaprArthanA"
+  },
+  {
+   "key": "43",
+   "count": 5,
+   "name": "dattaprArthanAghorakaShToddhAraNa"
+  },
+  {
+   "key": "45",
+   "count": 154,
+   "name": "dattayoga"
+  },
+  {
+   "key": "46",
+   "count": 92,
+   "name": "dattAtreyavajrakavacham"
+  },
+  {
+   "key": "47",
+   "count": 17,
+   "name": "dattAtreyavarmastotramVS"
+  },
+  {
+   "key": "50",
+   "count": 1,
+   "name": "dattAtreyasaMkShiptakavacham"
+  },
+  {
+   "key": "52",
+   "count": 25,
+   "name": "dattAtreyastavaH"
+  },
+  {
+   "key": "53",
+   "count": 8,
+   "name": "dattAtreyastutiH"
+  },
+  {
+   "key": "55",
+   "count": 8,
+   "name": "dattastotra2"
+  },
+  {
+   "key": "56",
+   "count": 10,
+   "name": "dattastotra3"
+  },
+  {
+   "key": "57",
+   "count": 6,
+   "name": "dattastotra4"
+  },
+  {
+   "key": "58",
+   "count": 23,
+   "name": "dattastotram6"
+  },
+  {
+   "key": "59",
+   "count": 9,
+   "name": "dattAtreyastotram7"
+  },
+  {
+   "key": "60",
+   "count": 4,
+   "name": "dattAtreyastotram8champUsthamAyurAjakRRita"
+  },
+  {
+   "key": "61",
+   "count": 4,
+   "name": "dattAtreyastotram9"
+  },
+  {
+   "key": "62",
+   "count": 12,
+   "name": "dattAtreyastotram10"
+  },
+  {
+   "key": "63",
+   "count": 5,
+   "name": "dattAtreyastotram11"
+  },
+  {
+   "key": "64",
+   "count": 8,
+   "name": "dattastotram12"
+  },
+  {
+   "key": "69",
+   "count": 14,
+   "name": "dattAtreyAShTorashatanAmastotram"
+  },
+  {
+   "key": "71",
+   "count": 5,
+   "name": "dattAtreyopanishad"
+  },
+  {
+   "key": "72",
+   "count": 4,
+   "name": "dattAshiShaH"
+  },
+  {
+   "key": "73",
+   "count": 29,
+   "name": "nakShatramAlikAstotram"
+  },
+  {
+   "key": "74",
+   "count": 4,
+   "name": "bAlAshiShaH"
+  },
+  {
+   "key": "75",
+   "count": 7,
+   "name": "bhagavatbhaktipadyam1"
+  },
+  {
+   "key": "76",
+   "count": 8,
+   "name": "bhagavatbhaktipadyam2"
+  },
+  {
+   "key": "78",
+   "count": 12,
+   "name": "mantrAtmakashlokAH"
+  },
+  {
+   "key": "79",
+   "count": 68,
+   "name": "mahAvAkyArthabodhaH"
+  },
+  {
+   "key": "80",
+   "count": 5,
+   "name": "shrIpAdashrIvallabhastotram"
+  }
+ ]
+}

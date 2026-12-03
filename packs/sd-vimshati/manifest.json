@@ -1,0 +1,218 @@
+{
+ "id": "sd-vimshati",
+ "title": "Vimshati stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 783,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 15,
+   "name": "shivanakShatrapuruShanAmAni"
+  },
+  {
+   "key": "3",
+   "count": 11,
+   "name": "brahmaproktaMsUryasyaekaviMshatinAmastotram"
+  },
+  {
+   "key": "4",
+   "count": 27,
+   "name": "AryatArAnamaskAraikaviMshatistotram"
+  },
+  {
+   "key": "5",
+   "count": 25,
+   "name": "kalyANapanchaviMshatistotram"
+  },
+  {
+   "key": "6",
+   "count": 21,
+   "name": "vajrayoginIpraNAmaikavishikA"
+  },
+  {
+   "key": "7",
+   "count": 21,
+   "name": "bAlAlaghustavarAjaH"
+  },
+  {
+   "key": "8",
+   "count": 20,
+   "name": "viMshatishlokInRRisiMhadhyAnam"
+  },
+  {
+   "key": "9",
+   "count": 11,
+   "name": "parashuraama28"
+  },
+  {
+   "key": "10",
+   "count": 1,
+   "name": "parashurAmAShTAviMshatinAmAvaliH"
+  },
+  {
+   "key": "11",
+   "count": 7,
+   "name": "kArtavIryaviMshatyakSharamantraH"
+  },
+  {
+   "key": "12",
+   "count": 24,
+   "name": "keshavAdichaturviMshatinAmastotram"
+  },
+  {
+   "key": "13",
+   "count": 21,
+   "name": "yatirAjaviMshati"
+  },
+  {
+   "key": "15",
+   "count": 39,
+   "name": "gaNeshastutiHbrahmANyakRRitA"
+  },
+  {
+   "key": "22",
+   "count": 6,
+   "name": "mahAgaNapatyekaviMshatinAmastotram"
+  },
+  {
+   "key": "24",
+   "count": 32,
+   "name": "vakratuNDastutiHdevarShibhiHproktam"
+  },
+  {
+   "key": "25",
+   "count": 30,
+   "name": "vikaTastutiHdevarShibhiHproktA"
+  },
+  {
+   "key": "27",
+   "count": 20,
+   "name": "vIraviMshatikAkhyamhanumatstotram"
+  },
+  {
+   "key": "28",
+   "count": 5,
+   "name": "stotram"
+  },
+  {
+   "key": "30",
+   "count": 26,
+   "name": "kRRiShNachaturviMshatistotram"
+  },
+  {
+   "key": "31",
+   "count": 21,
+   "name": "kRRiShNalIlAviMshatikAstotram"
+  },
+  {
+   "key": "32",
+   "count": 27,
+   "name": "gosakhapanchaviMshatiH"
+  },
+  {
+   "key": "33",
+   "count": 20,
+   "name": "parikaraparichayaviMshatikAstotram"
+  },
+  {
+   "key": "34",
+   "count": 21,
+   "name": "lakShmInRRisiMhasuprabhAtaviMshatiH"
+  },
+  {
+   "key": "35",
+   "count": 6,
+   "name": "lakShmyaShTAviMshatinAmastotram"
+  },
+  {
+   "key": "40",
+   "count": 5,
+   "name": "ketu25"
+  },
+  {
+   "key": "41",
+   "count": 6,
+   "name": "chandra28"
+  },
+  {
+   "key": "42",
+   "count": 5,
+   "name": "budha25"
+  },
+  {
+   "key": "43",
+   "count": 6,
+   "name": "raahu25"
+  },
+  {
+   "key": "44",
+   "count": 6,
+   "name": "namaskAraviMshatiHalakharAmAchArya"
+  },
+  {
+   "key": "45",
+   "count": 6,
+   "name": "namoviMshatiHrAmarAmAyaNIdevAchArya"
+  },
+  {
+   "key": "46",
+   "count": 22,
+   "name": "rAmArtharatnamanjUShA"
+  },
+  {
+   "key": "47",
+   "count": 21,
+   "name": "shrIrAmachandraviMshatiHanubhavAnandAchArya"
+  },
+  {
+   "key": "48",
+   "count": 20,
+   "name": "siddhAntaviMshatiH"
+  },
+  {
+   "key": "49",
+   "count": 41,
+   "name": "IshvaraproktaMpanchaviMshatimUrtikathanam"
+  },
+  {
+   "key": "50",
+   "count": 25,
+   "name": "lingapanchaviMshatistotram"
+  },
+  {
+   "key": "51",
+   "count": 62,
+   "name": "IshvaraproktaMshivapanchaviMshatimUrtikaraNam"
+  },
+  {
+   "key": "52",
+   "count": 7,
+   "name": "vishhnu28"
+  },
+  {
+   "key": "53",
+   "count": 26,
+   "name": "ChAyAviMshatiH"
+  },
+  {
+   "key": "54",
+   "count": 46,
+   "name": "viMshatikAshAstra"
+  },
+  {
+   "key": "56",
+   "count": 22,
+   "name": "hayAnanaviMshatiH"
+  }
+ ]
+}

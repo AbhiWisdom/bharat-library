@@ -1,0 +1,44 @@
+{
+ "id": "sutta-nipata",
+ "title": "Sutta Nipāta",
+ "title_dev": "सुत्तनिपात",
+ "group": "Pali Canon",
+ "lang": "pi",
+ "format": "suttacentral",
+ "complete": true,
+ "source": {
+  "title": "SuttaCentral — Mahāsaṅgīti Pali; English by Bhikkhu Sujato",
+  "url": "https://suttacentral.net",
+  "licence": "CC0 1.0 (public domain)"
+ },
+ "public": true,
+ "verse_count": 1294,
+ "has_english": 1265,
+ "chapters": [
+  {
+   "key": "snp1",
+   "count": 244,
+   "name": "The Serpent"
+  },
+  {
+   "key": "snp2",
+   "count": 196,
+   "name": "Gems"
+  },
+  {
+   "key": "snp3",
+   "count": 446,
+   "name": "Going Forth"
+  },
+  {
+   "key": "snp4",
+   "count": 212,
+   "name": "Sensual Pleasures"
+  },
+  {
+   "key": "snp5",
+   "count": 196,
+   "name": "Introductory Verses"
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "id": "sd-sarasvati",
+ "title": "Sarasvati stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1887,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "paThitasiddhasArasvatastavaH"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "paThitasiddhasArasvatastava"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "shAradAmbAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "shAradAShTakam3"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "shAradAShTakam4"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "bhAShAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "sarasvatIstotramumeshvarAnanda1"
+  },
+  {
+   "key": "9",
+   "count": 8,
+   "name": "sarasvatyaShTakam"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "sarasvatyaShTakam2"
+  },
+  {
+   "key": "11",
+   "count": 11,
+   "name": "sarasvatyaShTakam3"
+  },
+  {
+   "key": "12",
+   "count": 8,
+   "name": "sarasvatyaShTakam4"
+  },
+  {
+   "key": "13",
+   "count": 15,
+   "name": "sarasvati108St"
+  },
+  {
+   "key": "17",
+   "count": 189,
+   "name": "stotram"
+  },
+  {
+   "key": "19",
+   "count": 31,
+   "name": "sarasvatIkavachaBVP"
+  },
+  {
+   "key": "20",
+   "count": 35,
+   "name": "sarasvatIstotrayAjnavalkyaBVP"
+  },
+  {
+   "key": "21",
+   "count": 91,
+   "name": "sarasvatIkavachamdevIbhAgavatam"
+  },
+  {
+   "key": "22",
+   "count": 20,
+   "name": "nAradAyanArAyaNaproktaMsarasvatIstotram"
+  },
+  {
+   "key": "23",
+   "count": 33,
+   "name": "sarasvatIkavachamrudrayAmala"
+  },
+  {
+   "key": "24",
+   "count": 10,
+   "name": "vishvarUpAsarasvatIkRRitaMkRRiShNanArAyaNastotram"
+  },
+  {
+   "key": "25",
+   "count": 4,
+   "name": "maitrAvaruNikRRitaMsarasvatIstotram"
+  },
+  {
+   "key": "26",
+   "count": 8,
+   "name": "shAradAstavanammantragarbhitam"
+  },
+  {
+   "key": "28",
+   "count": 18,
+   "name": "mahAsarasvatIstavam"
+  },
+  {
+   "key": "29",
+   "count": 1,
+   "name": "vAgmatisahasranAmAvaliH"
+  },
+  {
+   "key": "30",
+   "count": 5,
+   "name": "shAradApanchakam"
+  },
+  {
+   "key": "31",
+   "count": 5,
+   "name": "shAradAsvarNarathasamarpaNapadyAvaliH"
+  },
+  {
+   "key": "32",
+   "count": 5,
+   "name": "sarasvatIpanchakam"
+  },
+  {
+   "key": "33",
+   "count": 5,
+   "name": "sarasvatIstotramumeshvarAnanda2"
+  },
+  {
+   "key": "34",
+   "count": 163,
+   "name": "sarasvatisahasra"
+  },
+  {
+   "key": "35",
+   "count": 131,
+   "name": "sarasvatIsahasranAmastotram2"
+  },
+  {
+   "key": "36",
+   "count": 182,
+   "name": "vAgmatisahasranAmastotram"
+  },
+  {
+   "key": "37",
+   "count": 219,
+   "name": "shAradAsahasranAmastotra"
+  },
+  {
+   "key": "41",
+   "count": 4,
+   "name": "jayajayatusuravANi"
+  },
+  {
+   "key": "43",
+   "count": 10,
+   "name": "machchittesannidhiMkuru"
+  },
+  {
+   "key": "45",
+   "count": 4,
+   "name": "vANIvandanA"
+  },
+  {
+   "key": "47",
+   "count": 7,
+   "name": "shAradAgItikA"
+  },
+  {
+   "key": "48",
+   "count": 13,
+   "name": "anubhUtasiddhasArasvatastavaH"
+  },
+  {
+   "key": "49",
+   "count": 14,
+   "name": "akShamAlAstutiH"
+  },
+  {
+   "key": "50",
+   "count": 41,
+   "name": "pItAmbararatnAvalIstotram"
+  },
+  {
+   "key": "52",
+   "count": 1,
+   "name": "vANIgItam"
+  },
+  {
+   "key": "53",
+   "count": 8,
+   "name": "vAsarasarasvatIstotram"
+  },
+  {
+   "key": "54",
+   "count": 5,
+   "name": "shAradAstavanam"
+  },
+  {
+   "key": "55",
+   "count": 6,
+   "name": "shAradAsaMstavanam"
+  },
+  {
+   "key": "56",
+   "count": 65,
+   "name": "shAradAstuti"
+  },
+  {
+   "key": "57",
+   "count": 14,
+   "name": "sarasvatIkalpaH"
+  },
+  {
+   "key": "58",
+   "count": 5,
+   "name": "sarasvatigiti"
+  },
+  {
+   "key": "59",
+   "count": 132,
+   "name": "sarasvatItantram"
+  },
+  {
+   "key": "60",
+   "count": 74,
+   "name": "sarasvatIdevIstotram"
+  },
+  {
+   "key": "61",
+   "count": 7,
+   "name": "sarasvatIprArthanAstotram"
+  },
+  {
+   "key": "62",
+   "count": 5,
+   "name": "sarasvatIprArthanAstotram2"
+  },
+  {
+   "key": "63",
+   "count": 8,
+   "name": "sarasvatIbhaktidhArAstotram"
+  },
+  {
+   "key": "64",
+   "count": 6,
+   "name": "sarasvatIvandanA"
+  },
+  {
+   "key": "65",
+   "count": 16,
+   "name": "sarasstuti"
+  },
+  {
+   "key": "66",
+   "count": 22,
+   "name": "sarasvatIstutiH2"
+  },
+  {
+   "key": "67",
+   "count": 10,
+   "name": "sarasvatIstutiH3"
+  },
+  {
+   "key": "68",
+   "count": 7,
+   "name": "brahmaNAkRRitAsarasvatIstutiH"
+  },
+  {
+   "key": "69",
+   "count": 12,
+   "name": "sarasvatistotram2"
+  },
+  {
+   "key": "70",
+   "count": 4,
+   "name": "sarasvatIstotram3"
+  },
+  {
+   "key": "71",
+   "count": 4,
+   "name": "sarasvasto"
+  },
+  {
+   "key": "72",
+   "count": 13,
+   "name": "sarasvatIstotramanubhUti"
+  },
+  {
+   "key": "73",
+   "count": 12,
+   "name": "sarasvatIstotramambuvIchi"
+  },
+  {
+   "key": "74",
+   "count": 34,
+   "name": "sarasvatistotrabrihaspati"
+  },
+  {
+   "key": "75",
+   "count": 18,
+   "name": "mArkaNDeyamuniproktaMsarasvatIstotram"
+  },
+  {
+   "key": "76",
+   "count": 4,
+   "name": "vasiShThaproktaMsarasvatIstotram"
+  },
+  {
+   "key": "77",
+   "count": 8,
+   "name": "sarasvatistotra"
+  },
+  {
+   "key": "78",
+   "count": 14,
+   "name": "sArasvatagItistotram"
+  },
+  {
+   "key": "80",
+   "count": 15,
+   "name": "1"
+  }
+ ]
+}

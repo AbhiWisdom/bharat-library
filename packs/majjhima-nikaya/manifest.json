@@ -1,0 +1,779 @@
+{
+ "id": "majjhima-nikaya",
+ "title": "Majjhima Nikāya — Middle Discourses",
+ "title_dev": "मज्झिमनिकाय",
+ "group": "Pali Canon",
+ "lang": "pi",
+ "format": "suttacentral",
+ "complete": true,
+ "source": {
+  "title": "SuttaCentral — Mahāsaṅgīti Pali; English by Bhikkhu Sujato",
+  "url": "https://suttacentral.net",
+  "licence": "CC0 1.0 (public domain)"
+ },
+ "public": true,
+ "verse_count": 3849,
+ "has_english": 3778,
+ "chapters": [
+  {
+   "key": "mn1",
+   "count": 194,
+   "name": "The Root of All Things"
+  },
+  {
+   "key": "mn2",
+   "count": 22,
+   "name": "All the Defilements"
+  },
+  {
+   "key": "mn3",
+   "count": 9,
+   "name": "Heirs in the Teaching"
+  },
+  {
+   "key": "mn4",
+   "count": 31,
+   "name": "Fear and Dread"
+  },
+  {
+   "key": "mn5",
+   "count": 28,
+   "name": "Unblemished"
+  },
+  {
+   "key": "mn6",
+   "count": 20,
+   "name": "One Might Wish"
+  },
+  {
+   "key": "mn7",
+   "count": 22,
+   "name": "The Simile of the Cloth"
+  },
+  {
+   "key": "mn8",
+   "count": 17,
+   "name": "Self-Effacement"
+  },
+  {
+   "key": "mn9",
+   "count": 71,
+   "name": "Right View"
+  },
+  {
+   "key": "mn10",
+   "count": 41,
+   "name": "Mindfulness Meditation"
+  },
+  {
+   "key": "mn11",
+   "count": 17,
+   "name": "The Shorter Discourse on the Lion’s Roar"
+  },
+  {
+   "key": "mn12",
+   "count": 62,
+   "name": "The Longer Discourse on the Lion’s Roar"
+  },
+  {
+   "key": "mn13",
+   "count": 31,
+   "name": "The Longer Discourse on the Mass of Suffering"
+  },
+  {
+   "key": "mn14",
+   "count": 21,
+   "name": "The Shorter Discourse on the Mass of Suffering"
+  },
+  {
+   "key": "mn15",
+   "count": 8,
+   "name": "Measuring Up"
+  },
+  {
+   "key": "mn16",
+   "count": 27,
+   "name": "Hard-heartedness"
+  },
+  {
+   "key": "mn17",
+   "count": 14,
+   "name": "Jungle Thickets"
+  },
+  {
+   "key": "mn18",
+   "count": 22,
+   "name": "The Honey-Cake"
+  },
+  {
+   "key": "mn19",
+   "count": 25,
+   "name": "Two Kinds of Thought"
+  },
+  {
+   "key": "mn20",
+   "count": 9,
+   "name": "How to Stop Thinking"
+  },
+  {
+   "key": "mn21",
+   "count": 21,
+   "name": "The Simile of the Saw"
+  },
+  {
+   "key": "mn22",
+   "count": 47,
+   "name": "The Simile of the Cobra"
+  },
+  {
+   "key": "mn23",
+   "count": 4,
+   "name": "The Termite Mound"
+  },
+  {
+   "key": "mn24",
+   "count": 17,
+   "name": "Chariots at the Ready"
+  },
+  {
+   "key": "mn25",
+   "count": 20,
+   "name": "Sowing"
+  },
+  {
+   "key": "mn26",
+   "count": 42,
+   "name": "The Noble Quest"
+  },
+  {
+   "key": "mn27",
+   "count": 27,
+   "name": "The Shorter Simile of the Elephant’s Footprint"
+  },
+  {
+   "key": "mn28",
+   "count": 32,
+   "name": "The Longer Simile of the Elephant’s Footprint"
+  },
+  {
+   "key": "mn29",
+   "count": 7,
+   "name": "The Longer Simile of the Heartwood"
+  },
+  {
+   "key": "mn30",
+   "count": 25,
+   "name": "The Shorter Simile of the Heartwood"
+  },
+  {
+   "key": "mn31",
+   "count": 20,
+   "name": "The Shorter Discourse at Gosiṅga"
+  },
+  {
+   "key": "mn32",
+   "count": 17,
+   "name": "The Longer Discourse at Gosiṅga"
+  },
+  {
+   "key": "mn33",
+   "count": 27,
+   "name": "The Longer Discourse on the Cowherd"
+  },
+  {
+   "key": "mn34",
+   "count": 12,
+   "name": "The Shorter Discourse on the Cowherd"
+  },
+  {
+   "key": "mn35",
+   "count": 30,
+   "name": "The Shorter Discourse With Saccaka"
+  },
+  {
+   "key": "mn36",
+   "count": 46,
+   "name": "The Longer Discourse With Saccaka"
+  },
+  {
+   "key": "mn37",
+   "count": 15,
+   "name": "The Shorter Discourse on the Ending of Craving"
+  },
+  {
+   "key": "mn38",
+   "count": 41,
+   "name": "The Longer Discourse on the Ending of Craving"
+  },
+  {
+   "key": "mn39",
+   "count": 29,
+   "name": "The Longer Discourse at Assapura"
+  },
+  {
+   "key": "mn40",
+   "count": 13,
+   "name": "The Shorter Discourse at Assapura"
+  },
+  {
+   "key": "mn41",
+   "count": 19,
+   "name": "The People of Sālā"
+  },
+  {
+   "key": "mn42",
+   "count": 19,
+   "name": "The People of Verañjā"
+  },
+  {
+   "key": "mn43",
+   "count": 37,
+   "name": "The Great Elaboration"
+  },
+  {
+   "key": "mn44",
+   "count": 30,
+   "name": "The Shorter Elaboration"
+  },
+  {
+   "key": "mn45",
+   "count": 7,
+   "name": "The Shorter Discourse on Taking Up Practices"
+  },
+  {
+   "key": "mn46",
+   "count": 22,
+   "name": "The Great Discourse on Taking Up Practices"
+  },
+  {
+   "key": "mn47",
+   "count": 16,
+   "name": "The Inquirer"
+  },
+  {
+   "key": "mn48",
+   "count": 15,
+   "name": "The Mendicants of Kosambī"
+  },
+  {
+   "key": "mn49",
+   "count": 31,
+   "name": "On the Invitation of Divinity"
+  },
+  {
+   "key": "mn50",
+   "count": 33,
+   "name": "The Warning to Māra"
+  },
+  {
+   "key": "mn51",
+   "count": 28,
+   "name": "With Kandaraka"
+  },
+  {
+   "key": "mn52",
+   "count": 16,
+   "name": "The Wealthy Citizen"
+  },
+  {
+   "key": "mn53",
+   "count": 26,
+   "name": "A Trainee"
+  },
+  {
+   "key": "mn54",
+   "count": 26,
+   "name": "With Potaliya the Householder"
+  },
+  {
+   "key": "mn55",
+   "count": 11,
+   "name": "With Jīvaka"
+  },
+  {
+   "key": "mn56",
+   "count": 31,
+   "name": "With Upāli"
+  },
+  {
+   "key": "mn57",
+   "count": 15,
+   "name": "The Ascetic Who Behaved Like a Dog"
+  },
+  {
+   "key": "mn58",
+   "count": 12,
+   "name": "With Prince Abhaya"
+  },
+  {
+   "key": "mn59",
+   "count": 16,
+   "name": "The Many Kinds of Feeling"
+  },
+  {
+   "key": "mn60",
+   "count": 44,
+   "name": "A  Sure Bet"
+  },
+  {
+   "key": "mn61",
+   "count": 18,
+   "name": "Advice to Rāhula at Ambalaṭṭhika"
+  },
+  {
+   "key": "mn62",
+   "count": 30,
+   "name": "The Longer Advice to Rāhula"
+  },
+  {
+   "key": "mn63",
+   "count": 10,
+   "name": "The Shorter Discourse With Māluṅkyaputta"
+  },
+  {
+   "key": "mn64",
+   "count": 14,
+   "name": "The Longer Discourse With Māluṅkya"
+  },
+  {
+   "key": "mn65",
+   "count": 34,
+   "name": "With Bhaddāli"
+  },
+  {
+   "key": "mn66",
+   "count": 34,
+   "name": "The Simile of the Quail"
+  },
+  {
+   "key": "mn67",
+   "count": 20,
+   "name": "At Cātumā"
+  },
+  {
+   "key": "mn68",
+   "count": 24,
+   "name": "At Naḷakapāna"
+  },
+  {
+   "key": "mn69",
+   "count": 19,
+   "name": "With Gulissāni"
+  },
+  {
+   "key": "mn70",
+   "count": 28,
+   "name": "At Kīṭāgiri"
+  },
+  {
+   "key": "mn71",
+   "count": 15,
+   "name": "To Vacchagotta on the Three Knowledges"
+  },
+  {
+   "key": "mn72",
+   "count": 22,
+   "name": "With Vacchagotta on Fire"
+  },
+  {
+   "key": "mn73",
+   "count": 28,
+   "name": "The Longer Discourse With Vacchagotta"
+  },
+  {
+   "key": "mn74",
+   "count": 16,
+   "name": "With Dīghanakha"
+  },
+  {
+   "key": "mn75",
+   "count": 28,
+   "name": "With Māgaṇḍiya"
+  },
+  {
+   "key": "mn76",
+   "count": 46,
+   "name": "With Sandaka"
+  },
+  {
+   "key": "mn77",
+   "count": 38,
+   "name": "The Longer Discourse with Sakuludāyī"
+  },
+  {
+   "key": "mn78",
+   "count": 14,
+   "name": "With Uggāhamāna Samaṇamaṇḍikāputta"
+  },
+  {
+   "key": "mn79",
+   "count": 37,
+   "name": "The Shorter Discourse With Sakuludāyī"
+  },
+  {
+   "key": "mn80",
+   "count": 18,
+   "name": "With Vekhanasa"
+  },
+  {
+   "key": "mn81",
+   "count": 23,
+   "name": "With Ghaṭīkāra"
+  },
+  {
+   "key": "mn82",
+   "count": 42,
+   "name": "With Raṭṭhapāla"
+  },
+  {
+   "key": "mn83",
+   "count": 19,
+   "name": "About King Maghadeva"
+  },
+  {
+   "key": "mn84",
+   "count": 11,
+   "name": "At Madhurā"
+  },
+  {
+   "key": "mn85",
+   "count": 58,
+   "name": "With Prince Bodhi"
+  },
+  {
+   "key": "mn86",
+   "count": 18,
+   "name": "With Aṅgulimāla"
+  },
+  {
+   "key": "mn87",
+   "count": 18,
+   "name": "Born From the Beloved"
+  },
+  {
+   "key": "mn88",
+   "count": 22,
+   "name": "The Foreign Cloth"
+  },
+  {
+   "key": "mn89",
+   "count": 21,
+   "name": "Shrines to the Teaching"
+  },
+  {
+   "key": "mn90",
+   "count": 19,
+   "name": "At Kaṇṇakatthala"
+  },
+  {
+   "key": "mn91",
+   "count": 39,
+   "name": "With Brahmāyu"
+  },
+  {
+   "key": "mn92",
+   "count": 28,
+   "name": "With Sela"
+  },
+  {
+   "key": "mn93",
+   "count": 19,
+   "name": "With Assalāyana"
+  },
+  {
+   "key": "mn94",
+   "count": 33,
+   "name": "With Ghoṭamukha"
+  },
+  {
+   "key": "mn95",
+   "count": 35,
+   "name": "With Caṅkī"
+  },
+  {
+   "key": "mn96",
+   "count": 17,
+   "name": "With Esukārī"
+  },
+  {
+   "key": "mn97",
+   "count": 36,
+   "name": "With Dhanañjāni"
+  },
+  {
+   "key": "mn98",
+   "count": 14,
+   "name": "With Vāseṭṭha"
+  },
+  {
+   "key": "mn99",
+   "count": 29,
+   "name": "With Subha"
+  },
+  {
+   "key": "mn100",
+   "count": 41,
+   "name": "With Saṅgārava"
+  },
+  {
+   "key": "mn101",
+   "count": 46,
+   "name": "At Devadaha"
+  },
+  {
+   "key": "mn102",
+   "count": 25,
+   "name": "The Five and Three"
+  },
+  {
+   "key": "mn103",
+   "count": 17,
+   "name": "Is This What You Think Of Me?"
+  },
+  {
+   "key": "mn104",
+   "count": 18,
+   "name": "At Sāmagāma"
+  },
+  {
+   "key": "mn105",
+   "count": 30,
+   "name": "With Sunakkhatta"
+  },
+  {
+   "key": "mn106",
+   "count": 15,
+   "name": "Conducive to the Imperturbable"
+  },
+  {
+   "key": "mn107",
+   "count": 17,
+   "name": "With Moggallāna the Accountant"
+  },
+  {
+   "key": "mn108",
+   "count": 29,
+   "name": "With Moggallāna the Guardian"
+  },
+  {
+   "key": "mn109",
+   "count": 18,
+   "name": "The Longer Discourse on the Full-Moon Night"
+  },
+  {
+   "key": "mn110",
+   "count": 26,
+   "name": "The Shorter Discourse on the Full-Moon Night"
+  },
+  {
+   "key": "mn111",
+   "count": 23,
+   "name": "One by One"
+  },
+  {
+   "key": "mn112",
+   "count": 21,
+   "name": "The Sixfold Purification"
+  },
+  {
+   "key": "mn113",
+   "count": 21,
+   "name": "A True Person"
+  },
+  {
+   "key": "mn114",
+   "count": 48,
+   "name": "What Should and Should Not Be Cultivated"
+  },
+  {
+   "key": "mn115",
+   "count": 20,
+   "name": "Many Elements"
+  },
+  {
+   "key": "mn116",
+   "count": 7,
+   "name": "At Isigili"
+  },
+  {
+   "key": "mn117",
+   "count": 38,
+   "name": "The Great Forty"
+  },
+  {
+   "key": "mn118",
+   "count": 43,
+   "name": "Mindfulness of Breathing"
+  },
+  {
+   "key": "mn119",
+   "count": 38,
+   "name": "Mindfulness of the Body"
+  },
+  {
+   "key": "mn120",
+   "count": 18,
+   "name": "Rebirth by Choice"
+  },
+  {
+   "key": "mn121",
+   "count": 13,
+   "name": "The Shorter Discourse on Emptiness"
+  },
+  {
+   "key": "mn122",
+   "count": 27,
+   "name": "The Longer Discourse on Emptiness"
+  },
+  {
+   "key": "mn123",
+   "count": 23,
+   "name": "Incredible and Amazing"
+  },
+  {
+   "key": "mn124",
+   "count": 18,
+   "name": "With Bakkula"
+  },
+  {
+   "key": "mn125",
+   "count": 27,
+   "name": "The Level of the Tamed"
+  },
+  {
+   "key": "mn126",
+   "count": 19,
+   "name": "With Bhūmija"
+  },
+  {
+   "key": "mn127",
+   "count": 18,
+   "name": "With Anuruddha"
+  },
+  {
+   "key": "mn128",
+   "count": 32,
+   "name": "Corruptions"
+  },
+  {
+   "key": "mn129",
+   "count": 49,
+   "name": "The Foolish and the Astute"
+  },
+  {
+   "key": "mn130",
+   "count": 31,
+   "name": "Messengers of the Gods"
+  },
+  {
+   "key": "mn131",
+   "count": 11,
+   "name": "One Fine Night"
+  },
+  {
+   "key": "mn132",
+   "count": 13,
+   "name": "Ānanda and One Fine Night"
+  },
+  {
+   "key": "mn133",
+   "count": 21,
+   "name": "Mahākaccāna and One Fine Night"
+  },
+  {
+   "key": "mn134",
+   "count": 9,
+   "name": "Lomasakaṅgiya and One Fine Night"
+  },
+  {
+   "key": "mn135",
+   "count": 21,
+   "name": "The Shorter Analysis of Deeds"
+  },
+  {
+   "key": "mn136",
+   "count": 21,
+   "name": "The Longer Analysis of Deeds"
+  },
+  {
+   "key": "mn137",
+   "count": 28,
+   "name": "The Analysis of the Six Sense Fields"
+  },
+  {
+   "key": "mn138",
+   "count": 24,
+   "name": "A Summary Recital and its Analysis"
+  },
+  {
+   "key": "mn139",
+   "count": 14,
+   "name": "The Analysis of No Strife"
+  },
+  {
+   "key": "mn140",
+   "count": 36,
+   "name": "The Analysis of the Elements"
+  },
+  {
+   "key": "mn141",
+   "count": 32,
+   "name": "The Analysis of the Truths"
+  },
+  {
+   "key": "mn142",
+   "count": 15,
+   "name": "The Analysis of Religious Donations"
+  },
+  {
+   "key": "mn143",
+   "count": 20,
+   "name": "Advice to Anāthapiṇḍika"
+  },
+  {
+   "key": "mn144",
+   "count": 13,
+   "name": "Advice to Channa"
+  },
+  {
+   "key": "mn145",
+   "count": 8,
+   "name": "Advice to Puṇṇa"
+  },
+  {
+   "key": "mn146",
+   "count": 25,
+   "name": "Advice from Nandaka"
+  },
+  {
+   "key": "mn147",
+   "count": 5,
+   "name": "The Shorter Advice to Rāhula"
+  },
+  {
+   "key": "mn148",
+   "count": 29,
+   "name": "Six By Six"
+  },
+  {
+   "key": "mn149",
+   "count": 17,
+   "name": "The Great Discourse on What Relates to the Six Sense Fields"
+  },
+  {
+   "key": "mn150",
+   "count": 7,
+   "name": "With the People of Nagaravinda"
+  },
+  {
+   "key": "mn151",
+   "count": 17,
+   "name": "The Purification of Alms"
+  },
+  {
+   "key": "mn152",
+   "count": 16,
+   "name": "The Development of the Faculties"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sd-samartha-ramadasa",
+ "title": "Samartha Ramadasa stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 427,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 205,
+   "name": "manobodha-skt"
+  },
+  {
+   "key": "3",
+   "count": 17,
+   "name": "bhiima"
+  },
+  {
+   "key": "4",
+   "count": 205,
+   "name": "manobodha-skt2"
+  }
+ ]
+}

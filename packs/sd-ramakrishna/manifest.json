@@ -1,0 +1,443 @@
+{
+ "id": "sd-ramakrishna",
+ "title": "Ramakrishna stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 826,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "svAmiabhedAnandAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "rAmakRRiShNAShTakam1"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "rAmakRRiShNAShTakam2"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "rAmakRRiShNAShTakam3"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "rAmakRRiShNAShTakam4"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "vivekAnandajayAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "vivekAnandAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "shAradAdevyaShTakam1"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "shAradAdevyaShTakam2"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "shAradAdevyaShTakam3"
+  },
+  {
+   "key": "11",
+   "count": 8,
+   "name": "shAradAdevyaShTakam4"
+  },
+  {
+   "key": "12",
+   "count": 8,
+   "name": "shAradArAmakRRiShNAShTakam"
+  },
+  {
+   "key": "13",
+   "count": 42,
+   "name": "rAmakRRiShNAShTottarashatanAmastotram"
+  },
+  {
+   "key": "15",
+   "count": 8,
+   "name": "adbhutAnandastotram"
+  },
+  {
+   "key": "16",
+   "count": 10,
+   "name": "advaitAnandastotram"
+  },
+  {
+   "key": "17",
+   "count": 8,
+   "name": "gadAdharastotram"
+  },
+  {
+   "key": "18",
+   "count": 12,
+   "name": "turIyAnandaprashastipraNAmAnjaliH"
+  },
+  {
+   "key": "19",
+   "count": 5,
+   "name": "svAmitriguNAtItAnandapanchakam"
+  },
+  {
+   "key": "20",
+   "count": 5,
+   "name": "premAnandastotram"
+  },
+  {
+   "key": "21",
+   "count": 12,
+   "name": "brahmAnandastotram"
+  },
+  {
+   "key": "22",
+   "count": 8,
+   "name": "mAtRRistutiH"
+  },
+  {
+   "key": "23",
+   "count": 7,
+   "name": "rAmakRRiShNadhyAnam"
+  },
+  {
+   "key": "24",
+   "count": 1,
+   "name": "rAmakRRiShNadhyAnam2"
+  },
+  {
+   "key": "26",
+   "count": 5,
+   "name": "rAmakRRiShNapanchakam"
+  },
+  {
+   "key": "30",
+   "count": 30,
+   "name": "rAmakRRiShNaprashastiH2"
+  },
+  {
+   "key": "32",
+   "count": 5,
+   "name": "rAmakRRiShNabhaktipanchakam"
+  },
+  {
+   "key": "33",
+   "count": 16,
+   "name": "rAmakRRiShNamangalAshAsanam"
+  },
+  {
+   "key": "34",
+   "count": 21,
+   "name": "rAmakRRiShNamahimodgItiH"
+  },
+  {
+   "key": "35",
+   "count": 4,
+   "name": "rAmakRRiShNavandanA"
+  },
+  {
+   "key": "36",
+   "count": 12,
+   "name": "rAmakRRiShNavandanAstotram"
+  },
+  {
+   "key": "37",
+   "count": 5,
+   "name": "rAmakRRiShNasanghastotram"
+  },
+  {
+   "key": "38",
+   "count": 12,
+   "name": "rAmakRRiShNasuprabhAtam"
+  },
+  {
+   "key": "39",
+   "count": 28,
+   "name": "rAmakRRiShNasuprabhAtam2"
+  },
+  {
+   "key": "40",
+   "count": 7,
+   "name": "rAmakRRiShNastutiH1"
+  },
+  {
+   "key": "41",
+   "count": 13,
+   "name": "rAmakRRiShNastutiH2"
+  },
+  {
+   "key": "42",
+   "count": 20,
+   "name": "rAmakRRiShNastutiH3"
+  },
+  {
+   "key": "43",
+   "count": 1,
+   "name": "rAmakRRiShNastotram10"
+  },
+  {
+   "key": "44",
+   "count": 16,
+   "name": "rAmakRRiShNastotram3"
+  },
+  {
+   "key": "45",
+   "count": 5,
+   "name": "rAmakRRiShNastotram4"
+  },
+  {
+   "key": "46",
+   "count": 8,
+   "name": "rAmakRRiShNastotram5"
+  },
+  {
+   "key": "47",
+   "count": 12,
+   "name": "rAmakRRiShNastotram6"
+  },
+  {
+   "key": "48",
+   "count": 11,
+   "name": "rAmakRRiShNastotram7"
+  },
+  {
+   "key": "49",
+   "count": 8,
+   "name": "rAmakRRiShNastotram8"
+  },
+  {
+   "key": "51",
+   "count": 20,
+   "name": "rAmakRRiShNasmaraNam"
+  },
+  {
+   "key": "52",
+   "count": 13,
+   "name": "rAmakRRiShNAnandastutiH"
+  },
+  {
+   "key": "53",
+   "count": 4,
+   "name": "rAmakRRiShNAvatArastotram"
+  },
+  {
+   "key": "54",
+   "count": 4,
+   "name": "rAmakRRiShNojayati"
+  },
+  {
+   "key": "56",
+   "count": 8,
+   "name": "rAmakRiShNopadesha2"
+  },
+  {
+   "key": "57",
+   "count": 5,
+   "name": "vandemAtaram"
+  },
+  {
+   "key": "58",
+   "count": 5,
+   "name": "vivekapanchakam"
+  },
+  {
+   "key": "59",
+   "count": 6,
+   "name": "vivekAnandajayagItam"
+  },
+  {
+   "key": "61",
+   "count": 5,
+   "name": "vivekAnandapanchakam"
+  },
+  {
+   "key": "63",
+   "count": 13,
+   "name": "vivekAnandaprabhAtaprAnjaliH"
+  },
+  {
+   "key": "64",
+   "count": 8,
+   "name": "vivekAnandaprashastiH"
+  },
+  {
+   "key": "66",
+   "count": 7,
+   "name": "vivekAnandavandanA2"
+  },
+  {
+   "key": "67",
+   "count": 12,
+   "name": "svAmivivekAnandasaMstutiH"
+  },
+  {
+   "key": "68",
+   "count": 4,
+   "name": "svAmivivekAnandastutiH"
+  },
+  {
+   "key": "69",
+   "count": 5,
+   "name": "vivekAnandastotram2"
+  },
+  {
+   "key": "70",
+   "count": 11,
+   "name": "vivekAnandastotram3"
+  },
+  {
+   "key": "71",
+   "count": 10,
+   "name": "vivekAnandastotram4"
+  },
+  {
+   "key": "72",
+   "count": 8,
+   "name": "vivekAnandasmaraNam"
+  },
+  {
+   "key": "73",
+   "count": 5,
+   "name": "shAradAdevIdhyAnam"
+  },
+  {
+   "key": "74",
+   "count": 4,
+   "name": "shAradAdevIdhyAnam2"
+  },
+  {
+   "key": "75",
+   "count": 8,
+   "name": "shAradAdevIsuprabhAtam"
+  },
+  {
+   "key": "76",
+   "count": 18,
+   "name": "shAradAdevIstutiH"
+  },
+  {
+   "key": "77",
+   "count": 11,
+   "name": "shAradAdevIstotram1"
+  },
+  {
+   "key": "78",
+   "count": 8,
+   "name": "shAradAdevIstotram2"
+  },
+  {
+   "key": "79",
+   "count": 10,
+   "name": "shAradAdevIstotram3"
+  },
+  {
+   "key": "80",
+   "count": 12,
+   "name": "shAradAdevIstotram4"
+  },
+  {
+   "key": "81",
+   "count": 8,
+   "name": "shAradAdevIstotram5"
+  },
+  {
+   "key": "82",
+   "count": 10,
+   "name": "shAradAdevIstotrAmRRitam"
+  },
+  {
+   "key": "83",
+   "count": 8,
+   "name": "shAradAmaNidevIstutiH"
+  },
+  {
+   "key": "84",
+   "count": 6,
+   "name": "shAradAmaNimAtRRibhAvastutiH"
+  },
+  {
+   "key": "85",
+   "count": 16,
+   "name": "shAradAmaNivandanA"
+  },
+  {
+   "key": "87",
+   "count": 8,
+   "name": "shAradAmAtRRipraNAmaH"
+  },
+  {
+   "key": "88",
+   "count": 16,
+   "name": "shAradAmAtRRiShoDashikA"
+  },
+  {
+   "key": "89",
+   "count": 7,
+   "name": "shAradAmAtRRisaptakam"
+  },
+  {
+   "key": "90",
+   "count": 8,
+   "name": "shAradAmAtRRistutiH"
+  },
+  {
+   "key": "91",
+   "count": 6,
+   "name": "shAradAsvarUpavyAkhyAnam"
+  },
+  {
+   "key": "92",
+   "count": 5,
+   "name": "shAradeshvarIdhyAnam"
+  },
+  {
+   "key": "93",
+   "count": 9,
+   "name": "shivAnandastotram"
+  },
+  {
+   "key": "94",
+   "count": 20,
+   "name": "sapArShadarAmakRRiShNapraNAmaH"
+  },
+  {
+   "key": "95",
+   "count": 1,
+   "name": "sAradAdevIdhyAnam3"
+  },
+  {
+   "key": "96",
+   "count": 8,
+   "name": "sAradAnandastotram"
+  },
+  {
+   "key": "97",
+   "count": 11,
+   "name": "subodhAnandastotram"
+  }
+ ]
+}

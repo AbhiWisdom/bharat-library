@@ -1,0 +1,278 @@
+{
+ "id": "sd-vadiraja",
+ "title": "Vadiraja",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 690,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "aShTamahiShIyuktakRRiShNastotram"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "kRRiShNastutiHvAdirAja"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "krishna8-5"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "RRiNamochanastotram"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "naraharyaShTakam"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "madhvamunipratApAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "mukhyaprANAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "venkaTeshamangalAShTakam2"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "vyAsastutiH2"
+  },
+  {
+   "key": "10",
+   "count": 6,
+   "name": "sadAchArasmRRitiH"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "hayavadanAShTakam"
+  },
+  {
+   "key": "12",
+   "count": 9,
+   "name": "haribhaktAShTakam"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "haryaShTakam2"
+  },
+  {
+   "key": "14",
+   "count": 11,
+   "name": "abhayasaMstavaH"
+  },
+  {
+   "key": "15",
+   "count": 12,
+   "name": "prArthanAdashakastotram"
+  },
+  {
+   "key": "16",
+   "count": 11,
+   "name": "rAmadashakam"
+  },
+  {
+   "key": "17",
+   "count": 11,
+   "name": "hayagrIvastotram3"
+  },
+  {
+   "key": "18",
+   "count": 11,
+   "name": "hayAsyadashakam"
+  },
+  {
+   "key": "19",
+   "count": 34,
+   "name": "dashavatarastuti"
+  },
+  {
+   "key": "20",
+   "count": 9,
+   "name": "dashAvatArastotra"
+  },
+  {
+   "key": "21",
+   "count": 4,
+   "name": "varAhapanchakam"
+  },
+  {
+   "key": "23",
+   "count": 30,
+   "name": "vedavyAsastotram1pAShaNDakhaNDana"
+  },
+  {
+   "key": "24",
+   "count": 39,
+   "name": "hayagrIvadhyAnaprakaraNam"
+  },
+  {
+   "key": "25",
+   "count": 15,
+   "name": "durgAstavaH2vAdirAja"
+  },
+  {
+   "key": "26",
+   "count": 23,
+   "name": "rAmakavacham3"
+  },
+  {
+   "key": "27",
+   "count": 15,
+   "name": "kRRiShNarAmAvatAracharitaratnasangrahaH"
+  },
+  {
+   "key": "28",
+   "count": 27,
+   "name": "kRRiShNastutiH2vAdirAja"
+  },
+  {
+   "key": "29",
+   "count": 9,
+   "name": "kRRiShNastotramvAdirAja"
+  },
+  {
+   "key": "30",
+   "count": 13,
+   "name": "lakShmIAryAvRRittam"
+  },
+  {
+   "key": "31",
+   "count": 19,
+   "name": "shrIshaguNadarpaNastotram"
+  },
+  {
+   "key": "32",
+   "count": 5,
+   "name": "navagrahastotravAdirAja"
+  },
+  {
+   "key": "33",
+   "count": 6,
+   "name": "akShapanchakam"
+  },
+  {
+   "key": "34",
+   "count": 6,
+   "name": "hayagrIvapanchakam2"
+  },
+  {
+   "key": "35",
+   "count": 6,
+   "name": "hitopadeshaHvAdirAja"
+  },
+  {
+   "key": "37",
+   "count": 11,
+   "name": "ApAdastotram"
+  },
+  {
+   "key": "38",
+   "count": 15,
+   "name": "chintAkhaNDanastotram"
+  },
+  {
+   "key": "39",
+   "count": 12,
+   "name": "dhIshuddhistotram"
+  },
+  {
+   "key": "40",
+   "count": 6,
+   "name": "varAhahayavadanastotram"
+  },
+  {
+   "key": "41",
+   "count": 4,
+   "name": "hayagriva"
+  },
+  {
+   "key": "42",
+   "count": 15,
+   "name": "kurustutiHlakAravibhaktyekatAstutiH"
+  },
+  {
+   "key": "43",
+   "count": 9,
+   "name": "paramastutiH"
+  },
+  {
+   "key": "44",
+   "count": 15,
+   "name": "vibhIShaNahanumatsaMvAdarUpavAyustutiH"
+  },
+  {
+   "key": "45",
+   "count": 13,
+   "name": "sahasrArastutiH"
+  },
+  {
+   "key": "46",
+   "count": 18,
+   "name": "hayagrIvastutiH"
+  },
+  {
+   "key": "47",
+   "count": 5,
+   "name": "rameshastotram"
+  },
+  {
+   "key": "48",
+   "count": 76,
+   "name": "chakrastutiH"
+  },
+  {
+   "key": "49",
+   "count": 18,
+   "name": "trivikramastotram"
+  },
+  {
+   "key": "51",
+   "count": 4,
+   "name": "naivedyaprakAraH"
+  },
+  {
+   "key": "52",
+   "count": 9,
+   "name": "viShNustutiH"
+  },
+  {
+   "key": "54",
+   "count": 6,
+   "name": "sankalpapaddhatiH"
+  },
+  {
+   "key": "55",
+   "count": 23,
+   "name": "saptarAtrotsavaprakAraH"
+  },
+  {
+   "key": "56",
+   "count": 1,
+   "name": "svApnapadyam"
+  }
+ ]
+}

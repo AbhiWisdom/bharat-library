@@ -1,0 +1,58 @@
+{
+ "id": "sd-ekashloki",
+ "title": "Ekashloki stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 8,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 1,
+   "name": "upadeshaH"
+  },
+  {
+   "key": "3",
+   "count": 1,
+   "name": "ekashlokI2"
+  },
+  {
+   "key": "5",
+   "count": 1,
+   "name": "ekashlokInavagrahastotram"
+  },
+  {
+   "key": "12",
+   "count": 1,
+   "name": "ekashlokiraama2"
+  },
+  {
+   "key": "13",
+   "count": 1,
+   "name": "ekashlokiraama3"
+  },
+  {
+   "key": "14",
+   "count": 1,
+   "name": "ekashlokIsundarakANDam"
+  },
+  {
+   "key": "15",
+   "count": 1,
+   "name": "ekashlokIstotramshrIdharasvAmI"
+  },
+  {
+   "key": "16",
+   "count": 1,
+   "name": "navaratnAniekashlokI"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "sd-shrikrishnalilashukamuni",
+ "title": "Shrikrishnalilashukamuni stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 239,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "anubhavAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "kRRiShNavaradAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "bAlagopAlAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 25,
+   "name": "mahAkAlAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 13,
+   "name": "dakShiNAmUrtistavaH"
+  },
+  {
+   "key": "6",
+   "count": 12,
+   "name": "nRRisiMhanavaratnastavaH"
+  },
+  {
+   "key": "7",
+   "count": 11,
+   "name": "kArkoTakam"
+  },
+  {
+   "key": "8",
+   "count": 30,
+   "name": "sarasvatInakShatramAlAstavaH"
+  },
+  {
+   "key": "9",
+   "count": 15,
+   "name": "adbhutastutiH"
+  },
+  {
+   "key": "10",
+   "count": 47,
+   "name": "abhinavakaustubhamAlA"
+  },
+  {
+   "key": "11",
+   "count": 60,
+   "name": "vRRindAvanastotram2"
+  }
+ ]
+}

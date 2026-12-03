@@ -1,0 +1,28 @@
+{
+ "id": "sd-yamunacharya",
+ "title": "Yamunacharya",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 71,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 5,
+   "name": "varadavallabhastotram"
+  },
+  {
+   "key": "2",
+   "count": 66,
+   "name": "stotraratnaAlavandAra"
+  }
+ ]
+}

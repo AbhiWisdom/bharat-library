@@ -1,0 +1,518 @@
+{
+ "id": "sd-dashavatara",
+ "title": "Dashavatara stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1479,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "nRRisiMhaRRiNamuktistotram"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "nrisimhAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "nRRisiMhAShTakam3"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "nRRisiMhAShTakam4"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "nRRisiMhAShTakam6"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "parashurAmAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "parashurAmAShTakamrasendu"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "parashurAmAShTakam3"
+  },
+  {
+   "key": "9",
+   "count": 11,
+   "name": "maTTapallinRRisimhamangalAShTakam"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "varAhastotramdharaNi"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "varAhAShTakam"
+  },
+  {
+   "key": "13",
+   "count": 1,
+   "name": "nRisinha108-2"
+  },
+  {
+   "key": "20",
+   "count": 4,
+   "name": "aryamAkRRitaMkUrmastotram"
+  },
+  {
+   "key": "21",
+   "count": 34,
+   "name": "nrisinhastotra"
+  },
+  {
+   "key": "22",
+   "count": 7,
+   "name": "prahlAdakRRitaM1nRRisiMhastotram"
+  },
+  {
+   "key": "23",
+   "count": 43,
+   "name": "prahlAdakRRitaM2nRRisiMhastotram"
+  },
+  {
+   "key": "24",
+   "count": 4,
+   "name": "manukRRitaMmatsyastotram"
+  },
+  {
+   "key": "25",
+   "count": 12,
+   "name": "RRiShibhiHkRRitaMvarAhastotram04"
+  },
+  {
+   "key": "26",
+   "count": 5,
+   "name": "bhUdevIkRRitaMvarAhastotram05"
+  },
+  {
+   "key": "28",
+   "count": 70,
+   "name": "narasimhakavach"
+  },
+  {
+   "key": "29",
+   "count": 1,
+   "name": "kashyapakRRitaMvAmanastotram"
+  },
+  {
+   "key": "30",
+   "count": 5,
+   "name": "balikRRitaMvAmanastotram"
+  },
+  {
+   "key": "31",
+   "count": 10,
+   "name": "anantastavaH"
+  },
+  {
+   "key": "32",
+   "count": 37,
+   "name": "avatArabodhaH"
+  },
+  {
+   "key": "34",
+   "count": 8,
+   "name": "aShTamukhagaNDabheruNDanRRisiMhastavaH"
+  },
+  {
+   "key": "36",
+   "count": 11,
+   "name": "kalkistavaH"
+  },
+  {
+   "key": "37",
+   "count": 11,
+   "name": "kalkistotra"
+  },
+  {
+   "key": "38",
+   "count": 14,
+   "name": "kArtikadAmodarastotram"
+  },
+  {
+   "key": "39",
+   "count": 4,
+   "name": "kUrmastutiH"
+  },
+  {
+   "key": "40",
+   "count": 4,
+   "name": "kUrmastutiH2"
+  },
+  {
+   "key": "41",
+   "count": 14,
+   "name": "munibhiHkRRitaMkUrmastotram"
+  },
+  {
+   "key": "43",
+   "count": 10,
+   "name": "dashAvatAraprArthanA"
+  },
+  {
+   "key": "45",
+   "count": 13,
+   "name": "dashAvatArastutiH2"
+  },
+  {
+   "key": "47",
+   "count": 13,
+   "name": "dashAvatArastotram5"
+  },
+  {
+   "key": "49",
+   "count": 11,
+   "name": "dashAvatArastotram7"
+  },
+  {
+   "key": "50",
+   "count": 9,
+   "name": "dashAvatArastotramAnandatIrtha"
+  },
+  {
+   "key": "51",
+   "count": 10,
+   "name": "dashAvatArastotram13"
+  },
+  {
+   "key": "52",
+   "count": 13,
+   "name": "dashAvatArastotram14"
+  },
+  {
+   "key": "53",
+   "count": 1,
+   "name": "dashAvatArastotram15"
+  },
+  {
+   "key": "54",
+   "count": 11,
+   "name": "dashAvatAraharigAthA"
+  },
+  {
+   "key": "55",
+   "count": 9,
+   "name": "narasiMhaHchatuHsaptatiHrUpaH"
+  },
+  {
+   "key": "56",
+   "count": 9,
+   "name": "narasinhaRiNamochanastotra"
+  },
+  {
+   "key": "58",
+   "count": 36,
+   "name": "vaishAkhamAsenarasiMhajayantIvratam"
+  },
+  {
+   "key": "60",
+   "count": 43,
+   "name": "narasiMhastutiHprahlAda"
+  },
+  {
+   "key": "61",
+   "count": 27,
+   "name": "narasiMhastutiHprahlAda2"
+  },
+  {
+   "key": "62",
+   "count": 8,
+   "name": "shankarakRRitAnarasiMhastutiH"
+  },
+  {
+   "key": "64",
+   "count": 21,
+   "name": "narasimha"
+  },
+  {
+   "key": "65",
+   "count": 7,
+   "name": "prahlAdakRRitaMnarasiMhastotram"
+  },
+  {
+   "key": "66",
+   "count": 5,
+   "name": "brahmakRRitaMnarasiMhastotram"
+  },
+  {
+   "key": "67",
+   "count": 13,
+   "name": "brahmAdibhiHkRRitaMnarasiMhastotram"
+  },
+  {
+   "key": "69",
+   "count": 15,
+   "name": "nRRisiMhakaruNArasastotram2"
+  },
+  {
+   "key": "70",
+   "count": 37,
+   "name": "nRRisiMhakavachamapamRRityuharam"
+  },
+  {
+   "key": "71",
+   "count": 26,
+   "name": "nRRisiMhakavacham"
+  },
+  {
+   "key": "74",
+   "count": 7,
+   "name": "nRRisiMhapanchAmRRitam"
+  },
+  {
+   "key": "75",
+   "count": 9,
+   "name": "nRRisiMhaprAdurbhavaH"
+  },
+  {
+   "key": "78",
+   "count": 11,
+   "name": "nRRisiMhastavaH"
+  },
+  {
+   "key": "80",
+   "count": 27,
+   "name": "nRRisiMhastavanahAraH"
+  },
+  {
+   "key": "81",
+   "count": 6,
+   "name": "nRRisiMhastutiH"
+  },
+  {
+   "key": "82",
+   "count": 18,
+   "name": "nRRisimhastutishani"
+  },
+  {
+   "key": "83",
+   "count": 10,
+   "name": "brahmakRRitAnRRisiMhastutiH"
+  },
+  {
+   "key": "84",
+   "count": 6,
+   "name": "nrisinhastotra2"
+  },
+  {
+   "key": "85",
+   "count": 11,
+   "name": "nRRisiMhastotram3"
+  },
+  {
+   "key": "87",
+   "count": 8,
+   "name": "prahlAdakRRitanRRisiMhastotram6"
+  },
+  {
+   "key": "88",
+   "count": 15,
+   "name": "indradyumnakRRitaMnRRisiMhastotram"
+  },
+  {
+   "key": "90",
+   "count": 25,
+   "name": "nRisiMhastotramgaruDapurANa"
+  },
+  {
+   "key": "91",
+   "count": 37,
+   "name": "devaiHkRRitaMnRRisiMhastotram"
+  },
+  {
+   "key": "92",
+   "count": 7,
+   "name": "nrisimhastotraramachandra"
+  },
+  {
+   "key": "93",
+   "count": 21,
+   "name": "pishAchamochanastotram"
+  },
+  {
+   "key": "94",
+   "count": 23,
+   "name": "prahlAdakRRitaMnRRisiMhastotram"
+  },
+  {
+   "key": "95",
+   "count": 5,
+   "name": "brahmaproktaMnRRisiMhastotram"
+  },
+  {
+   "key": "96",
+   "count": 8,
+   "name": "vIrabhadrakRRitaMnRRisiMhastotram"
+  },
+  {
+   "key": "97",
+   "count": 18,
+   "name": "sarvaduHkhaparihArastotram"
+  },
+  {
+   "key": "99",
+   "count": 22,
+   "name": "nRRisiMhArchanapaddhatiH"
+  },
+  {
+   "key": "101",
+   "count": 12,
+   "name": "nRRisiMhaikAdashI"
+  },
+  {
+   "key": "102",
+   "count": 43,
+   "name": "parashurAmatantrammerutantre"
+  },
+  {
+   "key": "103",
+   "count": 4,
+   "name": "parashustuti"
+  },
+  {
+   "key": "104",
+   "count": 13,
+   "name": "parashurAmastotram"
+  },
+  {
+   "key": "105",
+   "count": 8,
+   "name": "parashurAmasyavRRittaMparaMshobhanam"
+  },
+  {
+   "key": "106",
+   "count": 7,
+   "name": "buddhastavaH"
+  },
+  {
+   "key": "107",
+   "count": 11,
+   "name": "matsyastutiH"
+  },
+  {
+   "key": "108",
+   "count": 6,
+   "name": "bhUmidevikRRitaMyajnavarAhastotram"
+  },
+  {
+   "key": "109",
+   "count": 33,
+   "name": "laxminrisimhaSup"
+  },
+  {
+   "key": "110",
+   "count": 57,
+   "name": "varAhakavacham"
+  },
+  {
+   "key": "111",
+   "count": 10,
+   "name": "brahmAdyaiHkRRitaMvarAhastotram03"
+  },
+  {
+   "key": "112",
+   "count": 11,
+   "name": "brahmAdibhiHkRRitaMvarAhastotram06"
+  },
+  {
+   "key": "113",
+   "count": 7,
+   "name": "devAdibhiHkRRitaMvarAhastotram07"
+  },
+  {
+   "key": "114",
+   "count": 6,
+   "name": "nandabhUpatikRRitaMvarAhastotram08"
+  },
+  {
+   "key": "115",
+   "count": 22,
+   "name": "pRRithivIkRRitaMvarAhastotram09"
+  },
+  {
+   "key": "116",
+   "count": 57,
+   "name": "varAhastotrammuShNesham"
+  },
+  {
+   "key": "117",
+   "count": 12,
+   "name": "sanakAdiRRiShibhiHkRRitaMvarAhastotram"
+  },
+  {
+   "key": "118",
+   "count": 14,
+   "name": "balayeprahlAdaproktaMvAmanaprAdurbhAvavarNanam"
+  },
+  {
+   "key": "119",
+   "count": 9,
+   "name": "vAmanastutiH"
+  },
+  {
+   "key": "121",
+   "count": 26,
+   "name": "vAmanastotrampadmapurANa"
+  },
+  {
+   "key": "122",
+   "count": 15,
+   "name": "vAmanastotraMbrahmakRRitam"
+  },
+  {
+   "key": "123",
+   "count": 14,
+   "name": "brahmaNAkRRitaMvAmanastotram"
+  },
+  {
+   "key": "124",
+   "count": 8,
+   "name": "sanakAdibhiHkRRitaMvAmanastotram"
+  },
+  {
+   "key": "125",
+   "count": 15,
+   "name": "vAmanasyavishvarUpavarNanam"
+  },
+  {
+   "key": "127",
+   "count": 15,
+   "name": "vijayanArasiMhastutiH"
+  },
+  {
+   "key": "128",
+   "count": 9,
+   "name": "viShNustutimArkaNDeyoktamNP"
+  },
+  {
+   "key": "130",
+   "count": 1,
+   "name": "sudarshanachakrakavacham6"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "sd-valmiki",
+ "title": "Valmiki stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 301,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "gangAShTakamValmiki"
+  },
+  {
+   "key": "2",
+   "count": 53,
+   "name": "raama108stAnanda"
+  },
+  {
+   "key": "6",
+   "count": 62,
+   "name": "hanumatkavachaAnanda"
+  },
+  {
+   "key": "7",
+   "count": 28,
+   "name": "bharatakavachaAnanda"
+  },
+  {
+   "key": "8",
+   "count": 34,
+   "name": "raamakavachaAnanda"
+  },
+  {
+   "key": "9",
+   "count": 24,
+   "name": "laxmanakavachaAnanda"
+  },
+  {
+   "key": "10",
+   "count": 33,
+   "name": "shatrughnakavachaAnanda"
+  },
+  {
+   "key": "11",
+   "count": 34,
+   "name": "siitaakavachaAnanda"
+  },
+  {
+   "key": "13",
+   "count": 8,
+   "name": "rama1000nAmAvalIAnanda"
+  },
+  {
+   "key": "14",
+   "count": 16,
+   "name": "jIvitayAthArthyam"
+  }
+ ]
+}

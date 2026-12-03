@@ -1,0 +1,283 @@
+{
+ "id": "sd-nimbarkacharya",
+ "title": "Nimbarkacharya",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 845,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 18,
+   "name": "giridhArisharaNAShTakaMstotram"
+  },
+  {
+   "key": "2",
+   "count": 18,
+   "name": "dhanvantarikRRipAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 18,
+   "name": "nimbArkavandanAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "nimbArkastotram1"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "bhagavannimbArkamahAmunIndrAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 18,
+   "name": "bhAratamAtRRiguNAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 22,
+   "name": "mAdhavaprapannAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 18,
+   "name": "mAnasAShTakastotram"
+  },
+  {
+   "key": "9",
+   "count": 8,
+   "name": "mukundavandanAShTakam"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "mukundasmaraNAShTakam"
+  },
+  {
+   "key": "11",
+   "count": 10,
+   "name": "yamunAShTakam11"
+  },
+  {
+   "key": "12",
+   "count": 9,
+   "name": "rAdhAkRRiShNAShTakam2"
+  },
+  {
+   "key": "13",
+   "count": 18,
+   "name": "rAdhAkRRiShNAShTakastotram"
+  },
+  {
+   "key": "14",
+   "count": 9,
+   "name": "rAdhAvarAShTakam"
+  },
+  {
+   "key": "15",
+   "count": 9,
+   "name": "rAdhAShTakam3"
+  },
+  {
+   "key": "16",
+   "count": 8,
+   "name": "rAdhAShTakam4"
+  },
+  {
+   "key": "17",
+   "count": 16,
+   "name": "rAdhAShTakastotram"
+  },
+  {
+   "key": "18",
+   "count": 8,
+   "name": "santadAsAShTakam"
+  },
+  {
+   "key": "19",
+   "count": 17,
+   "name": "sarveshvarasharaNadevAchAryAShTakaMstotram"
+  },
+  {
+   "key": "20",
+   "count": 18,
+   "name": "haMsAShTakastotram"
+  },
+  {
+   "key": "21",
+   "count": 32,
+   "name": "nimbArkAShTottarashatanAmastotram"
+  },
+  {
+   "key": "23",
+   "count": 10,
+   "name": "devarShichatushshlokI"
+  },
+  {
+   "key": "24",
+   "count": 4,
+   "name": "nimbArkachatushshlokI"
+  },
+  {
+   "key": "25",
+   "count": 4,
+   "name": "parashurAmadevAchAryachatushshlokI"
+  },
+  {
+   "key": "26",
+   "count": 10,
+   "name": "shrInivAsAchAryachatushshlokI"
+  },
+  {
+   "key": "27",
+   "count": 10,
+   "name": "sanakAdichatushshlokI"
+  },
+  {
+   "key": "28",
+   "count": 10,
+   "name": "haMsachatushshlokI"
+  },
+  {
+   "key": "29",
+   "count": 21,
+   "name": "parashurAmadashashlokI"
+  },
+  {
+   "key": "30",
+   "count": 11,
+   "name": "pItAmbaradashashlokI"
+  },
+  {
+   "key": "31",
+   "count": 21,
+   "name": "puShkaradashashlokI"
+  },
+  {
+   "key": "32",
+   "count": 22,
+   "name": "rAmanAmadashashlokI"
+  },
+  {
+   "key": "33",
+   "count": 18,
+   "name": "sItArAmadashashlokI2"
+  },
+  {
+   "key": "34",
+   "count": 22,
+   "name": "sItArAmadashashlokI"
+  },
+  {
+   "key": "35",
+   "count": 4,
+   "name": "AchAryapanchAyatanastavanam"
+  },
+  {
+   "key": "36",
+   "count": 5,
+   "name": "AchAryaparamparAstotram"
+  },
+  {
+   "key": "37",
+   "count": 21,
+   "name": "gurumahimaviMshatiH"
+  },
+  {
+   "key": "39",
+   "count": 34,
+   "name": "guruShoDashIstotram"
+  },
+  {
+   "key": "40",
+   "count": 61,
+   "name": "nimbArkakavacham"
+  },
+  {
+   "key": "43",
+   "count": 7,
+   "name": "nAmAvalI"
+  },
+  {
+   "key": "44",
+   "count": 6,
+   "name": "nimbArkastotram2"
+  },
+  {
+   "key": "45",
+   "count": 9,
+   "name": "santadAsastotram"
+  },
+  {
+   "key": "46",
+   "count": 5,
+   "name": "sarveshvaraprAtaHstotram"
+  },
+  {
+   "key": "47",
+   "count": 10,
+   "name": "kRRiShNaprAtaHsmaraNastotram"
+  },
+  {
+   "key": "48",
+   "count": 17,
+   "name": "kRRiShNastavaH"
+  },
+  {
+   "key": "49",
+   "count": 12,
+   "name": "bhagavatstutiHsAyankAlIna"
+  },
+  {
+   "key": "50",
+   "count": 12,
+   "name": "yugmapanchashlokI"
+  },
+  {
+   "key": "51",
+   "count": 10,
+   "name": "vedAntadashashlokI"
+  },
+  {
+   "key": "52",
+   "count": 14,
+   "name": "sarveshvarapraNatipadyAvalI"
+  },
+  {
+   "key": "53",
+   "count": 16,
+   "name": "sarveshvaraprapattistotram"
+  },
+  {
+   "key": "54",
+   "count": 5,
+   "name": "dhanvantarimangalAcharaNam"
+  },
+  {
+   "key": "55",
+   "count": 64,
+   "name": "kausalyAnandanastotram"
+  },
+  {
+   "key": "56",
+   "count": 18,
+   "name": "bhAratabhAratIstotram"
+  },
+  {
+   "key": "57",
+   "count": 52,
+   "name": "rAmastavarAjaH"
+  }
+ ]
+}

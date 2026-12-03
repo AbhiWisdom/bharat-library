@@ -1,0 +1,28 @@
+{
+ "id": "sd-gaudapada",
+ "title": "Gaudapada",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 155,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 103,
+   "name": "shrividya"
+  },
+  {
+   "key": "2",
+   "count": 52,
+   "name": "subhagodayastuti"
+  }
+ ]
+}

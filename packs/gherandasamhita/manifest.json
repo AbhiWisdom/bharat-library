@@ -1,0 +1,47 @@
+{
+ "id": "gherandasamhita",
+ "title": "Gheraṇḍasaṃhitā",
+ "group": "Yoga",
+ "format": "dcs",
+ "title_dev": "घेरण्डसंहिता",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 367,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 61
+  },
+  {
+   "key": "2",
+   "count": 45
+  },
+  {
+   "key": "3",
+   "count": 100
+  },
+  {
+   "key": "4",
+   "count": 18
+  },
+  {
+   "key": "5",
+   "count": 98
+  },
+  {
+   "key": "6",
+   "count": 23
+  },
+  {
+   "key": "7",
+   "count": 22
+  }
+ ],
+ "complete": true
+}

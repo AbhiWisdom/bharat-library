@@ -1,0 +1,23 @@
+{
+ "id": "sd-muttusvami-dikshitara",
+ "title": "Muttusvami Dikshitara stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "3",
+   "count": 1,
+   "name": "navagrahakIrtanadikShitAra"
+  }
+ ]
+}

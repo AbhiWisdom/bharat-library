@@ -1,0 +1,73 @@
+{
+ "id": "sd-rigveda",
+ "title": "Rigveda suktas",
+ "title_dev": "",
+ "group": "Veda",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 265,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "3",
+   "count": 16,
+   "name": "s-sukta"
+  },
+  {
+   "key": "7",
+   "count": 33,
+   "name": "aitareya"
+  },
+  {
+   "key": "8",
+   "count": 33,
+   "name": "aitareyopaniShatsasvarA"
+  },
+  {
+   "key": "9",
+   "count": 53,
+   "name": "kaushhiitaki"
+  },
+  {
+   "key": "11",
+   "count": 16,
+   "name": "deviisuukta"
+  },
+  {
+   "key": "14",
+   "count": 56,
+   "name": "nadabindu"
+  },
+  {
+   "key": "15",
+   "count": 7,
+   "name": "naasadiiya"
+  },
+  {
+   "key": "17",
+   "count": 9,
+   "name": "bahvricha"
+  },
+  {
+   "key": "18",
+   "count": 11,
+   "name": "mudgala"
+  },
+  {
+   "key": "20",
+   "count": 8,
+   "name": "raatrisuukta"
+  },
+  {
+   "key": "22",
+   "count": 23,
+   "name": "saubhagya"
+  }
+ ]
+}

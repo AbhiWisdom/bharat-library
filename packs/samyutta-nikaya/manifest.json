@@ -1,0 +1,299 @@
+{
+ "id": "samyutta-nikaya",
+ "title": "Saṁyutta Nikāya — Linked Discourses",
+ "title_dev": "संयुत्तनिकाय",
+ "group": "Pali Canon",
+ "lang": "pi",
+ "format": "suttacentral",
+ "complete": true,
+ "source": {
+  "title": "SuttaCentral — Mahāsaṅgīti Pali; English by Bhikkhu Sujato",
+  "url": "https://suttacentral.net",
+  "licence": "CC0 1.0 (public domain)"
+ },
+ "public": true,
+ "verse_count": 6765,
+ "has_english": 6410,
+ "chapters": [
+  {
+   "key": "sn1",
+   "count": 352,
+   "name": "Crossing the Flood"
+  },
+  {
+   "key": "sn2",
+   "count": 199,
+   "name": "With Kassapa (1st)"
+  },
+  {
+   "key": "sn3",
+   "count": 185,
+   "name": "Young"
+  },
+  {
+   "key": "sn4",
+   "count": 163,
+   "name": "Mortification"
+  },
+  {
+   "key": "sn5",
+   "count": 66,
+   "name": "With Āḷavikā"
+  },
+  {
+   "key": "sn6",
+   "count": 118,
+   "name": "The Appeal of the Divinity"
+  },
+  {
+   "key": "sn7",
+   "count": 164,
+   "name": "With Dhanañjānī"
+  },
+  {
+   "key": "sn8",
+   "count": 76,
+   "name": "Renounced"
+  },
+  {
+   "key": "sn9",
+   "count": 70,
+   "name": "Seclusion"
+  },
+  {
+   "key": "sn10",
+   "count": 76,
+   "name": "With Indaka"
+  },
+  {
+   "key": "sn11",
+   "count": 168,
+   "name": "With Suvīra"
+  },
+  {
+   "key": "sn12",
+   "count": 510,
+   "name": "Dependent Origination"
+  },
+  {
+   "key": "sn13",
+   "count": 26,
+   "name": "A Fingernail"
+  },
+  {
+   "key": "sn14",
+   "count": 134,
+   "name": "Diversity of Elements"
+  },
+  {
+   "key": "sn15",
+   "count": 45,
+   "name": "Grass and Sticks"
+  },
+  {
+   "key": "sn16",
+   "count": 106,
+   "name": "Content"
+  },
+  {
+   "key": "sn17",
+   "count": 51,
+   "name": "Grim"
+  },
+  {
+   "key": "sn18",
+   "count": 28,
+   "name": "The Eye, Etc."
+  },
+  {
+   "key": "sn19",
+   "count": 28,
+   "name": "A Skeleton"
+  },
+  {
+   "key": "sn20",
+   "count": 24,
+   "name": "A Roof Peak"
+  },
+  {
+   "key": "sn21",
+   "count": 51,
+   "name": "With Kolita"
+  },
+  {
+   "key": "sn22",
+   "count": 624,
+   "name": "Nakula’s Father"
+  },
+  {
+   "key": "sn23",
+   "count": 56,
+   "name": "About Māra"
+  },
+  {
+   "key": "sn24",
+   "count": 94,
+   "name": "Winds"
+  },
+  {
+   "key": "sn25",
+   "count": 14,
+   "name": "The Eye"
+  },
+  {
+   "key": "sn26",
+   "count": 12,
+   "name": "The Eye"
+  },
+  {
+   "key": "sn27",
+   "count": 11,
+   "name": "The Eye"
+  },
+  {
+   "key": "sn28",
+   "count": 21,
+   "name": "Born of Seclusion"
+  },
+  {
+   "key": "sn29",
+   "count": 20,
+   "name": "Plain Version"
+  },
+  {
+   "key": "sn30",
+   "count": 7,
+   "name": "Plain Version"
+  },
+  {
+   "key": "sn31",
+   "count": 8,
+   "name": "Plain Version"
+  },
+  {
+   "key": "sn32",
+   "count": 10,
+   "name": "Plain Version"
+  },
+  {
+   "key": "sn33",
+   "count": 28,
+   "name": "Not Knowing Form"
+  },
+  {
+   "key": "sn34",
+   "count": 35,
+   "name": "Entering Immersion"
+  },
+  {
+   "key": "sn35",
+   "count": 855,
+   "name": "The Interior as Impermanent"
+  },
+  {
+   "key": "sn36",
+   "count": 107,
+   "name": "Immersion"
+  },
+  {
+   "key": "sn37",
+   "count": 42,
+   "name": "A Lady"
+  },
+  {
+   "key": "sn38",
+   "count": 20,
+   "name": "A Question About Extinguishment"
+  },
+  {
+   "key": "sn39",
+   "count": 5,
+   "name": "With Sāmaṇḍaka on Extinguishment"
+  },
+  {
+   "key": "sn40",
+   "count": 80,
+   "name": "A Question About the First Absorption"
+  },
+  {
+   "key": "sn41",
+   "count": 57,
+   "name": "The Fetter"
+  },
+  {
+   "key": "sn42",
+   "count": 110,
+   "name": "Fury"
+  },
+  {
+   "key": "sn43",
+   "count": 59,
+   "name": "Mindfulness of the Body"
+  },
+  {
+   "key": "sn44",
+   "count": 72,
+   "name": "With Khemā"
+  },
+  {
+   "key": "sn45",
+   "count": 216,
+   "name": "Ignorance"
+  },
+  {
+   "key": "sn46",
+   "count": 290,
+   "name": "The Himalaya"
+  },
+  {
+   "key": "sn47",
+   "count": 178,
+   "name": "In Ambapālī’s Mango Grove"
+  },
+  {
+   "key": "sn48",
+   "count": 186,
+   "name": "Plain Version"
+  },
+  {
+   "key": "sn49",
+   "count": 12,
+   "name": "Sloping East, Etc."
+  },
+  {
+   "key": "sn50",
+   "count": 17,
+   "name": "Sloping East, Etc."
+  },
+  {
+   "key": "sn51",
+   "count": 156,
+   "name": "From the Near Shore"
+  },
+  {
+   "key": "sn52",
+   "count": 50,
+   "name": "In Private (1st)"
+  },
+  {
+   "key": "sn53",
+   "count": 11,
+   "name": "Absorptions, Etc."
+  },
+  {
+   "key": "sn54",
+   "count": 121,
+   "name": "One Thing"
+  },
+  {
+   "key": "sn55",
+   "count": 285,
+   "name": "A Wheel-Turning Monarch"
+  },
+  {
+   "key": "sn56",
+   "count": 256,
+   "name": "Immersion"
+  }
+ ]
+}

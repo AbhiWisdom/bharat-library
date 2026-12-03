@@ -1,0 +1,358 @@
+{
+ "id": "sd-puja",
+ "title": "Puja stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 2335,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 14,
+   "name": "aviyogavratapUjAvidhiH"
+  },
+  {
+   "key": "2",
+   "count": 52,
+   "name": "parApUjAprakAshastotram"
+  },
+  {
+   "key": "4",
+   "count": 16,
+   "name": "bAlAnirguNamAnasapUjAparAbhAvanAstotram"
+  },
+  {
+   "key": "5",
+   "count": 16,
+   "name": "bAlAmAnasapUjA"
+  },
+  {
+   "key": "7",
+   "count": 82,
+   "name": "bAlAsaparyApUjA"
+  },
+  {
+   "key": "8",
+   "count": 26,
+   "name": "chandrashekharendrapUjAvidhAnam"
+  },
+  {
+   "key": "9",
+   "count": 27,
+   "name": "rAghavendrapAdukApUjAvidhAnam"
+  },
+  {
+   "key": "10",
+   "count": 66,
+   "name": "rAghavendrapUjAvidhAnam"
+  },
+  {
+   "key": "12",
+   "count": 19,
+   "name": "durgaamaanasa"
+  },
+  {
+   "key": "14",
+   "count": 31,
+   "name": "vanadurgAmantravidhAnam"
+  },
+  {
+   "key": "16",
+   "count": 24,
+   "name": "kAshIpraviShTuMkAshmIragaNanAyakAdipUjanamahattvavarNanam"
+  },
+  {
+   "key": "17",
+   "count": 57,
+   "name": "gaNeshapUjAvidhi"
+  },
+  {
+   "key": "18",
+   "count": 72,
+   "name": "gaNeshabAhyapUjA"
+  },
+  {
+   "key": "19",
+   "count": 9,
+   "name": "gaNeshamAnasapUjA2"
+  },
+  {
+   "key": "20",
+   "count": 88,
+   "name": "gaNeshamAnasapUjA"
+  },
+  {
+   "key": "25",
+   "count": 1,
+   "name": "sankaTaharachaturthIlaghupUjAkramaH"
+  },
+  {
+   "key": "28",
+   "count": 16,
+   "name": "sudarshanachakrastotram"
+  },
+  {
+   "key": "29",
+   "count": 58,
+   "name": "hayagrIvapUjAvidhiH"
+  },
+  {
+   "key": "30",
+   "count": 55,
+   "name": "hayagrIvapUjAstotram"
+  },
+  {
+   "key": "34",
+   "count": 54,
+   "name": "hanumanmAnasikapUjA"
+  },
+  {
+   "key": "36",
+   "count": 19,
+   "name": "anaghAlakShmIvratapUjA"
+  },
+  {
+   "key": "37",
+   "count": 12,
+   "name": "kAmAkShIpUjanam"
+  },
+  {
+   "key": "39",
+   "count": 6,
+   "name": "tAriNIpArijAtaH"
+  },
+  {
+   "key": "41",
+   "count": 13,
+   "name": "shivapUjAsAdhanAni1snAnakarmashivamantropadesham"
+  },
+  {
+   "key": "43",
+   "count": 41,
+   "name": "umAmaheshvarabAhyApyupachArapUjAvarNanam"
+  },
+  {
+   "key": "44",
+   "count": 5,
+   "name": "umAmaheshvarAngapUjAvarNanam"
+  },
+  {
+   "key": "46",
+   "count": 24,
+   "name": "kailAseshvarapradoShapUjAvarNanam1"
+  },
+  {
+   "key": "47",
+   "count": 8,
+   "name": "kailAseshvarapradoShapUjAvarNanam2"
+  },
+  {
+   "key": "48",
+   "count": 75,
+   "name": "kailAseshvarapradoShapUjAvarNanam3"
+  },
+  {
+   "key": "49",
+   "count": 40,
+   "name": "kailAseshvaralingapUjAkathanam"
+  },
+  {
+   "key": "51",
+   "count": 30,
+   "name": "gokarNamahAlingevasumanonRRipAnuShThitapradoShapUjAkainkaryavarNanam"
+  },
+  {
+   "key": "52",
+   "count": 28,
+   "name": "gokarNeshvaramAnasikArAdhanam"
+  },
+  {
+   "key": "54",
+   "count": 1,
+   "name": "paurANaprayogadarpaNaH"
+  },
+  {
+   "key": "55",
+   "count": 20,
+   "name": "pradoShapUjAdarshanaphalavarNanam"
+  },
+  {
+   "key": "56",
+   "count": 14,
+   "name": "pradoShapUjAmahimavarNanam"
+  },
+  {
+   "key": "57",
+   "count": 15,
+   "name": "bhAvalingapUjanaMRRiShigautamaproktam"
+  },
+  {
+   "key": "58",
+   "count": 72,
+   "name": "IshvaraproktaMmAsashivarAtripUjopadesham"
+  },
+  {
+   "key": "60",
+   "count": 35,
+   "name": "pradoShakAlelingapUjAmahimavarNanam"
+  },
+  {
+   "key": "61",
+   "count": 47,
+   "name": "viShNupUjAstotram"
+  },
+  {
+   "key": "63",
+   "count": 11,
+   "name": "viShNuproktaMgarbhavAsabhayamuktyArthashambhupUjopadesham"
+  },
+  {
+   "key": "64",
+   "count": 12,
+   "name": "sharavaNabhavamAnasapUjAstotram"
+  },
+  {
+   "key": "67",
+   "count": 35,
+   "name": "shivapUjanamahimA"
+  },
+  {
+   "key": "68",
+   "count": 9,
+   "name": "shivapUjanavijnAnam"
+  },
+  {
+   "key": "69",
+   "count": 17,
+   "name": "shivapuja"
+  },
+  {
+   "key": "70",
+   "count": 53,
+   "name": "bilvapuShpapanchAmRRitadhAnyajaladhArAdishivapUjAphalavarNanam"
+  },
+  {
+   "key": "71",
+   "count": 59,
+   "name": "shivapUjAphalAnugrahavarNanamshivaproktaM"
+  },
+  {
+   "key": "72",
+   "count": 57,
+   "name": "shivapUjAmahimakathanaMnandikeshaproktam"
+  },
+  {
+   "key": "74",
+   "count": 51,
+   "name": "shivapUjAvidhAnam"
+  },
+  {
+   "key": "78",
+   "count": 9,
+   "name": "shivapUjAsAdhanAni5shivArchanegocharAnusArapUjopadesham"
+  },
+  {
+   "key": "79",
+   "count": 47,
+   "name": "shivapUjAstavaH"
+  },
+  {
+   "key": "80",
+   "count": 61,
+   "name": "shivapUjopakaraNamshivaproktaM"
+  },
+  {
+   "key": "81",
+   "count": 42,
+   "name": "shivamAnasapUjAvyAsakRRitA"
+  },
+  {
+   "key": "82",
+   "count": 57,
+   "name": "IshvaraproktaMshivarAtripUjAvratakathanam"
+  },
+  {
+   "key": "83",
+   "count": 23,
+   "name": "IshvaraproktaMshivarAtripUjopadesham"
+  },
+  {
+   "key": "84",
+   "count": 50,
+   "name": "IshvaraproktaMshivalingapUjAkathanam"
+  },
+  {
+   "key": "85",
+   "count": 8,
+   "name": "bilvamUlasthiteshivalingapUjAmahimakathanam"
+  },
+  {
+   "key": "87",
+   "count": 60,
+   "name": "IshvaraproktaMshivalingArchanavidhyupadesham1"
+  },
+  {
+   "key": "89",
+   "count": 15,
+   "name": "shivasantatapUjanavarNanaMvyAsakRRitam"
+  },
+  {
+   "key": "91",
+   "count": 68,
+   "name": "shivArchanavidhivyAkhyAsadAshivaproktA"
+  },
+  {
+   "key": "92",
+   "count": 16,
+   "name": "shrIrAmapUjA"
+  },
+  {
+   "key": "95",
+   "count": 175,
+   "name": "satyanArAyaNavratakathA"
+  },
+  {
+   "key": "96",
+   "count": 19,
+   "name": "sabhApUjA"
+  },
+  {
+   "key": "97",
+   "count": 7,
+   "name": "subrahmanyapuujaakalpa"
+  },
+  {
+   "key": "98",
+   "count": 1,
+   "name": "subrahmaNyapUjAvidhiH"
+  },
+  {
+   "key": "99",
+   "count": 43,
+   "name": "subramanasikapuja"
+  },
+  {
+   "key": "100",
+   "count": 10,
+   "name": "subrahmaNyarAdhanam"
+  },
+  {
+   "key": "101",
+   "count": 15,
+   "name": "svAtmapUjA"
+  },
+  {
+   "key": "102",
+   "count": 17,
+   "name": "kShetrapUjanamshivaproktaM"
+  }
+ ]
+}

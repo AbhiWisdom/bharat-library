@@ -1,0 +1,23 @@
+{
+ "id": "sd-dvishati",
+ "title": "Dvishati stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 223,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 223,
+   "name": "lalitAstavaratnam"
+  }
+ ]
+}

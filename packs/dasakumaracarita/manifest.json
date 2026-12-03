@@ -1,0 +1,75 @@
+{
+ "id": "dasakumaracarita",
+ "title": "Daśakumāracarita",
+ "group": "Kavya & Katha",
+ "format": "dcs",
+ "title_dev": "दशकुमारचरित",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 1897,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1.1",
+   "count": 82
+  },
+  {
+   "key": "1.2",
+   "count": 23
+  },
+  {
+   "key": "1.3",
+   "count": 14
+  },
+  {
+   "key": "1.4",
+   "count": 28
+  },
+  {
+   "key": "1.5",
+   "count": 26
+  },
+  {
+   "key": "2.1",
+   "count": 83
+  },
+  {
+   "key": "2.2",
+   "count": 383
+  },
+  {
+   "key": "2.3",
+   "count": 219
+  },
+  {
+   "key": "2.4",
+   "count": 179
+  },
+  {
+   "key": "2.5",
+   "count": 120
+  },
+  {
+   "key": "2.6",
+   "count": 311
+  },
+  {
+   "key": "2.7",
+   "count": 107
+  },
+  {
+   "key": "2.8",
+   "count": 291
+  },
+  {
+   "key": "2.9",
+   "count": 31
+  }
+ ],
+ "complete": true
+}

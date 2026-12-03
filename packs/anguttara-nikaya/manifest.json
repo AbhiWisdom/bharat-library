@@ -1,0 +1,74 @@
+{
+ "id": "anguttara-nikaya",
+ "title": "Aṅguttara Nikāya — Numbered Discourses",
+ "title_dev": "अङ्गुत्तरनिकाय",
+ "group": "Pali Canon",
+ "lang": "pi",
+ "format": "suttacentral",
+ "complete": true,
+ "source": {
+  "title": "SuttaCentral — Mahāsaṅgīti Pali; English by Bhikkhu Sujato",
+  "url": "https://suttacentral.net",
+  "licence": "CC0 1.0 (public domain)"
+ },
+ "public": true,
+ "verse_count": 7880,
+ "has_english": 7673,
+ "chapters": [
+  {
+   "key": "an1",
+   "count": 452,
+   "name": "The Chapter on What Occupies the Mind"
+  },
+  {
+   "key": "an2",
+   "count": 261,
+   "name": "The Chapter on Punishments"
+  },
+  {
+   "key": "an3",
+   "count": 952,
+   "name": "Perils"
+  },
+  {
+   "key": "an4",
+   "count": 1272,
+   "name": "Understood"
+  },
+  {
+   "key": "an5",
+   "count": 1089,
+   "name": "In Brief"
+  },
+  {
+   "key": "an6",
+   "count": 632,
+   "name": "Worthy of Offerings (1st)"
+  },
+  {
+   "key": "an7",
+   "count": 565,
+   "name": "Pleasing (1st)"
+  },
+  {
+   "key": "an8",
+   "count": 751,
+   "name": "The Benefits of Love"
+  },
+  {
+   "key": "an9",
+   "count": 397,
+   "name": "Awakening"
+  },
+  {
+   "key": "an10",
+   "count": 1297,
+   "name": "What’s the Goal?"
+  },
+  {
+   "key": "an11",
+   "count": 212,
+   "name": "What’s the Goal?"
+  }
+ ]
+}

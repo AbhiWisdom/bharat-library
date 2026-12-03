@@ -1,0 +1,83 @@
+{
+ "id": "sd-samaveda",
+ "title": "Samaveda texts",
+ "title_dev": "",
+ "group": "Veda",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1698,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 6,
+   "name": "avyakta"
+  },
+  {
+   "key": "3",
+   "count": 6,
+   "name": "aruni"
+  },
+  {
+   "key": "4",
+   "count": 28,
+   "name": "kundika"
+  },
+  {
+   "key": "5",
+   "count": 35,
+   "name": "kena"
+  },
+  {
+   "key": "6",
+   "count": 626,
+   "name": "chhaandogya"
+  },
+  {
+   "key": "8",
+   "count": 540,
+   "name": "maha"
+  },
+  {
+   "key": "9",
+   "count": 99,
+   "name": "maitri"
+  },
+  {
+   "key": "10",
+   "count": 74,
+   "name": "maitreyi"
+  },
+  {
+   "key": "11",
+   "count": 120,
+   "name": "yogachud"
+  },
+  {
+   "key": "12",
+   "count": 42,
+   "name": "rudrakshajabala"
+  },
+  {
+   "key": "13",
+   "count": 1,
+   "name": "vajrasUchikopan"
+  },
+  {
+   "key": "15",
+   "count": 106,
+   "name": "sanyasa"
+  },
+  {
+   "key": "16",
+   "count": 15,
+   "name": "savitri_u"
+  }
+ ]
+}

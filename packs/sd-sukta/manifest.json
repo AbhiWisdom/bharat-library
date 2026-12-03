@@ -1,0 +1,133 @@
+{
+ "id": "sd-sukta",
+ "title": "Vedic Suktas",
+ "title_dev": "",
+ "group": "Veda",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 642,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 24,
+   "name": "kRityApaharaNabagalAmukhIsUkta"
+  },
+  {
+   "key": "2",
+   "count": 12,
+   "name": "sarpasUktam"
+  },
+  {
+   "key": "3",
+   "count": 11,
+   "name": "sarpasUktam2"
+  },
+  {
+   "key": "5",
+   "count": 7,
+   "name": "durga-suuktam"
+  },
+  {
+   "key": "6",
+   "count": 30,
+   "name": "tantroktadeviisuukta"
+  },
+  {
+   "key": "7",
+   "count": 56,
+   "name": "nArAyaNIstutiH"
+  },
+  {
+   "key": "11",
+   "count": 16,
+   "name": "shrIsUktaMpaurANIkam"
+  },
+  {
+   "key": "12",
+   "count": 17,
+   "name": "shrIsUktArthasangrahaH"
+  },
+  {
+   "key": "13",
+   "count": 77,
+   "name": "vedamantramanjari1"
+  },
+  {
+   "key": "14",
+   "count": 38,
+   "name": "vedamantramanjari2"
+  },
+  {
+   "key": "15",
+   "count": 21,
+   "name": "vedamantramanjari3"
+  },
+  {
+   "key": "17",
+   "count": 54,
+   "name": "sarasvatIsUktam"
+  },
+  {
+   "key": "23",
+   "count": 50,
+   "name": "kANvAnAmoShadhisUktam"
+  },
+  {
+   "key": "24",
+   "count": 40,
+   "name": "taittirIyANAmoShadhisUktam"
+  },
+  {
+   "key": "25",
+   "count": 54,
+   "name": "mAddhyandinAnAmoShadhyanuvAkaH"
+  },
+  {
+   "key": "26",
+   "count": 12,
+   "name": "goShThasUkta"
+  },
+  {
+   "key": "27",
+   "count": 14,
+   "name": "gosUktam"
+  },
+  {
+   "key": "28",
+   "count": 30,
+   "name": "trisuparNasUktam"
+  },
+  {
+   "key": "29",
+   "count": 14,
+   "name": "durgAsUkta"
+  },
+  {
+   "key": "30",
+   "count": 10,
+   "name": "devIstotramrAtrisUktAtmakaM"
+  },
+  {
+   "key": "31",
+   "count": 28,
+   "name": "nakshatra"
+  },
+  {
+   "key": "35",
+   "count": 16,
+   "name": "puruShasUktashuklayajurvedIya"
+  },
+  {
+   "key": "46",
+   "count": 11,
+   "name": "viShNusUktam2"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "sd-bhashya",
+ "title": "Bhashya",
+ "title_dev": "",
+ "group": "Darshana",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 95,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 65,
+   "name": "upadeshasArabhAShyam2"
+  },
+  {
+   "key": "2",
+   "count": 30,
+   "name": "upadeshasArabhAShyam"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "hamsaduta",
+ "title": "Haṃsadūta",
+ "group": "Kavya & Katha",
+ "format": "dcs",
+ "title_dev": "हंसदूत",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 142,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 142
+  }
+ ],
+ "complete": true
+}

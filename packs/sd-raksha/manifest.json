@@ -1,0 +1,133 @@
+{
+ "id": "sd-raksha",
+ "title": "Raksha stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 371,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "aShTamUrtirakShAstotram"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "hanumadrakShAstotram2"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "gopIbhiHkRRitaMshrIkRRiShNarakShAstotram"
+  },
+  {
+   "key": "4",
+   "count": 14,
+   "name": "sanatkumAraproktaMviShNurakShAstotram"
+  },
+  {
+   "key": "5",
+   "count": 25,
+   "name": "pancharakShAdevIstotrANi"
+  },
+  {
+   "key": "6",
+   "count": 15,
+   "name": "rakShAkAlakarastavaH"
+  },
+  {
+   "key": "7",
+   "count": 19,
+   "name": "bAlArakShAstotram"
+  },
+  {
+   "key": "10",
+   "count": 26,
+   "name": "rAghavendrarakShAkavacham"
+  },
+  {
+   "key": "11",
+   "count": 16,
+   "name": "rAghavendrakShamApaNastotram"
+  },
+  {
+   "key": "12",
+   "count": 6,
+   "name": "gaNapatirakShAkavachagItam"
+  },
+  {
+   "key": "13",
+   "count": 13,
+   "name": "vakratuNDakavach"
+  },
+  {
+   "key": "14",
+   "count": 6,
+   "name": "hanumadrakShAstotram"
+  },
+  {
+   "key": "15",
+   "count": 8,
+   "name": "nandagopakRRitaMbAlakRRiShNarakShAkavacham"
+  },
+  {
+   "key": "16",
+   "count": 11,
+   "name": "rAmarakShApadmapurANa"
+  },
+  {
+   "key": "17",
+   "count": 38,
+   "name": "sArtham"
+  },
+  {
+   "key": "18",
+   "count": 12,
+   "name": "shivaraksha"
+  },
+  {
+   "key": "19",
+   "count": 11,
+   "name": "bAlagraharakShAstotram"
+  },
+  {
+   "key": "20",
+   "count": 9,
+   "name": "garbharakshAstotra"
+  },
+  {
+   "key": "21",
+   "count": 28,
+   "name": "shivaproktaMchidambarakShetravarNanam"
+  },
+  {
+   "key": "22",
+   "count": 33,
+   "name": "sAgareshvaralingashivakShetrebhillenavanasaMrakShaNavarNanam"
+  },
+  {
+   "key": "23",
+   "count": 22,
+   "name": "kAlanjarakShetrebhImeshvaramAhAtmya"
+  },
+  {
+   "key": "25",
+   "count": 15,
+   "name": "shivaproktaMvRRiddhAchaleshvarakShetreshivopAsakAnvarNanam"
+  },
+  {
+   "key": "26",
+   "count": 19,
+   "name": "kAshIsthitaMsomeshvarakShetramAhAtmyam"
+  }
+ ]
+}

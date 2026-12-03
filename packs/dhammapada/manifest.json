@@ -1,0 +1,149 @@
+{
+ "id": "dhammapada",
+ "title": "Dhammapada",
+ "title_dev": "धम्मपद",
+ "group": "Pali Canon",
+ "lang": "pi",
+ "format": "suttacentral",
+ "complete": true,
+ "source": {
+  "title": "SuttaCentral — Mahāsaṅgīti Pali; English by Bhikkhu Sujato",
+  "url": "https://suttacentral.net",
+  "licence": "CC0 1.0 (public domain)"
+ },
+ "public": true,
+ "verse_count": 423,
+ "has_english": 423,
+ "chapters": [
+  {
+   "key": "dhp1-20",
+   "count": 20,
+   "name": "1. Pairs"
+  },
+  {
+   "key": "dhp21-32",
+   "count": 12,
+   "name": "2. Diligence"
+  },
+  {
+   "key": "dhp33-43",
+   "count": 11,
+   "name": "3. The Mind"
+  },
+  {
+   "key": "dhp44-59",
+   "count": 16,
+   "name": "4. Flowers"
+  },
+  {
+   "key": "dhp60-75",
+   "count": 16,
+   "name": "5. The Fool"
+  },
+  {
+   "key": "dhp76-89",
+   "count": 14,
+   "name": "6. The Astute"
+  },
+  {
+   "key": "dhp90-99",
+   "count": 10,
+   "name": "7. The Perfected Ones"
+  },
+  {
+   "key": "dhp100-115",
+   "count": 16,
+   "name": "8. The Thousands"
+  },
+  {
+   "key": "dhp116-128",
+   "count": 13,
+   "name": "9. Wickedness"
+  },
+  {
+   "key": "dhp129-145",
+   "count": 17,
+   "name": "10. The Rod"
+  },
+  {
+   "key": "dhp146-156",
+   "count": 11,
+   "name": "11. Old Age"
+  },
+  {
+   "key": "dhp157-166",
+   "count": 10,
+   "name": "12. The Self"
+  },
+  {
+   "key": "dhp167-178",
+   "count": 12,
+   "name": "13. The World"
+  },
+  {
+   "key": "dhp179-196",
+   "count": 18,
+   "name": "14. The Buddhas"
+  },
+  {
+   "key": "dhp197-208",
+   "count": 12,
+   "name": "15. Happiness"
+  },
+  {
+   "key": "dhp209-220",
+   "count": 12,
+   "name": "16. The Beloved"
+  },
+  {
+   "key": "dhp221-234",
+   "count": 14,
+   "name": "17. Anger"
+  },
+  {
+   "key": "dhp235-255",
+   "count": 21,
+   "name": "18. Stains"
+  },
+  {
+   "key": "dhp256-272",
+   "count": 17,
+   "name": "19. The Just"
+  },
+  {
+   "key": "dhp273-289",
+   "count": 17,
+   "name": "20. The Path"
+  },
+  {
+   "key": "dhp290-305",
+   "count": 16,
+   "name": "21. Miscellaneous"
+  },
+  {
+   "key": "dhp306-319",
+   "count": 14,
+   "name": "22. Hell"
+  },
+  {
+   "key": "dhp320-333",
+   "count": 14,
+   "name": "23. Elephants"
+  },
+  {
+   "key": "dhp334-359",
+   "count": 26,
+   "name": "24. Craving"
+  },
+  {
+   "key": "dhp360-382",
+   "count": 23,
+   "name": "25. Mendicants"
+  },
+  {
+   "key": "dhp383-423",
+   "count": 41,
+   "name": "26. Brahmins"
+  }
+ ]
+}

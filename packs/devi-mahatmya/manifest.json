@@ -1,0 +1,74 @@
+{
+ "id": "devi-mahatmya",
+ "title": "Devi Mahatmya",
+ "title_dev": "देवीमाहात्म्य",
+ "group": "Purana",
+ "format": "visvarupa",
+ "levels": [
+  "Adhyaya",
+  "Shloka"
+ ],
+ "source": {
+  "title": "Sanskrit Wikisource, via Viśvarūpa",
+  "url": "",
+  "licence": "CC BY-SA 4.0 (Wikisource)"
+ },
+ "public": true,
+ "verse_count": 588,
+ "has_english": 588,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 78
+  },
+  {
+   "key": "2",
+   "count": 70
+  },
+  {
+   "key": "3",
+   "count": 44
+  },
+  {
+   "key": "4",
+   "count": 38
+  },
+  {
+   "key": "5",
+   "count": 79
+  },
+  {
+   "key": "6",
+   "count": 20
+  },
+  {
+   "key": "7",
+   "count": 26
+  },
+  {
+   "key": "8",
+   "count": 61
+  },
+  {
+   "key": "9",
+   "count": 39
+  },
+  {
+   "key": "10",
+   "count": 27
+  },
+  {
+   "key": "11",
+   "count": 51
+  },
+  {
+   "key": "12",
+   "count": 38
+  },
+  {
+   "key": "13",
+   "count": 17
+  }
+ ],
+ "complete": true
+}

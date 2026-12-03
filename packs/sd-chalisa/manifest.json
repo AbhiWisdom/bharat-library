@@ -1,0 +1,38 @@
+{
+ "id": "sd-chalisa",
+ "title": "Chalisa stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 159,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 40,
+   "name": "gayatrii40"
+  },
+  {
+   "key": "3",
+   "count": 39,
+   "name": "durga40"
+  },
+  {
+   "key": "17",
+   "count": 40,
+   "name": "hanumachchatvAriMshikA"
+  },
+  {
+   "key": "18",
+   "count": 40,
+   "name": "hanumAnachAlisAsaMskRRita"
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "id": "sd-mangala",
+ "title": "Mangala stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1172,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 10,
+   "name": "kapAlIshvarAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "gaNeshamangalAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "chandrashekharendrasarasvatImaMgalAshAsanam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "devImangalAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "mangalAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 10,
+   "name": "devImangalAShTakam3"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "devImangalAShTakam4"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "brahmaNyatIrthamangalAShTakam"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "mangalastotram"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "maNgalAShTakam"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "mangalAShTakam2"
+  },
+  {
+   "key": "12",
+   "count": 12,
+   "name": "mangalAShTakam3"
+  },
+  {
+   "key": "13",
+   "count": 8,
+   "name": "rAghavendramangalAShTakam"
+  },
+  {
+   "key": "14",
+   "count": 8,
+   "name": "lakShmIhayavadanamangalam"
+  },
+  {
+   "key": "15",
+   "count": 8,
+   "name": "viShNvaShTamangalam"
+  },
+  {
+   "key": "16",
+   "count": 9,
+   "name": "shivamangalAShTaka"
+  },
+  {
+   "key": "17",
+   "count": 8,
+   "name": "shrIkRRiShNamaMgalAShTakam2"
+  },
+  {
+   "key": "18",
+   "count": 10,
+   "name": "shANDilyakRRitaMshrIharimangalAShTakam"
+  },
+  {
+   "key": "19",
+   "count": 9,
+   "name": "santoShImAtAmangalAShTakam"
+  },
+  {
+   "key": "20",
+   "count": 9,
+   "name": "sarvamangala8"
+  },
+  {
+   "key": "21",
+   "count": 9,
+   "name": "subrahmaNyamangalAShTakam2"
+  },
+  {
+   "key": "23",
+   "count": 9,
+   "name": "hayagrIvamangalam"
+  },
+  {
+   "key": "24",
+   "count": 12,
+   "name": "patimangalastotram"
+  },
+  {
+   "key": "25",
+   "count": 22,
+   "name": "mangalachaNDikAstotra"
+  },
+  {
+   "key": "26",
+   "count": 10,
+   "name": "dashAvatAramangalAshAsanam"
+  },
+  {
+   "key": "27",
+   "count": 49,
+   "name": "narasiMhamangalam"
+  },
+  {
+   "key": "28",
+   "count": 12,
+   "name": "nrisimhamangalam"
+  },
+  {
+   "key": "29",
+   "count": 10,
+   "name": "lakShmInRRisiMhamangalam"
+  },
+  {
+   "key": "30",
+   "count": 13,
+   "name": "lakShmInRRisiMhamanglAshAsanam"
+  },
+  {
+   "key": "31",
+   "count": 104,
+   "name": "gaurAngalIlAsmaraNamangalastotram"
+  },
+  {
+   "key": "32",
+   "count": 6,
+   "name": "chakrarAjamangalam"
+  },
+  {
+   "key": "33",
+   "count": 20,
+   "name": "bhAShyakAramangalam"
+  },
+  {
+   "key": "34",
+   "count": 1,
+   "name": "mangalashlokAH2"
+  },
+  {
+   "key": "35",
+   "count": 13,
+   "name": "yAGYavalkyamangala"
+  },
+  {
+   "key": "36",
+   "count": 18,
+   "name": "gaNapatimangalamAlikAstotram"
+  },
+  {
+   "key": "37",
+   "count": 8,
+   "name": "gaNeshastutiHmangalAcharaNam"
+  },
+  {
+   "key": "38",
+   "count": 8,
+   "name": "mangalAcharaNam"
+  },
+  {
+   "key": "39",
+   "count": 79,
+   "name": "shAntikaMsahitaMshrIharimangalakavacham"
+  },
+  {
+   "key": "40",
+   "count": 17,
+   "name": "kRRiShNamangalam"
+  },
+  {
+   "key": "41",
+   "count": 21,
+   "name": "kRRiShNamangalam2"
+  },
+  {
+   "key": "42",
+   "count": 19,
+   "name": "kRRiShNamangalastotram"
+  },
+  {
+   "key": "43",
+   "count": 10,
+   "name": "kRRiShNastutirmangalam"
+  },
+  {
+   "key": "44",
+   "count": 21,
+   "name": "lakShmIhayagrIvamangalam"
+  },
+  {
+   "key": "45",
+   "count": 144,
+   "name": "jayamangala"
+  },
+  {
+   "key": "46",
+   "count": 13,
+   "name": "anantapadmanAbhamangalastotram"
+  },
+  {
+   "key": "48",
+   "count": 11,
+   "name": "kalpakAmbikAmangalastotram"
+  },
+  {
+   "key": "49",
+   "count": 10,
+   "name": "kumAramangalastotram"
+  },
+  {
+   "key": "50",
+   "count": 1,
+   "name": "ketumangalastotram"
+  },
+  {
+   "key": "51",
+   "count": 5,
+   "name": "gangAmangalam"
+  },
+  {
+   "key": "52",
+   "count": 1,
+   "name": "chandramangalastotram"
+  },
+  {
+   "key": "53",
+   "count": 9,
+   "name": "jaganmangalastotram"
+  },
+  {
+   "key": "54",
+   "count": 24,
+   "name": "totAdrinAthamangalAshAsanam"
+  },
+  {
+   "key": "55",
+   "count": 12,
+   "name": "devarAjamangalam"
+  },
+  {
+   "key": "56",
+   "count": 23,
+   "name": "purANamangalashlokAni"
+  },
+  {
+   "key": "58",
+   "count": 7,
+   "name": "baTukabhairavamangalAcharaNam"
+  },
+  {
+   "key": "59",
+   "count": 5,
+   "name": "budhamangalastotram"
+  },
+  {
+   "key": "60",
+   "count": 5,
+   "name": "bRRihaspatimangalastotram"
+  },
+  {
+   "key": "61",
+   "count": 5,
+   "name": "bhaumamangalastotram"
+  },
+  {
+   "key": "62",
+   "count": 29,
+   "name": "mangalashlokarAmAyaNam"
+  },
+  {
+   "key": "63",
+   "count": 10,
+   "name": "mangalAcharaNam5"
+  },
+  {
+   "key": "64",
+   "count": 51,
+   "name": "mangalyastavaHpaulastyaprokto"
+  },
+  {
+   "key": "65",
+   "count": 6,
+   "name": "mallikArjunamangalAshAsanam"
+  },
+  {
+   "key": "66",
+   "count": 5,
+   "name": "mahAkAlamangalam"
+  },
+  {
+   "key": "67",
+   "count": 21,
+   "name": "raghunAthamangalastotram"
+  },
+  {
+   "key": "68",
+   "count": 12,
+   "name": "ranganAthamangalam"
+  },
+  {
+   "key": "69",
+   "count": 16,
+   "name": "rAmamangalAshAsanam"
+  },
+  {
+   "key": "70",
+   "count": 8,
+   "name": "rAmamangalAshAsanam2"
+  },
+  {
+   "key": "72",
+   "count": 6,
+   "name": "rudramangalAshaMsanam"
+  },
+  {
+   "key": "73",
+   "count": 7,
+   "name": "rudrayAmalamangalAni"
+  },
+  {
+   "key": "74",
+   "count": 22,
+   "name": "vishvanAthamangalastotram"
+  },
+  {
+   "key": "76",
+   "count": 8,
+   "name": "shivamangalastotram"
+  },
+  {
+   "key": "77",
+   "count": 5,
+   "name": "shukramangalastotram"
+  },
+  {
+   "key": "78",
+   "count": 10,
+   "name": "satyanArAyaNamangalAshAsanam"
+  },
+  {
+   "key": "79",
+   "count": 9,
+   "name": "subrahmaNyamangalastotram"
+  },
+  {
+   "key": "80",
+   "count": 1,
+   "name": "sUryamangalastotram"
+  }
+ ]
+}

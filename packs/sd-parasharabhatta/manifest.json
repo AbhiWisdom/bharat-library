@@ -1,0 +1,28 @@
+{
+ "id": "sd-parasharabhatta",
+ "title": "Parasharabhatta",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 240,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "ranganAthastotram"
+  },
+  {
+   "key": "2",
+   "count": 232,
+   "name": "rangarAjastavam"
+  }
+ ]
+}

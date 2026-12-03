@@ -1,0 +1,188 @@
+{
+ "id": "sd-hkmeher",
+ "title": "Hkmeher stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 260,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "jayadurgeshivade"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "durgAShTakam4"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "namastehedurge"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "mANikeshvarIstavanam"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "sambaleshvarIstotram"
+  },
+  {
+   "key": "6",
+   "count": 10,
+   "name": "durgAdevIdashakam"
+  },
+  {
+   "key": "7",
+   "count": 11,
+   "name": "dasharUpagItikA"
+  },
+  {
+   "key": "8",
+   "count": 11,
+   "name": "dashAvatArastavaH2"
+  },
+  {
+   "key": "9",
+   "count": 5,
+   "name": "AyAhidevi"
+  },
+  {
+   "key": "10",
+   "count": 5,
+   "name": "durgApanchakam"
+  },
+  {
+   "key": "11",
+   "count": 5,
+   "name": "devidurgenamaste"
+  },
+  {
+   "key": "12",
+   "count": 10,
+   "name": "navadurgAvandanam"
+  },
+  {
+   "key": "13",
+   "count": 7,
+   "name": "shaktigItikA"
+  },
+  {
+   "key": "14",
+   "count": 5,
+   "name": "svastihastenamaste"
+  },
+  {
+   "key": "15",
+   "count": 5,
+   "name": "gaNeshvarapanchakam"
+  },
+  {
+   "key": "16",
+   "count": 5,
+   "name": "gAyatrIgItikA"
+  },
+  {
+   "key": "17",
+   "count": 5,
+   "name": "jagadambAgItikA"
+  },
+  {
+   "key": "18",
+   "count": 15,
+   "name": "jayatubhAratasainikavAhinI"
+  },
+  {
+   "key": "20",
+   "count": 6,
+   "name": "deshagItikA"
+  },
+  {
+   "key": "21",
+   "count": 7,
+   "name": "naTarAjagItikA"
+  },
+  {
+   "key": "22",
+   "count": 7,
+   "name": "puruShottamagItikA"
+  },
+  {
+   "key": "23",
+   "count": 6,
+   "name": "bhavyabhuvanaMbhAratam"
+  },
+  {
+   "key": "25",
+   "count": 5,
+   "name": "bhAratabhAratIgItikA"
+  },
+  {
+   "key": "26",
+   "count": 17,
+   "name": "bhAratamAtmanirbharam"
+  },
+  {
+   "key": "29",
+   "count": 9,
+   "name": "mahAlakShmIstavanam"
+  },
+  {
+   "key": "31",
+   "count": 4,
+   "name": "mamabhAratadeshaHsoayam"
+  },
+  {
+   "key": "32",
+   "count": 8,
+   "name": "laharIbhItyAnaukA"
+  },
+  {
+   "key": "33",
+   "count": 5,
+   "name": "vANIgItikA"
+  },
+  {
+   "key": "34",
+   "count": 5,
+   "name": "vishvavishrutaMbhAratam"
+  },
+  {
+   "key": "35",
+   "count": 6,
+   "name": "shivapanchAkSharavandanA"
+  },
+  {
+   "key": "36",
+   "count": 5,
+   "name": "shrIkRRiShNagItikA"
+  },
+  {
+   "key": "37",
+   "count": 6,
+   "name": "saMskRRitigItikA"
+  },
+  {
+   "key": "38",
+   "count": 5,
+   "name": "svaramangalAvandanA"
+  },
+  {
+   "key": "39",
+   "count": 16,
+   "name": "svastivAchanagItikA"
+  }
+ ]
+}

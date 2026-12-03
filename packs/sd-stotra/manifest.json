@@ -1,0 +1,1658 @@
+{
+ "id": "sd-stotra",
+ "title": "Stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 5419,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 22,
+   "name": "samastapApanAshanaviShNustotrapuShkara"
+  },
+  {
+   "key": "2",
+   "count": 15,
+   "name": "chitraketukRRitaManantastotram"
+  },
+  {
+   "key": "3",
+   "count": 95,
+   "name": "gajendramokShaNaH_bhAgavatam"
+  },
+  {
+   "key": "4",
+   "count": 10,
+   "name": "mArkaNDeyakRRitaMnaranArAyaNastotram"
+  },
+  {
+   "key": "5",
+   "count": 5,
+   "name": "nAradaproktaMnaranArAyaNastotram"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "satyavratarAjnAkRRitaMmatsyarUpIviShNustotram"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "nAradenaproktaMvidyAstotram"
+  },
+  {
+   "key": "10",
+   "count": 7,
+   "name": "RRiShibhiHkRRitaM3viShNustotram"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "kardamaRRiShikRRitaMviShNustotram"
+  },
+  {
+   "key": "12",
+   "count": 9,
+   "name": "kashyapaproktaMviShNustotram"
+  },
+  {
+   "key": "13",
+   "count": 7,
+   "name": "devaiHkRRitaM13viShNustotram"
+  },
+  {
+   "key": "14",
+   "count": 15,
+   "name": "devaiHkRRitaM14viShNustotram"
+  },
+  {
+   "key": "15",
+   "count": 9,
+   "name": "pRRithukRRitaMviShNustotram"
+  },
+  {
+   "key": "16",
+   "count": 21,
+   "name": "prachetobhiHkRRitaMviShNustotram"
+  },
+  {
+   "key": "17",
+   "count": 10,
+   "name": "brahmakRRitaM07viShNustotram"
+  },
+  {
+   "key": "18",
+   "count": 25,
+   "name": "brahmakRRitaM08viShNustotram"
+  },
+  {
+   "key": "19",
+   "count": 25,
+   "name": "brahmakRRitaM09viShNustotram"
+  },
+  {
+   "key": "20",
+   "count": 8,
+   "name": "brahmakRRitaM10viShNustotram"
+  },
+  {
+   "key": "21",
+   "count": 4,
+   "name": "brahmakRRitaM11viShNustotram"
+  },
+  {
+   "key": "22",
+   "count": 10,
+   "name": "mahAdevakRRitaM2viShNustotram"
+  },
+  {
+   "key": "23",
+   "count": 7,
+   "name": "yamakRRitaM1viShNustotram"
+  },
+  {
+   "key": "24",
+   "count": 9,
+   "name": "ambarIShakRRitaMsudarshanachakrastotram"
+  },
+  {
+   "key": "25",
+   "count": 12,
+   "name": "dakShaprajApatikRRitaMhaMsaguhyaMnAmaviShNustotram"
+  },
+  {
+   "key": "26",
+   "count": 5,
+   "name": "bhadrashravobhiHkRRitaMhayashIrShastotram"
+  },
+  {
+   "key": "27",
+   "count": 9,
+   "name": "ArdrAnandakarItRRitIyAvratastotram"
+  },
+  {
+   "key": "28",
+   "count": 4,
+   "name": "kAshyapamunikRRitaMjagadambAstotram"
+  },
+  {
+   "key": "29",
+   "count": 6,
+   "name": "dharmashIlakRRitaMdurgAstotram09"
+  },
+  {
+   "key": "30",
+   "count": 11,
+   "name": "devaiHkRRitaM01durgAstotram10"
+  },
+  {
+   "key": "31",
+   "count": 4,
+   "name": "munibhiHkRRitaMviShNumAyAstotram"
+  },
+  {
+   "key": "32",
+   "count": 4,
+   "name": "kalikRRitaMviShNustotram"
+  },
+  {
+   "key": "34",
+   "count": 24,
+   "name": "brahmAshivadevAdibhiHkRRitaMviShNustotram"
+  },
+  {
+   "key": "35",
+   "count": 4,
+   "name": "sAdhukRRitaMviShNustotram"
+  },
+  {
+   "key": "36",
+   "count": 22,
+   "name": "brahmaNAkRRitaMdevIstotram"
+  },
+  {
+   "key": "37",
+   "count": 5,
+   "name": "suragaNaiHkRRitaMdevIstotram"
+  },
+  {
+   "key": "38",
+   "count": 4,
+   "name": "oShadhibhiHkRRitaMgangAstotram08"
+  },
+  {
+   "key": "39",
+   "count": 7,
+   "name": "kaNvamaharShiNAkRRitaMgangAstotram09"
+  },
+  {
+   "key": "40",
+   "count": 52,
+   "name": "viShNustutikaNDuproktabrahmapurANa"
+  },
+  {
+   "key": "41",
+   "count": 6,
+   "name": "indrakRRitaM1viShNustotram"
+  },
+  {
+   "key": "42",
+   "count": 7,
+   "name": "indradyumnakRRitaM1viShNustotram"
+  },
+  {
+   "key": "43",
+   "count": 4,
+   "name": "RRiShibhiHkRRitaM1viShNustotram"
+  },
+  {
+   "key": "44",
+   "count": 6,
+   "name": "devaiHkRRitaM01viShNustotram"
+  },
+  {
+   "key": "45",
+   "count": 15,
+   "name": "dhanvantarikRRitaMviShNustotram"
+  },
+  {
+   "key": "46",
+   "count": 5,
+   "name": "brahmaNAkRRitaM2viShNustotram"
+  },
+  {
+   "key": "47",
+   "count": 5,
+   "name": "munibhiHkRRitaMviShNustotram"
+  },
+  {
+   "key": "48",
+   "count": 12,
+   "name": "vyasakRRitaMviShNustotram"
+  },
+  {
+   "key": "49",
+   "count": 39,
+   "name": "shvetakRRitaMviShNustotram"
+  },
+  {
+   "key": "50",
+   "count": 24,
+   "name": "gangAstotram2"
+  },
+  {
+   "key": "51",
+   "count": 11,
+   "name": "gangAstotram10"
+  },
+  {
+   "key": "53",
+   "count": 24,
+   "name": "durgAstotram19"
+  },
+  {
+   "key": "55",
+   "count": 26,
+   "name": "mAlAvatIparameshvarastotraBVP"
+  },
+  {
+   "key": "57",
+   "count": 18,
+   "name": "yamastotrasAvitrikritaBVP"
+  },
+  {
+   "key": "58",
+   "count": 27,
+   "name": "viShNupadIgangAstotramBVP"
+  },
+  {
+   "key": "60",
+   "count": 6,
+   "name": "nArAyaNaproktaMsAvitrIstotram"
+  },
+  {
+   "key": "62",
+   "count": 11,
+   "name": "brahmakRRitaMharistotram"
+  },
+  {
+   "key": "63",
+   "count": 9,
+   "name": "mohinyaivasuproktaMpuruShottamastotram03"
+  },
+  {
+   "key": "64",
+   "count": 17,
+   "name": "aditikRRitaM03viShNustotram"
+  },
+  {
+   "key": "65",
+   "count": 1,
+   "name": "indradyumnakRRitaM2viShNustotram"
+  },
+  {
+   "key": "66",
+   "count": 36,
+   "name": "uttangakRRitaM3viShNustotram"
+  },
+  {
+   "key": "67",
+   "count": 10,
+   "name": "devaiHkRRitaM03viShNustotram"
+  },
+  {
+   "key": "68",
+   "count": 1,
+   "name": "devaiHkRRitaM04viShNustotram"
+  },
+  {
+   "key": "71",
+   "count": 6,
+   "name": "nAradakRRitaM1viShNustotram"
+  },
+  {
+   "key": "72",
+   "count": 1,
+   "name": "brahmAdidevaiHkRRitaM1viShNustotram"
+  },
+  {
+   "key": "73",
+   "count": 9,
+   "name": "mArkaNDeyakRRitaM1viShNustotram"
+  },
+  {
+   "key": "74",
+   "count": 5,
+   "name": "mRRikaNDukRRitaMviShNustotram"
+  },
+  {
+   "key": "76",
+   "count": 17,
+   "name": "shukakRRitaMviShNustotram"
+  },
+  {
+   "key": "77",
+   "count": 7,
+   "name": "devaiHkRRitaM06devIstotram"
+  },
+  {
+   "key": "78",
+   "count": 21,
+   "name": "devaiHkRRitaM07devIstotram"
+  },
+  {
+   "key": "79",
+   "count": 5,
+   "name": "devaiHkRRitaM08devIstotram"
+  },
+  {
+   "key": "80",
+   "count": 10,
+   "name": "devaiHkRRitaM09devIstotram"
+  },
+  {
+   "key": "81",
+   "count": 12,
+   "name": "devaiHkRRitaM10devIstotram"
+  },
+  {
+   "key": "82",
+   "count": 33,
+   "name": "prahlAdakRRitaMdevIstotram"
+  },
+  {
+   "key": "83",
+   "count": 13,
+   "name": "manuputraiHkRRitaMdevIstotram"
+  },
+  {
+   "key": "84",
+   "count": 8,
+   "name": "munibhiHkRRitaMdevIstotram"
+  },
+  {
+   "key": "85",
+   "count": 4,
+   "name": "vipraiHsuraishchakRRitaMdevIstotram"
+  },
+  {
+   "key": "87",
+   "count": 25,
+   "name": "devaiHkRRitaMbhrAmarIdevIstotram"
+  },
+  {
+   "key": "88",
+   "count": 5,
+   "name": "manukRRitaMmatsyamUrtistotram"
+  },
+  {
+   "key": "89",
+   "count": 14,
+   "name": "madhUkavratekAryaMdevIstotram"
+  },
+  {
+   "key": "90",
+   "count": 8,
+   "name": "hanumatkRRitaM3rAmastotram15"
+  },
+  {
+   "key": "91",
+   "count": 7,
+   "name": "nAradAyanArAyaNaproktaMrAseshvarIstotram"
+  },
+  {
+   "key": "92",
+   "count": 5,
+   "name": "bhadrashravobhiHkRRitaMshrIharistotram"
+  },
+  {
+   "key": "94",
+   "count": 1,
+   "name": "sarvakAmapradAvidyAstotram"
+  },
+  {
+   "key": "95",
+   "count": 4,
+   "name": "viShNustotrammArkaNDeyaproktaM"
+  },
+  {
+   "key": "96",
+   "count": 7,
+   "name": "haristotrampRRithivIkRRitaM"
+  },
+  {
+   "key": "97",
+   "count": 12,
+   "name": "haristotrammanukRRitaM"
+  },
+  {
+   "key": "98",
+   "count": 18,
+   "name": "haristotramsandhyAkRRitaM"
+  },
+  {
+   "key": "99",
+   "count": 13,
+   "name": "indradyumnakRRitaMviShNustotram"
+  },
+  {
+   "key": "100",
+   "count": 5,
+   "name": "brahmaNAkRRitaMviShNustotram"
+  },
+  {
+   "key": "101",
+   "count": 16,
+   "name": "brahmakRRitaMkAnchIkAmAkShIstotram"
+  },
+  {
+   "key": "102",
+   "count": 19,
+   "name": "devaiHkRRitaMkAtyAyanIstotram"
+  },
+  {
+   "key": "103",
+   "count": 15,
+   "name": "dakShakRRitaMgaurIstotram"
+  },
+  {
+   "key": "104",
+   "count": 20,
+   "name": "devaiHkRRitaM08durgAstotram21"
+  },
+  {
+   "key": "105",
+   "count": 6,
+   "name": "chaNDAlinImAlavAnIkRRitaMdharmadevIstotram"
+  },
+  {
+   "key": "106",
+   "count": 7,
+   "name": "devaiHkRRitaMnArAyaNastotram"
+  },
+  {
+   "key": "107",
+   "count": 7,
+   "name": "brahmakRRitaMnArAyaNastotram"
+  },
+  {
+   "key": "108",
+   "count": 13,
+   "name": "raivatamanukRRitaMnArAyaNastotram"
+  },
+  {
+   "key": "109",
+   "count": 17,
+   "name": "sUryakRRitaMnArAyaNastotram"
+  },
+  {
+   "key": "110",
+   "count": 7,
+   "name": "pativratayAkaraNIyaMpatistotram"
+  },
+  {
+   "key": "111",
+   "count": 10,
+   "name": "payovratasamayekaraNIyaMviShNustotram"
+  },
+  {
+   "key": "112",
+   "count": 32,
+   "name": "devatAbhiHkRRitaMparameshvarIstotram"
+  },
+  {
+   "key": "114",
+   "count": 14,
+   "name": "puNDarIkAmbarIShakRRitaMpuruShottamastotram04"
+  },
+  {
+   "key": "115",
+   "count": 7,
+   "name": "vidyApatidvijakRRitaMpuruShottamastotram05"
+  },
+  {
+   "key": "116",
+   "count": 33,
+   "name": "janaiHkRRitaMpuruShottamastotram06"
+  },
+  {
+   "key": "117",
+   "count": 7,
+   "name": "devAdibhiHkRRitaMpuruShottamastotram07"
+  },
+  {
+   "key": "118",
+   "count": 8,
+   "name": "devaiHkRRitaMpuruShottamastotram08"
+  },
+  {
+   "key": "119",
+   "count": 15,
+   "name": "mahAmAyAkRRitaMpuruShottamastotram09"
+  },
+  {
+   "key": "121",
+   "count": 17,
+   "name": "snehalatikayAkRRitaMpuruShottamastotram11"
+  },
+  {
+   "key": "123",
+   "count": 17,
+   "name": "badarIdevIstotram"
+  },
+  {
+   "key": "124",
+   "count": 4,
+   "name": "dhanvantarikRRitaMmanasAdevIstotram"
+  },
+  {
+   "key": "125",
+   "count": 9,
+   "name": "brahmakRRitaMmahAmAyAstotram"
+  },
+  {
+   "key": "126",
+   "count": 8,
+   "name": "badararAjnAkRRitaMmANikyAdevIstotram"
+  },
+  {
+   "key": "127",
+   "count": 5,
+   "name": "nArAyaNaproktaMviShNuchakrastotram"
+  },
+  {
+   "key": "129",
+   "count": 28,
+   "name": "devAdibhiHkRRitaMviShNustotram"
+  },
+  {
+   "key": "131",
+   "count": 4,
+   "name": "nArAyaNakRRitaMviShNustotram"
+  },
+  {
+   "key": "133",
+   "count": 12,
+   "name": "brahmakRRitaM15viShNustotram"
+  },
+  {
+   "key": "134",
+   "count": 28,
+   "name": "rAjAindaradyumnakRRitaMviShNustotram"
+  },
+  {
+   "key": "135",
+   "count": 21,
+   "name": "rAjApuNyanidhikRRitaMviShNustotram"
+  },
+  {
+   "key": "136",
+   "count": 9,
+   "name": "shivakRRitaM3viShNustotram"
+  },
+  {
+   "key": "137",
+   "count": 9,
+   "name": "rAmAnujAkhyadvijakRRitaMvenkaTeshastotram"
+  },
+  {
+   "key": "139",
+   "count": 25,
+   "name": "devAdibhiHkRRitaMshrImahAramAstotram"
+  },
+  {
+   "key": "140",
+   "count": 7,
+   "name": "rAmasundarAkhyadvijakRRitaMsaMhitAshrIstotram"
+  },
+  {
+   "key": "141",
+   "count": 4,
+   "name": "kAyasthakRRitaMharistotram"
+  },
+  {
+   "key": "142",
+   "count": 14,
+   "name": "garuDakRRitaMharistotram"
+  },
+  {
+   "key": "143",
+   "count": 12,
+   "name": "nAradakRRitaMharistotram"
+  },
+  {
+   "key": "145",
+   "count": 6,
+   "name": "brahmAdibhiHkRRitaMharistotram"
+  },
+  {
+   "key": "146",
+   "count": 8,
+   "name": "bhadramatikRRitaMharistotram"
+  },
+  {
+   "key": "147",
+   "count": 23,
+   "name": "shambhukRRitaMharistotram"
+  },
+  {
+   "key": "150",
+   "count": 4,
+   "name": "ambarIShakRRitaMviShNustotram"
+  },
+  {
+   "key": "151",
+   "count": 21,
+   "name": "kShupakRRitaMviShNustotram"
+  },
+  {
+   "key": "152",
+   "count": 76,
+   "name": "siddhakRRitaMgangAstotram11"
+  },
+  {
+   "key": "153",
+   "count": 6,
+   "name": "devAdibhiHkRRitaMgaruDastotram"
+  },
+  {
+   "key": "154",
+   "count": 5,
+   "name": "vaishampAyanaproktaMnArAyaNastotram"
+  },
+  {
+   "key": "156",
+   "count": 10,
+   "name": "uttangakRRitaM2viShNustotram"
+  },
+  {
+   "key": "157",
+   "count": 7,
+   "name": "devaiHkRRitaM15viShNustotram"
+  },
+  {
+   "key": "158",
+   "count": 29,
+   "name": "brahmakRRitaM12viShNustotram"
+  },
+  {
+   "key": "159",
+   "count": 9,
+   "name": "brahmakRRitaM13viShNustotram"
+  },
+  {
+   "key": "160",
+   "count": 12,
+   "name": "brahmaproktaMviShNustotram"
+  },
+  {
+   "key": "161",
+   "count": 19,
+   "name": "bhIShmakRRitaMviShNustotram"
+  },
+  {
+   "key": "162",
+   "count": 10,
+   "name": "bhIShmaproktaMviShNustotram"
+  },
+  {
+   "key": "163",
+   "count": 4,
+   "name": "mArkaNDeyaproktaM3viShNustotram"
+  },
+  {
+   "key": "164",
+   "count": 6,
+   "name": "mArkaNDeyaproktaM4viShNustotram"
+  },
+  {
+   "key": "165",
+   "count": 8,
+   "name": "vedavyAsaproktaMhayagrIvastotram"
+  },
+  {
+   "key": "166",
+   "count": 25,
+   "name": "devaiHkRRitaM02durgAstotram11"
+  },
+  {
+   "key": "167",
+   "count": 33,
+   "name": "devaiHkRRitaM03durgAstotram12"
+  },
+  {
+   "key": "168",
+   "count": 34,
+   "name": "devaiHkRRitaM04durgAstotram13"
+  },
+  {
+   "key": "169",
+   "count": 15,
+   "name": "brahmaNAkRRitaM01durgAstotram14"
+  },
+  {
+   "key": "170",
+   "count": 8,
+   "name": "devadAnavaiHkRRitaMviShNustotram"
+  },
+  {
+   "key": "171",
+   "count": 45,
+   "name": "pRRithivIkRRitaM1viShNustotram"
+  },
+  {
+   "key": "172",
+   "count": 7,
+   "name": "shaktistotramdakShakRRitaM"
+  },
+  {
+   "key": "173",
+   "count": 11,
+   "name": "shaktistotrammadakRRitAM"
+  },
+  {
+   "key": "174",
+   "count": 8,
+   "name": "varadarAjastotram"
+  },
+  {
+   "key": "176",
+   "count": 9,
+   "name": "viShNustutibrahmoktaNP"
+  },
+  {
+   "key": "179",
+   "count": 62,
+   "name": "viShNornAmastotrashivaproktaNP"
+  },
+  {
+   "key": "180",
+   "count": 9,
+   "name": "vIrakakRRitaMdevIstotram"
+  },
+  {
+   "key": "181",
+   "count": 10,
+   "name": "devaiHkRRitaM17viShNustotram"
+  },
+  {
+   "key": "182",
+   "count": 11,
+   "name": "devaiHkRRitaMviShNustotram"
+  },
+  {
+   "key": "183",
+   "count": 15,
+   "name": "nAradakRRitaM3viShNustotram"
+  },
+  {
+   "key": "184",
+   "count": 6,
+   "name": "brahmakRRitaMviShNustotram"
+  },
+  {
+   "key": "185",
+   "count": 15,
+   "name": "rudrakRRitaM2viShNustotram"
+  },
+  {
+   "key": "186",
+   "count": 5,
+   "name": "viShNustotramsankaShTanAshana"
+  },
+  {
+   "key": "187",
+   "count": 35,
+   "name": "viShNukRRitaM2sAvitrIstotram"
+  },
+  {
+   "key": "189",
+   "count": 8,
+   "name": "devaiHkRRitaM05durgAstotram15"
+  },
+  {
+   "key": "190",
+   "count": 5,
+   "name": "devaiHkRRitaM06durgAstotram16"
+  },
+  {
+   "key": "191",
+   "count": 8,
+   "name": "devaiHkRRitaM07durgAstotram17"
+  },
+  {
+   "key": "192",
+   "count": 8,
+   "name": "brahmaNAkRRitaM02durgAstotram18"
+  },
+  {
+   "key": "193",
+   "count": 11,
+   "name": "devaiHkRRitaM02devIstotram"
+  },
+  {
+   "key": "194",
+   "count": 7,
+   "name": "dharmakRRitaMdevIstotram"
+  },
+  {
+   "key": "195",
+   "count": 15,
+   "name": "brahmaproktaMyogamAyAstotram"
+  },
+  {
+   "key": "196",
+   "count": 19,
+   "name": "devaiHkRRitaM06viShNustotram"
+  },
+  {
+   "key": "197",
+   "count": 43,
+   "name": "devaiHkRRitaM07viShNustotram"
+  },
+  {
+   "key": "198",
+   "count": 5,
+   "name": "brahmakRRitaMkapilAstotram"
+  },
+  {
+   "key": "199",
+   "count": 20,
+   "name": "devAdibhiHkRRitaMgangAdinadIstotram"
+  },
+  {
+   "key": "200",
+   "count": 11,
+   "name": "rAjAnalakRRitaMcharmamuNDAdevIstotram"
+  },
+  {
+   "key": "201",
+   "count": 14,
+   "name": "indrakRRitaMdevIstotram"
+  },
+  {
+   "key": "202",
+   "count": 5,
+   "name": "indradyumnakRRitaMdevIstotram"
+  },
+  {
+   "key": "203",
+   "count": 4,
+   "name": "devaiHkRRitaM03devIstotram"
+  },
+  {
+   "key": "204",
+   "count": 7,
+   "name": "devaiHkRRitaM04devIstotram"
+  },
+  {
+   "key": "205",
+   "count": 5,
+   "name": "devaiHkRRitaM05devIstotram"
+  },
+  {
+   "key": "206",
+   "count": 8,
+   "name": "dhArAkRRitaMdevIstotram"
+  },
+  {
+   "key": "207",
+   "count": 8,
+   "name": "mahiShAsurakRRitaMdevIstotram"
+  },
+  {
+   "key": "208",
+   "count": 9,
+   "name": "saptamAtRRikRRitaMdevIstotram"
+  },
+  {
+   "key": "209",
+   "count": 13,
+   "name": "vasantakAmApsarasakRRitaMnaranArAyaNastotram"
+  },
+  {
+   "key": "210",
+   "count": 18,
+   "name": "RRiShibhiHkRRitaMnarmadAstotram"
+  },
+  {
+   "key": "211",
+   "count": 13,
+   "name": "brAhmaNaiHkRRitaMnarmadAstotram"
+  },
+  {
+   "key": "212",
+   "count": 7,
+   "name": "mArkaNDeyaproktaMnarmadAstotram"
+  },
+  {
+   "key": "213",
+   "count": 9,
+   "name": "vyAsaproktaMnarmadAstotram"
+  },
+  {
+   "key": "214",
+   "count": 4,
+   "name": "agnikRRitaMnArAyaNastotram"
+  },
+  {
+   "key": "215",
+   "count": 37,
+   "name": "devAdibhiHkRRitaMnArAyaNastotram"
+  },
+  {
+   "key": "216",
+   "count": 1,
+   "name": "nAradakRRitaM1nArAyaNastotram"
+  },
+  {
+   "key": "217",
+   "count": 13,
+   "name": "nAradakRRitaM2nArAyaNastotram"
+  },
+  {
+   "key": "218",
+   "count": 4,
+   "name": "shivakRRitaMparAshaktistotram"
+  },
+  {
+   "key": "219",
+   "count": 8,
+   "name": "samudrakRRitaM1rAmastotram09"
+  },
+  {
+   "key": "220",
+   "count": 7,
+   "name": "sutIkShNakRRitaMrAmastotram10"
+  },
+  {
+   "key": "222",
+   "count": 18,
+   "name": "hanumatkRRitaM1rAmastotram12"
+  },
+  {
+   "key": "223",
+   "count": 4,
+   "name": "durdamakRRitaMviShNuchakrastotram"
+  },
+  {
+   "key": "224",
+   "count": 19,
+   "name": "agnibindukRRitaMviShNustotram"
+  },
+  {
+   "key": "225",
+   "count": 10,
+   "name": "andhakakRRitaMviShNustotram"
+  },
+  {
+   "key": "226",
+   "count": 13,
+   "name": "ambarIShakRRitaM2viShNustotram"
+  },
+  {
+   "key": "228",
+   "count": 12,
+   "name": "indradyumnakRRitaM4viShNustotram"
+  },
+  {
+   "key": "229",
+   "count": 11,
+   "name": "RRiShibhiHkRRitaM2viShNustotram"
+  },
+  {
+   "key": "230",
+   "count": 9,
+   "name": "garuDakRRitaM1viShNustotram"
+  },
+  {
+   "key": "231",
+   "count": 6,
+   "name": "gAlavakRRitaM1viShNustotram"
+  },
+  {
+   "key": "232",
+   "count": 4,
+   "name": "gAlavakRRitaM2viShNustotram"
+  },
+  {
+   "key": "233",
+   "count": 12,
+   "name": "jaiminiproktaMviShNustotram"
+  },
+  {
+   "key": "235",
+   "count": 13,
+   "name": "devaiHkRRitaM09viShNustotram"
+  },
+  {
+   "key": "237",
+   "count": 6,
+   "name": "devaiHkRRitaM12viShNustotram"
+  },
+  {
+   "key": "238",
+   "count": 7,
+   "name": "dharmakRRitaMviShNustotram"
+  },
+  {
+   "key": "239",
+   "count": 75,
+   "name": "dhruvakRRitaMviShNustotram"
+  },
+  {
+   "key": "240",
+   "count": 10,
+   "name": "nAradakRRitaM2viShNustotram"
+  },
+  {
+   "key": "242",
+   "count": 8,
+   "name": "brahmakRRitaM02viShNustotram"
+  },
+  {
+   "key": "243",
+   "count": 5,
+   "name": "brahmakRRitaM03viShNustotram"
+  },
+  {
+   "key": "245",
+   "count": 13,
+   "name": "brahmakRRitaM05viShNustotram"
+  },
+  {
+   "key": "247",
+   "count": 5,
+   "name": "brahmAdibhiHkRRitaM2viShNustotram"
+  },
+  {
+   "key": "248",
+   "count": 9,
+   "name": "bhadramatikRRitaMviShNustotram"
+  },
+  {
+   "key": "249",
+   "count": 7,
+   "name": "mahAdevakRRitaM1viShNustotram"
+  },
+  {
+   "key": "250",
+   "count": 10,
+   "name": "mArkaNDeyakRRitaM2viShNustotram"
+  },
+  {
+   "key": "251",
+   "count": 9,
+   "name": "mArkaNDeyakRRitaM3viShNustotram"
+  },
+  {
+   "key": "252",
+   "count": 5,
+   "name": "mArkaNDeyaproktaM2viShNustotram"
+  },
+  {
+   "key": "253",
+   "count": 6,
+   "name": "mudgalakRRitaMviShNustotram"
+  },
+  {
+   "key": "254",
+   "count": 32,
+   "name": "vasantakAmApsarasakRRitaMviShNustotram"
+  },
+  {
+   "key": "255",
+   "count": 12,
+   "name": "vidyApatikRRitaMviShNustotram"
+  },
+  {
+   "key": "256",
+   "count": 9,
+   "name": "viprakRRitaM1viShNustotram"
+  },
+  {
+   "key": "257",
+   "count": 9,
+   "name": "viShNusharmakRRitaMviShNustotram"
+  },
+  {
+   "key": "258",
+   "count": 12,
+   "name": "vyAsakRRitaMviShNustotram"
+  },
+  {
+   "key": "259",
+   "count": 14,
+   "name": "shambhukRRitaM2viShNustotram"
+  },
+  {
+   "key": "260",
+   "count": 6,
+   "name": "sUryachandrAbhyAMkRRitaMviShNustotram"
+  },
+  {
+   "key": "261",
+   "count": 6,
+   "name": "rAmAnujakRRitaMvenkaTeshastotram"
+  },
+  {
+   "key": "262",
+   "count": 5,
+   "name": "shAntivAchanastotram"
+  },
+  {
+   "key": "263",
+   "count": 4,
+   "name": "viShNukRRitaM1sAvitrIstotram"
+  },
+  {
+   "key": "264",
+   "count": 9,
+   "name": "hanumatkRRitaMsItAstotram"
+  },
+  {
+   "key": "267",
+   "count": 5,
+   "name": "sundarakRRitaMsudarshanachakrastotram"
+  },
+  {
+   "key": "269",
+   "count": 15,
+   "name": "shivakRRitaMsurabhistotram"
+  },
+  {
+   "key": "272",
+   "count": 38,
+   "name": "indrAkshi"
+  },
+  {
+   "key": "273",
+   "count": 34,
+   "name": "kumArItarpaNAtmakastotram"
+  },
+  {
+   "key": "274",
+   "count": 47,
+   "name": "gangAstuti"
+  },
+  {
+   "key": "275",
+   "count": 14,
+   "name": "gangastotra"
+  },
+  {
+   "key": "276",
+   "count": 125,
+   "name": "gangAstotramtapovanam"
+  },
+  {
+   "key": "277",
+   "count": 86,
+   "name": "gajendramokShaNaH_vAmanapurANa"
+  },
+  {
+   "key": "280",
+   "count": 14,
+   "name": "gautamastotram"
+  },
+  {
+   "key": "281",
+   "count": 17,
+   "name": "gaurIstotrambrahmakRRitaM"
+  },
+  {
+   "key": "282",
+   "count": 128,
+   "name": "jitamtestotram"
+  },
+  {
+   "key": "283",
+   "count": 18,
+   "name": "jvaalaamukhiistotram"
+  },
+  {
+   "key": "284",
+   "count": 9,
+   "name": "tripurAristotram"
+  },
+  {
+   "key": "285",
+   "count": 6,
+   "name": "tvamevabruhi"
+  },
+  {
+   "key": "286",
+   "count": 12,
+   "name": "dadhivAmanastotram"
+  },
+  {
+   "key": "287",
+   "count": 17,
+   "name": "dIpanamaskAraH"
+  },
+  {
+   "key": "289",
+   "count": 10,
+   "name": "devaiHkRRitaM01devIstotram"
+  },
+  {
+   "key": "290",
+   "count": 26,
+   "name": "dhanvantaristotra"
+  },
+  {
+   "key": "292",
+   "count": 26,
+   "name": "dhanvantaristotramshAlivaktrapurAlaya"
+  },
+  {
+   "key": "293",
+   "count": 31,
+   "name": "naranArAyaNastotraMapsarobhiHkRRitam"
+  },
+  {
+   "key": "294",
+   "count": 9,
+   "name": "nArAyaNastotram3"
+  },
+  {
+   "key": "295",
+   "count": 17,
+   "name": "nArAyaNIyam"
+  },
+  {
+   "key": "296",
+   "count": 20,
+   "name": "panchapanchAshannAmasthalastotram"
+  },
+  {
+   "key": "297",
+   "count": 34,
+   "name": "padmAvatIpariNayatArAvalI"
+  },
+  {
+   "key": "298",
+   "count": 31,
+   "name": "padmAvatIstotram"
+  },
+  {
+   "key": "299",
+   "count": 32,
+   "name": "pIThastotram2"
+  },
+  {
+   "key": "300",
+   "count": 31,
+   "name": "pIThastotram"
+  },
+  {
+   "key": "301",
+   "count": 8,
+   "name": "rAjarShivasukRRitaMpuNDarIkAkShapAraMstotram"
+  },
+  {
+   "key": "302",
+   "count": 7,
+   "name": "dharmavyAdhakRRitaMpuruShottamaparaMstotram"
+  },
+  {
+   "key": "303",
+   "count": 10,
+   "name": "puruShottamastotram"
+  },
+  {
+   "key": "305",
+   "count": 23,
+   "name": "bhAratabhUmATRistotram"
+  },
+  {
+   "key": "306",
+   "count": 4,
+   "name": "madhusUdanastotram"
+  },
+  {
+   "key": "307",
+   "count": 16,
+   "name": "manasAdevIvashIkaraNastotram"
+  },
+  {
+   "key": "308",
+   "count": 5,
+   "name": "mahApuruShacharaNAravindastotram"
+  },
+  {
+   "key": "309",
+   "count": 52,
+   "name": "muktipurasthadevIstotram"
+  },
+  {
+   "key": "310",
+   "count": 12,
+   "name": "mUkAmbikAstotra"
+  },
+  {
+   "key": "311",
+   "count": 10,
+   "name": "yamaprItyarthaMyamastotram"
+  },
+  {
+   "key": "312",
+   "count": 20,
+   "name": "yonistotram"
+  },
+  {
+   "key": "314",
+   "count": 22,
+   "name": "ranganAyikAstotram"
+  },
+  {
+   "key": "315",
+   "count": 43,
+   "name": "ApaduddhArakashrIrAma"
+  },
+  {
+   "key": "316",
+   "count": 9,
+   "name": "rAmamattebhastotram"
+  },
+  {
+   "key": "317",
+   "count": 7,
+   "name": "rAmastuti"
+  },
+  {
+   "key": "318",
+   "count": 11,
+   "name": "rAmastutijaTAyuproktamAdhyatmaRamayana"
+  },
+  {
+   "key": "319",
+   "count": 25,
+   "name": "rAmastutiHbrahamkRitshivarAmAyaNa"
+  },
+  {
+   "key": "320",
+   "count": 23,
+   "name": "ahalyaaraamstotra"
+  },
+  {
+   "key": "321",
+   "count": 13,
+   "name": "jataayuraamastotra"
+  },
+  {
+   "key": "322",
+   "count": 13,
+   "name": "mahaadevaraamastotra"
+  },
+  {
+   "key": "324",
+   "count": 215,
+   "name": "rAmodantam"
+  },
+  {
+   "key": "325",
+   "count": 5,
+   "name": "laghu_rAghavendra_stotra"
+  },
+  {
+   "key": "326",
+   "count": 17,
+   "name": "laghu16"
+  },
+  {
+   "key": "327",
+   "count": 21,
+   "name": "varadarAjastotram2"
+  },
+  {
+   "key": "328",
+   "count": 20,
+   "name": "vAnAdrinAthadayitAstotram"
+  },
+  {
+   "key": "330",
+   "count": 104,
+   "name": "vArbelAnantanAmastotram"
+  },
+  {
+   "key": "331",
+   "count": 12,
+   "name": "vishAlAkShIstotramvyAsakRRitaM"
+  },
+  {
+   "key": "332",
+   "count": 20,
+   "name": "aditikRRitaM01viShNustotram"
+  },
+  {
+   "key": "334",
+   "count": 28,
+   "name": "viShNustotraMgajendrakRRitam"
+  },
+  {
+   "key": "335",
+   "count": 13,
+   "name": "gauramukhakRRitaMviShNustotram"
+  },
+  {
+   "key": "336",
+   "count": 13,
+   "name": "viShNustotraMjanakaproktam"
+  },
+  {
+   "key": "337",
+   "count": 4,
+   "name": "viShNustotraMdevakIkRRitam"
+  },
+  {
+   "key": "338",
+   "count": 18,
+   "name": "viShNustotraMdevakIkRRitam2"
+  },
+  {
+   "key": "339",
+   "count": 24,
+   "name": "devaiHkRRitaM02viShNustotram"
+  },
+  {
+   "key": "340",
+   "count": 8,
+   "name": "viShNustotramdvAdashyAMpAraNAyAHpUrvam"
+  },
+  {
+   "key": "341",
+   "count": 8,
+   "name": "dharaNikRRitaMviShNustotram"
+  },
+  {
+   "key": "342",
+   "count": 6,
+   "name": "viShNustotraMnArakaiHkRRitam"
+  },
+  {
+   "key": "343",
+   "count": 10,
+   "name": "nAradakRRitaMviShNustotraM"
+  },
+  {
+   "key": "345",
+   "count": 13,
+   "name": "pRRithivIkRRitaM2viShNustotram"
+  },
+  {
+   "key": "346",
+   "count": 21,
+   "name": "prachetasakRRitaMviShNustotram"
+  },
+  {
+   "key": "347",
+   "count": 5,
+   "name": "prahlAdakRRitaM1viShNustotram"
+  },
+  {
+   "key": "348",
+   "count": 7,
+   "name": "viShNustotraMbrahmakRRitam"
+  },
+  {
+   "key": "349",
+   "count": 6,
+   "name": "brahmaNAkRRitaM3viShNustotram"
+  },
+  {
+   "key": "350",
+   "count": 18,
+   "name": "brahmaNAkRRitaM4viShNustotram"
+  },
+  {
+   "key": "351",
+   "count": 10,
+   "name": "brahmaNAkRRitaM5viShNustotram"
+  },
+  {
+   "key": "352",
+   "count": 17,
+   "name": "brahmaNAkRRitaM6viShNustotram"
+  },
+  {
+   "key": "353",
+   "count": 11,
+   "name": "brahmavAdIrAjnAkRRitaMviShNustotram"
+  },
+  {
+   "key": "354",
+   "count": 37,
+   "name": "viShNustotrambrAhmaNakRRitam"
+  },
+  {
+   "key": "355",
+   "count": 46,
+   "name": "viShNustotraMbhagavatAnAradAyaproktam"
+  },
+  {
+   "key": "356",
+   "count": 8,
+   "name": "maharShibhishchakRRitaMviShNustotram"
+  },
+  {
+   "key": "357",
+   "count": 12,
+   "name": "viShNustotramrAjAambarIShakRRitam"
+  },
+  {
+   "key": "358",
+   "count": 11,
+   "name": "rAjAprajApAlakRRitaMviShNustotram"
+  },
+  {
+   "key": "359",
+   "count": 21,
+   "name": "rudrakRRitaMviShNustotram"
+  },
+  {
+   "key": "360",
+   "count": 22,
+   "name": "viShNustotraMvasukRRitam"
+  },
+  {
+   "key": "361",
+   "count": 4,
+   "name": "viShNustotraMviShNukShetropalepanakarmaNi"
+  },
+  {
+   "key": "362",
+   "count": 12,
+   "name": "viShNustotraMshatAnIkAyashaunakaproktam"
+  },
+  {
+   "key": "363",
+   "count": 1,
+   "name": "shivakRRitaM1viShNustotram"
+  },
+  {
+   "key": "364",
+   "count": 22,
+   "name": "viShNustotramshaunakaproktam"
+  },
+  {
+   "key": "365",
+   "count": 15,
+   "name": "sanandanAdiyogibhiHkRRitaMviShNustotram"
+  },
+  {
+   "key": "366",
+   "count": 47,
+   "name": "brAhmaNaproktaMsArasvataMviShNustotram"
+  },
+  {
+   "key": "367",
+   "count": 4,
+   "name": "somakRRitaMviShNustotram"
+  },
+  {
+   "key": "369",
+   "count": 9,
+   "name": "sheShastotram"
+  },
+  {
+   "key": "370",
+   "count": 70,
+   "name": "shrIpAdasaptati"
+  },
+  {
+   "key": "371",
+   "count": 79,
+   "name": "lakShmIstotraVkalApa"
+  },
+  {
+   "key": "373",
+   "count": 16,
+   "name": "sAranAthastotram"
+  },
+  {
+   "key": "374",
+   "count": 50,
+   "name": "sArasvatastotraMkaushikabrAhmaNenarAkShasAyaproktam"
+  },
+  {
+   "key": "375",
+   "count": 20,
+   "name": "sudarshanastotraMmahAbalikRRitam"
+  },
+  {
+   "key": "376",
+   "count": 19,
+   "name": "sudarshanastotram3"
+  },
+  {
+   "key": "377",
+   "count": 7,
+   "name": "2"
+  },
+  {
+   "key": "378",
+   "count": 22,
+   "name": "svarUpAkhyastotram"
+  },
+  {
+   "key": "379",
+   "count": 19,
+   "name": "hayavadanastotram"
+  },
+  {
+   "key": "380",
+   "count": 11,
+   "name": "shANDilyakRRitaMharistotram"
+  }
+ ]
+}

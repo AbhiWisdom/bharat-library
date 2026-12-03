@@ -1,0 +1,108 @@
+{
+ "id": "sd-shridhara-venkatesha",
+ "title": "Shridhara Venkatesha stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 442,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "achyuta81"
+  },
+  {
+   "key": "2",
+   "count": 10,
+   "name": "kuLIrAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 18,
+   "name": "gangAShTakam2"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "jambunAtha8"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "tanjApurIshastutiH"
+  },
+  {
+   "key": "6",
+   "count": 16,
+   "name": "doShaparihAra8"
+  },
+  {
+   "key": "7",
+   "count": 12,
+   "name": "krishnadvadashamanjari"
+  },
+  {
+   "key": "8",
+   "count": 10,
+   "name": "DolAnavaratnamAlikA"
+  },
+  {
+   "key": "9",
+   "count": 6,
+   "name": "subrahmaNyapancharatnam3"
+  },
+  {
+   "key": "10",
+   "count": 101,
+   "name": "dayAshatakam2"
+  },
+  {
+   "key": "11",
+   "count": 104,
+   "name": "mAtRRibhUtashatakam"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "Artihara"
+  },
+  {
+   "key": "14",
+   "count": 18,
+   "name": "Artiharastotram"
+  },
+  {
+   "key": "15",
+   "count": 58,
+   "name": "tArAvali"
+  },
+  {
+   "key": "16",
+   "count": 4,
+   "name": "shivaprata"
+  },
+  {
+   "key": "17",
+   "count": 21,
+   "name": "shivabhaktalakShaNam"
+  },
+  {
+   "key": "18",
+   "count": 24,
+   "name": "shivabhaktikalpalatikAstotram"
+  },
+  {
+   "key": "20",
+   "count": 7,
+   "name": "AnandavallIstutiH"
+  }
+ ]
+}

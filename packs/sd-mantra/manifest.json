@@ -1,0 +1,293 @@
+{
+ "id": "sd-mantra",
+ "title": "Mantra stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1409,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 72,
+   "name": "abhiShekamantrAH"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "bAlAmantragarbhAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "shrIrAmanamaskArAShTakamantrAHAnanda"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "ShaDvarNamantrAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 29,
+   "name": "mantrarAjastavaH"
+  },
+  {
+   "key": "6",
+   "count": 25,
+   "name": "shivAShTottarashatanAmastotram6"
+  },
+  {
+   "key": "9",
+   "count": 25,
+   "name": "mantrarAjastavaBVP"
+  },
+  {
+   "key": "10",
+   "count": 1,
+   "name": "nArAyaNamantram"
+  },
+  {
+   "key": "12",
+   "count": 20,
+   "name": "bAlAmantrakavachastotram"
+  },
+  {
+   "key": "13",
+   "count": 10,
+   "name": "bAlAmantrasiddhistavaH"
+  },
+  {
+   "key": "15",
+   "count": 134,
+   "name": "shrIbhuvaneshvarImantragarbhasahasranAma"
+  },
+  {
+   "key": "18",
+   "count": 4,
+   "name": "shrIkRRiShNadevItArAmahAkalpanavAkSharamahAmantraH"
+  },
+  {
+   "key": "19",
+   "count": 17,
+   "name": "shrIkRRiShNadevImantrAtmakakavacham"
+  },
+  {
+   "key": "20",
+   "count": 1,
+   "name": "aShTamukhagaNDabheruNDanRRisiMhamUlamahAmantraH"
+  },
+  {
+   "key": "22",
+   "count": 5,
+   "name": "nRRisiMhamantraH"
+  },
+  {
+   "key": "23",
+   "count": 1,
+   "name": "prahlAdakRRitashrInRRisiMhamantraH"
+  },
+  {
+   "key": "24",
+   "count": 1,
+   "name": "nRRisimhamantraH"
+  },
+  {
+   "key": "26",
+   "count": 1,
+   "name": "nRRisiMhasahasrAkSharImantraH"
+  },
+  {
+   "key": "27",
+   "count": 1,
+   "name": "lakShmInRRisiMhamantrakavacham"
+  },
+  {
+   "key": "29",
+   "count": 5,
+   "name": "tArakamantra"
+  },
+  {
+   "key": "30",
+   "count": 12,
+   "name": "AchAryamantrapuShpAnjaliH"
+  },
+  {
+   "key": "31",
+   "count": 24,
+   "name": "kArtavIryamahAmantraH"
+  },
+  {
+   "key": "33",
+   "count": 63,
+   "name": "kArtavIryArjunamantraH1"
+  },
+  {
+   "key": "36",
+   "count": 5,
+   "name": "gorakShasahasranAmahavanashAbaramantrAH"
+  },
+  {
+   "key": "38",
+   "count": 41,
+   "name": "rAghavendramantravidhivarNanam"
+  },
+  {
+   "key": "39",
+   "count": 1,
+   "name": "vedavyAsamantrAH"
+  },
+  {
+   "key": "41",
+   "count": 7,
+   "name": "gaNeshamantrastotram"
+  },
+  {
+   "key": "42",
+   "count": 10,
+   "name": "dashAxaramantrastotram"
+  },
+  {
+   "key": "43",
+   "count": 24,
+   "name": "mahAgaNapatimantravigrahakavacham"
+  },
+  {
+   "key": "44",
+   "count": 1,
+   "name": "uttiShThashrIkRRiShNAShTAkSharamantraH"
+  },
+  {
+   "key": "47",
+   "count": 5,
+   "name": "kRiShNasaptadashAkSharamantraH"
+  },
+  {
+   "key": "50",
+   "count": 1,
+   "name": "govallabhamantraH"
+  },
+  {
+   "key": "51",
+   "count": 1,
+   "name": "govindamantraH"
+  },
+  {
+   "key": "53",
+   "count": 1,
+   "name": "prANeshvarashrIkRRiShNamantraH"
+  },
+  {
+   "key": "56",
+   "count": 1,
+   "name": "mumukShubhyaHhariproktAHmantrAH"
+  },
+  {
+   "key": "60",
+   "count": 6,
+   "name": "girijAyaishivaproktaMshrIkRRiShNamantrastotram"
+  },
+  {
+   "key": "61",
+   "count": 1,
+   "name": "shrIkRRiShNAShTAkSharamantraH"
+  },
+  {
+   "key": "66",
+   "count": 38,
+   "name": "puruShottamaproktaMsarvadevatAmantrastotram"
+  },
+  {
+   "key": "68",
+   "count": 35,
+   "name": "aShTAkShararAmamantrastotram"
+  },
+  {
+   "key": "70",
+   "count": 4,
+   "name": "gomantrapAThaH"
+  },
+  {
+   "key": "71",
+   "count": 34,
+   "name": "chidambarashivashaktidhvanimantrastavaH"
+  },
+  {
+   "key": "72",
+   "count": 1,
+   "name": "dhanvantarimantraH"
+  },
+  {
+   "key": "74",
+   "count": 1,
+   "name": "mantramAnasikasnAnastotram"
+  },
+  {
+   "key": "75",
+   "count": 26,
+   "name": "mantrArNamuktAvalI"
+  },
+  {
+   "key": "76",
+   "count": 472,
+   "name": "mahAmantrarAjastotram"
+  },
+  {
+   "key": "78",
+   "count": 1,
+   "name": "mRRityunjayajapavidhiHtryakSharI"
+  },
+  {
+   "key": "80",
+   "count": 15,
+   "name": "rAmaShaDakSharamantropadeshaH"
+  },
+  {
+   "key": "81",
+   "count": 43,
+   "name": "muniproktaMrudramantrajapopadesham"
+  },
+  {
+   "key": "82",
+   "count": 18,
+   "name": "rudramantravyAkhyAvarNanam"
+  },
+  {
+   "key": "83",
+   "count": 64,
+   "name": "skandaproktaMrudramantrahomamupadesham"
+  },
+  {
+   "key": "84",
+   "count": 9,
+   "name": "sharabheshvaramantravidhAna"
+  },
+  {
+   "key": "85",
+   "count": 6,
+   "name": "shivakAmasundarImantravarNaratnastutiH"
+  },
+  {
+   "key": "87",
+   "count": 25,
+   "name": "IshvaraproktaMshivapanchAkSharamantrajapavidhyupadesham"
+  },
+  {
+   "key": "90",
+   "count": 31,
+   "name": "svarNAkarShaNabhairavamantramayastotram"
+  },
+  {
+   "key": "91",
+   "count": 4,
+   "name": "hayagrIvamantravivaraNam"
+  }
+ ]
+}

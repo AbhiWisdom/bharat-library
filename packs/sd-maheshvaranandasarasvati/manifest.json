@@ -1,0 +1,33 @@
+{
+ "id": "sd-maheshvaranandasarasvati",
+ "title": "Maheshvaranandasarasvati stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 61,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 35,
+   "name": "raadhaakavacham"
+  },
+  {
+   "key": "2",
+   "count": 12,
+   "name": "saMkaShTamochanastotram2"
+  },
+  {
+   "key": "3",
+   "count": 14,
+   "name": "siddhasarasvatIstotram"
+  }
+ ]
+}

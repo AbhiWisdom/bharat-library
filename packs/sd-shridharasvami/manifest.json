@@ -1,0 +1,448 @@
+{
+ "id": "sd-shridharasvami",
+ "title": "Shridharasvami stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1010,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "devIstotramshrIdharasvAmI"
+  },
+  {
+   "key": "2",
+   "count": 16,
+   "name": "nijAtmAShTakastotram"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "varAhastotram2"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "vAmanastotramshrIdharasvAmI"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "shankarAchAryaprArthanA"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "shrIkRRiShNAShTakamshrIdharasvAmI1"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "shrIkRRiShNAShTakamshrIdharasvAmI2"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "shrIdharasuprabhAtam3"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "shrIdharastotram2"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "shrIdharAryAyamangalam"
+  },
+  {
+   "key": "11",
+   "count": 8,
+   "name": "shrIdharAShTakam"
+  },
+  {
+   "key": "12",
+   "count": 9,
+   "name": "shrIdharAShTakam2"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "shrIdharAShTakam3"
+  },
+  {
+   "key": "14",
+   "count": 9,
+   "name": "shrIdharAShTakam4"
+  },
+  {
+   "key": "15",
+   "count": 9,
+   "name": "shrIdharAShTakam5"
+  },
+  {
+   "key": "16",
+   "count": 8,
+   "name": "shrIdharAShTakam6"
+  },
+  {
+   "key": "17",
+   "count": 9,
+   "name": "shrIdharAShTakastavaH"
+  },
+  {
+   "key": "18",
+   "count": 9,
+   "name": "hanumatstotramshrIdharasvAmI"
+  },
+  {
+   "key": "20",
+   "count": 5,
+   "name": "guruparabrahmaparamAtmanenamaH"
+  },
+  {
+   "key": "21",
+   "count": 5,
+   "name": "guruparabrahmaparamAtmAstotram"
+  },
+  {
+   "key": "22",
+   "count": 5,
+   "name": "gurushivAnandastotram"
+  },
+  {
+   "key": "24",
+   "count": 11,
+   "name": "dAsabodhatattvastavaH"
+  },
+  {
+   "key": "25",
+   "count": 5,
+   "name": "nRRisiMhasarasvatistotram"
+  },
+  {
+   "key": "26",
+   "count": 185,
+   "name": "parivrADmananam"
+  },
+  {
+   "key": "27",
+   "count": 6,
+   "name": "prasannashAntiH"
+  },
+  {
+   "key": "28",
+   "count": 24,
+   "name": "prAtaHsmaraNamshrIdharasvAmi"
+  },
+  {
+   "key": "29",
+   "count": 12,
+   "name": "mAyeshvarastotram"
+  },
+  {
+   "key": "30",
+   "count": 5,
+   "name": "rAmanAthastotram"
+  },
+  {
+   "key": "31",
+   "count": 5,
+   "name": "vishvadharmAbhyudayam"
+  },
+  {
+   "key": "32",
+   "count": 13,
+   "name": "shankarAchAryasharaNAgatiH"
+  },
+  {
+   "key": "33",
+   "count": 5,
+   "name": "shankarAchAryastotram"
+  },
+  {
+   "key": "34",
+   "count": 6,
+   "name": "shankarAryAyamangalam"
+  },
+  {
+   "key": "36",
+   "count": 5,
+   "name": "shrIdharatIrthapanchakam"
+  },
+  {
+   "key": "37",
+   "count": 13,
+   "name": "shrIdharatIrthastutiH"
+  },
+  {
+   "key": "38",
+   "count": 5,
+   "name": "shrIdharapanchakastotram1"
+  },
+  {
+   "key": "39",
+   "count": 5,
+   "name": "shrIdharapanchakastotram2"
+  },
+  {
+   "key": "40",
+   "count": 13,
+   "name": "shrIdharaprArthanA"
+  },
+  {
+   "key": "41",
+   "count": 7,
+   "name": "shrIdharasaptAkSharIstotram"
+  },
+  {
+   "key": "43",
+   "count": 11,
+   "name": "shrIdharasuprabhAtam2"
+  },
+  {
+   "key": "44",
+   "count": 7,
+   "name": "shrIdharastutiH"
+  },
+  {
+   "key": "45",
+   "count": 10,
+   "name": "shrIdharastutiH2"
+  },
+  {
+   "key": "46",
+   "count": 5,
+   "name": "shrIdharastutiH3"
+  },
+  {
+   "key": "47",
+   "count": 9,
+   "name": "shrIdharastotram1"
+  },
+  {
+   "key": "48",
+   "count": 6,
+   "name": "shrIdharasmaraNam"
+  },
+  {
+   "key": "51",
+   "count": 7,
+   "name": "shrIdharasvAmIprAtaHsmaraNam"
+  },
+  {
+   "key": "52",
+   "count": 26,
+   "name": "shrIdharAyanamonamaH1"
+  },
+  {
+   "key": "56",
+   "count": 6,
+   "name": "samarthapanchakam"
+  },
+  {
+   "key": "57",
+   "count": 6,
+   "name": "siddhAntaratnAkaraMsArtham"
+  },
+  {
+   "key": "58",
+   "count": 4,
+   "name": "durgAmbAstotramshrIdharasvAmI"
+  },
+  {
+   "key": "59",
+   "count": 5,
+   "name": "gaNeshaprArthanA"
+  },
+  {
+   "key": "60",
+   "count": 5,
+   "name": "gaNeshastotramshrIdharasvAmI"
+  },
+  {
+   "key": "61",
+   "count": 7,
+   "name": "vighnavinAshakastotram"
+  },
+  {
+   "key": "62",
+   "count": 6,
+   "name": "gurunArAyaNastotram"
+  },
+  {
+   "key": "63",
+   "count": 5,
+   "name": "shivastotramshrIdharasvAmI"
+  },
+  {
+   "key": "65",
+   "count": 10,
+   "name": "mahAlakShmIstotram"
+  },
+  {
+   "key": "67",
+   "count": 57,
+   "name": "svAtmabodhAmRRitam"
+  },
+  {
+   "key": "68",
+   "count": 5,
+   "name": "baTormangalam"
+  },
+  {
+   "key": "69",
+   "count": 20,
+   "name": "shrIrAmovijayetetarAmastotram"
+  },
+  {
+   "key": "70",
+   "count": 26,
+   "name": "sUryastutiH4"
+  },
+  {
+   "key": "71",
+   "count": 6,
+   "name": "dhenustotram"
+  },
+  {
+   "key": "72",
+   "count": 6,
+   "name": "badrInArAyaNastotram1"
+  },
+  {
+   "key": "73",
+   "count": 6,
+   "name": "badrInArAyaNastotram2"
+  },
+  {
+   "key": "74",
+   "count": 5,
+   "name": "rAmachandrapanchakam"
+  },
+  {
+   "key": "75",
+   "count": 5,
+   "name": "rAmeshvarastotram"
+  },
+  {
+   "key": "76",
+   "count": 5,
+   "name": "venkaTeshastutiH2"
+  },
+  {
+   "key": "77",
+   "count": 5,
+   "name": "shivohaMstotram"
+  },
+  {
+   "key": "78",
+   "count": 5,
+   "name": "shrIdharasandeshaH"
+  },
+  {
+   "key": "79",
+   "count": 5,
+   "name": "someshvarapanchakastotram"
+  },
+  {
+   "key": "80",
+   "count": 9,
+   "name": "shAradAstotram4"
+  },
+  {
+   "key": "83",
+   "count": 25,
+   "name": "shivagurustotram2"
+  },
+  {
+   "key": "84",
+   "count": 13,
+   "name": "abhayadAnashrIdharasvAmI"
+  },
+  {
+   "key": "85",
+   "count": 9,
+   "name": "AshIrvAdAtmakaMpatram1"
+  },
+  {
+   "key": "86",
+   "count": 9,
+   "name": "AshIrvAdAtmakaMpatram2"
+  },
+  {
+   "key": "87",
+   "count": 12,
+   "name": "upadeshAtmakaMpatram1"
+  },
+  {
+   "key": "88",
+   "count": 7,
+   "name": "upadeshAtmakaMpatram2"
+  },
+  {
+   "key": "89",
+   "count": 9,
+   "name": "upadeshAtmakaMpatram3"
+  },
+  {
+   "key": "90",
+   "count": 4,
+   "name": "upadeshAtmakaMpatram4"
+  },
+  {
+   "key": "91",
+   "count": 12,
+   "name": "upadeshAtmakaMpatram5"
+  },
+  {
+   "key": "92",
+   "count": 9,
+   "name": "gangAstutiH6"
+  },
+  {
+   "key": "93",
+   "count": 9,
+   "name": "chidAnandarUpaMbhajemasvarUpam"
+  },
+  {
+   "key": "94",
+   "count": 9,
+   "name": "jagadambAreNukAdevIstotram"
+  },
+  {
+   "key": "95",
+   "count": 11,
+   "name": "jagadambAstotram"
+  },
+  {
+   "key": "96",
+   "count": 13,
+   "name": "dashopaniShatsArashrIrAmabhadrastotram"
+  },
+  {
+   "key": "97",
+   "count": 16,
+   "name": "dhyAnAni"
+  },
+  {
+   "key": "98",
+   "count": 13,
+   "name": "rAmarAghavastotram"
+  },
+  {
+   "key": "99",
+   "count": 30,
+   "name": "viShNustotramshrIdharasvAmi"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "sd-chaturvimshati",
+ "title": "Chaturvimshati stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 204,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 45,
+   "name": "chaturviMshatyavatArastotram2"
+  },
+  {
+   "key": "3",
+   "count": 53,
+   "name": "chaturviMshatyavatArastotram3"
+  },
+  {
+   "key": "4",
+   "count": 4,
+   "name": "svAmIsamarthastotram"
+  },
+  {
+   "key": "5",
+   "count": 23,
+   "name": "upadeshachaturviMshatiH"
+  },
+  {
+   "key": "6",
+   "count": 7,
+   "name": "keshavAdichaturviMshatyavatArastotram"
+  },
+  {
+   "key": "8",
+   "count": 24,
+   "name": "chaturviMshatyavatArastotram"
+  },
+  {
+   "key": "12",
+   "count": 24,
+   "name": "hanumachchaturviMshatiH"
+  },
+  {
+   "key": "13",
+   "count": 24,
+   "name": "hanUmachchaturviMshatiH"
+  }
+ ]
+}

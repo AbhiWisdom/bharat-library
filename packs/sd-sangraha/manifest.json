@@ -1,0 +1,53 @@
+{
+ "id": "sd-sangraha",
+ "title": "Sangraha stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 536,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "3",
+   "count": 99,
+   "name": "devadevatAstutisangrahaH"
+  },
+  {
+   "key": "4",
+   "count": 1,
+   "name": "navAvaraNasthadevIgAyatrImantrAH"
+  },
+  {
+   "key": "5",
+   "count": 146,
+   "name": "panchastavI"
+  },
+  {
+   "key": "6",
+   "count": 23,
+   "name": "AchAryaprashasti"
+  },
+  {
+   "key": "7",
+   "count": 13,
+   "name": "kIrtanAniambAshAstri"
+  },
+  {
+   "key": "9",
+   "count": 236,
+   "name": "sarvadevadevIsadbhaktisumaguchCham"
+  },
+  {
+   "key": "14",
+   "count": 18,
+   "name": "shataratnasaMgraha"
+  }
+ ]
+}

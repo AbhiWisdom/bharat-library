@@ -1,0 +1,143 @@
+{
+ "id": "sd-vallabhacharya",
+ "title": "Vallabhacharya",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 341,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 9,
+   "name": "kRRiShNAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "girirAjadhAryaShTakam"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "gopIjanavallabhAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "nandakumara8"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "parivRRiDhAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "madhurst"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "madhunew"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "yamunaa83"
+  },
+  {
+   "key": "10",
+   "count": 4,
+   "name": "chatuHshlokI1"
+  },
+  {
+   "key": "11",
+   "count": 30,
+   "name": "shrutigItA2"
+  },
+  {
+   "key": "12",
+   "count": 11,
+   "name": "kRRiShNAshrayaH"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "navaratnastotram"
+  },
+  {
+   "key": "14",
+   "count": 19,
+   "name": "nirodhalakShaNam"
+  },
+  {
+   "key": "15",
+   "count": 5,
+   "name": "panchapadyAni"
+  },
+  {
+   "key": "16",
+   "count": 25,
+   "name": "puShTipravAhamaryAdAbhedaH"
+  },
+  {
+   "key": "17",
+   "count": 35,
+   "name": "premAmRRitarasAyanastotram"
+  },
+  {
+   "key": "18",
+   "count": 19,
+   "name": "bAlabodhaH"
+  },
+  {
+   "key": "19",
+   "count": 17,
+   "name": "vivekadhairyAshrayaH"
+  },
+  {
+   "key": "21",
+   "count": 21,
+   "name": "siddhAntamuktAvalI"
+  },
+  {
+   "key": "22",
+   "count": 8,
+   "name": "siddhAntarahasyam"
+  },
+  {
+   "key": "23",
+   "count": 7,
+   "name": "sevAphalam"
+  },
+  {
+   "key": "24",
+   "count": 10,
+   "name": "antaHkaraNaprabodhaH"
+  },
+  {
+   "key": "25",
+   "count": 21,
+   "name": "jalabhedaH"
+  },
+  {
+   "key": "27",
+   "count": 11,
+   "name": "bhaktivardhinI"
+  },
+  {
+   "key": "28",
+   "count": 22,
+   "name": "sannyAsanirNayaH"
+  }
+ ]
+}

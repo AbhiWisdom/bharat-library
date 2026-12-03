@@ -1,0 +1,38 @@
+{
+ "id": "yoga-sutras",
+ "title": "Yoga Sutras of Patanjali",
+ "title_dev": "योगसूत्र",
+ "group": "Darshana",
+ "format": "visvarupa",
+ "levels": [
+  "Pada",
+  "Sutra"
+ ],
+ "source": {
+  "title": "Sanskrit Wikisource, via Viśvarūpa",
+  "url": "",
+  "licence": "CC BY-SA 4.0 (Wikisource)"
+ },
+ "public": true,
+ "verse_count": 195,
+ "has_english": 195,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 51
+  },
+  {
+   "key": "2",
+   "count": 55
+  },
+  {
+   "key": "3",
+   "count": 55
+  },
+  {
+   "key": "4",
+   "count": 34
+  }
+ ],
+ "complete": true
+}

@@ -1,0 +1,438 @@
+{
+ "id": "gitas",
+ "title": "The Gitas",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 12297,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "3",
+   "count": 8,
+   "name": "bhagavadgItAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "vyAsAShTakastotramBM"
+  },
+  {
+   "key": "5",
+   "count": 19,
+   "name": "bhagavadgItAShTottarashatanAmastotram"
+  },
+  {
+   "key": "6",
+   "count": 384,
+   "name": "ayyappagItA"
+  },
+  {
+   "key": "7",
+   "count": 56,
+   "name": "RiShabhagItAbhAgavatam"
+  },
+  {
+   "key": "8",
+   "count": 42,
+   "name": "hamsagiitaabhAgavata"
+  },
+  {
+   "key": "9",
+   "count": 118,
+   "name": "uttaragiitaa-bhaashya"
+  },
+  {
+   "key": "11",
+   "count": 15,
+   "name": "yamagItAstavanam"
+  },
+  {
+   "key": "12",
+   "count": 279,
+   "name": "avadhutagiitaa"
+  },
+  {
+   "key": "13",
+   "count": 353,
+   "name": "gurugita"
+  },
+  {
+   "key": "15",
+   "count": 187,
+   "name": "gurugiitaa"
+  },
+  {
+   "key": "16",
+   "count": 289,
+   "name": "dattagItA"
+  },
+  {
+   "key": "17",
+   "count": 78,
+   "name": "dattagItAmudgala"
+  },
+  {
+   "key": "18",
+   "count": 23,
+   "name": "jivanmuktigiitaa"
+  },
+  {
+   "key": "19",
+   "count": 412,
+   "name": "ganeshagita"
+  },
+  {
+   "key": "20",
+   "count": 26,
+   "name": "gaNeshagItAsArastotram"
+  },
+  {
+   "key": "21",
+   "count": 1001,
+   "name": "yogagItAmudgala"
+  },
+  {
+   "key": "25",
+   "count": 38,
+   "name": "anugItABM"
+  },
+  {
+   "key": "26",
+   "count": 176,
+   "name": "anugiitaa"
+  },
+  {
+   "key": "27",
+   "count": 131,
+   "name": "avadhUtagItam"
+  },
+  {
+   "key": "28",
+   "count": 19,
+   "name": "ashmakagItABM"
+  },
+  {
+   "key": "33",
+   "count": 10,
+   "name": "utathyagItABM"
+  },
+  {
+   "key": "34",
+   "count": 94,
+   "name": "utathyagiitaa"
+  },
+  {
+   "key": "37",
+   "count": 346,
+   "name": "ribhugita"
+  },
+  {
+   "key": "38",
+   "count": 2502,
+   "name": "RGall"
+  },
+  {
+   "key": "39",
+   "count": 21,
+   "name": "RRiShabhagItABM"
+  },
+  {
+   "key": "40",
+   "count": 155,
+   "name": "Rishhabhagiitaa"
+  },
+  {
+   "key": "41",
+   "count": 36,
+   "name": "ailagIta"
+  },
+  {
+   "key": "42",
+   "count": 11,
+   "name": "kapilagita"
+  },
+  {
+   "key": "44",
+   "count": 22,
+   "name": "kAmagItA"
+  },
+  {
+   "key": "45",
+   "count": 17,
+   "name": "kaashyapagiitaa"
+  },
+  {
+   "key": "46",
+   "count": 22,
+   "name": "garbhagItA"
+  },
+  {
+   "key": "47",
+   "count": 14,
+   "name": "gaayatrii_giitaa"
+  },
+  {
+   "key": "48",
+   "count": 5,
+   "name": "gItAgItikA"
+  },
+  {
+   "key": "49",
+   "count": 22,
+   "name": "shrIgItAguhyam"
+  },
+  {
+   "key": "50",
+   "count": 55,
+   "name": "gItArahasyamshankarAchAryAbhimatam"
+  },
+  {
+   "key": "53",
+   "count": 19,
+   "name": "gopigeeta"
+  },
+  {
+   "key": "54",
+   "count": 47,
+   "name": "govimarshanam"
+  },
+  {
+   "key": "55",
+   "count": 189,
+   "name": "jAyanteyagiitaa"
+  },
+  {
+   "key": "56",
+   "count": 29,
+   "name": "tulasIgItA"
+  },
+  {
+   "key": "57",
+   "count": 433,
+   "name": "deviigiitaa"
+  },
+  {
+   "key": "58",
+   "count": 18,
+   "name": "dharmavyaadhagiitaa"
+  },
+  {
+   "key": "59",
+   "count": 83,
+   "name": "nahuShagiitaa"
+  },
+  {
+   "key": "61",
+   "count": 135,
+   "name": "paramahamsagItA"
+  },
+  {
+   "key": "62",
+   "count": 286,
+   "name": "parAsharagiitaa"
+  },
+  {
+   "key": "64",
+   "count": 53,
+   "name": "pingalagiitaa"
+  },
+  {
+   "key": "67",
+   "count": 11,
+   "name": "pRithivIgItA"
+  },
+  {
+   "key": "68",
+   "count": 12,
+   "name": "praNayagIta"
+  },
+  {
+   "key": "69",
+   "count": 37,
+   "name": "bakagiitaa"
+  },
+  {
+   "key": "71",
+   "count": 13,
+   "name": "bodhyagiitaa"
+  },
+  {
+   "key": "73",
+   "count": 1067,
+   "name": "brahmagiitaaskanda"
+  },
+  {
+   "key": "74",
+   "count": 294,
+   "name": "braahmaNagiitaa"
+  },
+  {
+   "key": "78",
+   "count": 20,
+   "name": "bhikshugiitaa"
+  },
+  {
+   "key": "79",
+   "count": 16,
+   "name": "bhUmigIta"
+  },
+  {
+   "key": "80",
+   "count": 70,
+   "name": "bhramaragIta"
+  },
+  {
+   "key": "81",
+   "count": 54,
+   "name": "mankigiitaa"
+  },
+  {
+   "key": "82",
+   "count": 16,
+   "name": "mankigItABM"
+  },
+  {
+   "key": "84",
+   "count": 123,
+   "name": "mokShagItA"
+  },
+  {
+   "key": "85",
+   "count": 283,
+   "name": "yAjnyavalkyagItAmahAbhArataShantiparva"
+  },
+  {
+   "key": "87",
+   "count": 162,
+   "name": "yudhiShThiragiitaa"
+  },
+  {
+   "key": "88",
+   "count": 62,
+   "name": "raamagitaa"
+  },
+  {
+   "key": "89",
+   "count": 170,
+   "name": "rAmagItAadbhutarAmAyaNa"
+  },
+  {
+   "key": "90",
+   "count": 54,
+   "name": "rAsagItA"
+  },
+  {
+   "key": "91",
+   "count": 79,
+   "name": "rudragIta"
+  },
+  {
+   "key": "96",
+   "count": 37,
+   "name": "vAnaragItA"
+  },
+  {
+   "key": "97",
+   "count": 70,
+   "name": "vaamadevagiitaa"
+  },
+  {
+   "key": "98",
+   "count": 13,
+   "name": "vichakhnugiitaa"
+  },
+  {
+   "key": "99",
+   "count": 138,
+   "name": "vidyaagiitaa"
+  },
+  {
+   "key": "100",
+   "count": 24,
+   "name": "vibhIShaNagItAadhyAtmarAmayaNa"
+  },
+  {
+   "key": "101",
+   "count": 103,
+   "name": "vRitragiitaa"
+  },
+  {
+   "key": "102",
+   "count": 21,
+   "name": "veNugIta"
+  },
+  {
+   "key": "103",
+   "count": 10,
+   "name": "vaiShNavagItA"
+  },
+  {
+   "key": "107",
+   "count": 332,
+   "name": "shAntigItA"
+  },
+  {
+   "key": "110",
+   "count": 35,
+   "name": "shaunakagiitaa"
+  },
+  {
+   "key": "111",
+   "count": 28,
+   "name": "shrutigiitaa"
+  },
+  {
+   "key": "112",
+   "count": 48,
+   "name": "shhaDjagiitaa"
+  },
+  {
+   "key": "113",
+   "count": 13,
+   "name": "sannyaasagiitaa"
+  },
+  {
+   "key": "114",
+   "count": 1,
+   "name": "saptashlokIgItA"
+  },
+  {
+   "key": "116",
+   "count": 30,
+   "name": "sarasavatIgiitaa"
+  },
+  {
+   "key": "117",
+   "count": 19,
+   "name": "siddhagiitaa"
+  },
+  {
+   "key": "118",
+   "count": 465,
+   "name": "sUtagItA"
+  },
+  {
+   "key": "120",
+   "count": 11,
+   "name": "senajidgItABM"
+  },
+  {
+   "key": "121",
+   "count": 47,
+   "name": "hansagiitaa"
+  },
+  {
+   "key": "122",
+   "count": 22,
+   "name": "haariitagiitaa"
+  }
+ ]
+}

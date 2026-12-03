@@ -1,0 +1,283 @@
+{
+ "id": "sd-lakshmi",
+ "title": "Lakshmi stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1389,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 8,
+   "name": "ashtalaxmistotra"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "kamalAmbikAstava"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "kamalAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "chandralAmbAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "mahAlakShmIstotramputraprAptikaram"
+  },
+  {
+   "key": "7",
+   "count": 10,
+   "name": "lakShmyaShTakam"
+  },
+  {
+   "key": "8",
+   "count": 8,
+   "name": "lakShmyaShTakam2"
+  },
+  {
+   "key": "9",
+   "count": 27,
+   "name": "mahAlakShmIstutiH2"
+  },
+  {
+   "key": "10",
+   "count": 14,
+   "name": "lakShmIchandralAmbA108str"
+  },
+  {
+   "key": "11",
+   "count": 15,
+   "name": "lakShmInRRisiMhAShTottarashatanAmastotram4"
+  },
+  {
+   "key": "12",
+   "count": 30,
+   "name": "laxmi108naama"
+  },
+  {
+   "key": "13",
+   "count": 40,
+   "name": "lakShmyaShTottarashatanAmastotram"
+  },
+  {
+   "key": "29",
+   "count": 1,
+   "name": "vimalAShTottarashatanAmAvalI"
+  },
+  {
+   "key": "32",
+   "count": 42,
+   "name": "mahAlakShmIstavakavachapUjA"
+  },
+  {
+   "key": "35",
+   "count": 16,
+   "name": "devaiHkRRitaM2shrIlakShmIstotram"
+  },
+  {
+   "key": "37",
+   "count": 11,
+   "name": "nimbAdrIlakShmInRRisiMhastotram"
+  },
+  {
+   "key": "39",
+   "count": 11,
+   "name": "lakShmInRRisiMhastavanastotram"
+  },
+  {
+   "key": "40",
+   "count": 10,
+   "name": "lakShmInRRisiMhAShTAkSharamantrArAdhanam"
+  },
+  {
+   "key": "41",
+   "count": 20,
+   "name": "tantroktalaxmiikavach"
+  },
+  {
+   "key": "42",
+   "count": 36,
+   "name": "laxmikavacham2"
+  },
+  {
+   "key": "47",
+   "count": 10,
+   "name": "aShTalakShmIsampatpradastavaH"
+  },
+  {
+   "key": "49",
+   "count": 10,
+   "name": "aShTalakShmIstutiH2"
+  },
+  {
+   "key": "53",
+   "count": 1,
+   "name": "dIpalakShmIstavam"
+  },
+  {
+   "key": "54",
+   "count": 1,
+   "name": "dIpalakShmIstotram"
+  },
+  {
+   "key": "55",
+   "count": 21,
+   "name": "dhanalaxmii"
+  },
+  {
+   "key": "56",
+   "count": 4,
+   "name": "lakShmIkRRitaM1nArAyaNastotram"
+  },
+  {
+   "key": "57",
+   "count": 4,
+   "name": "lakShmIkRRitaM2nArAyaNastotram"
+  },
+  {
+   "key": "60",
+   "count": 176,
+   "name": "mahaalaxmisahasra"
+  },
+  {
+   "key": "61",
+   "count": 15,
+   "name": "mahAlakShmistavaH"
+  },
+  {
+   "key": "62",
+   "count": 18,
+   "name": "mahAlakShmIstuti"
+  },
+  {
+   "key": "63",
+   "count": 34,
+   "name": "mahaalaxmiistotra"
+  },
+  {
+   "key": "64",
+   "count": 30,
+   "name": "ramAparAdhakShamApanastotram"
+  },
+  {
+   "key": "65",
+   "count": 8,
+   "name": "lakShmaNakRRitaMrAmanAthastotram"
+  },
+  {
+   "key": "66",
+   "count": 5,
+   "name": "lakShmInAmAvalIstotra"
+  },
+  {
+   "key": "67",
+   "count": 17,
+   "name": "shailakShetrelakShmIvarapradAnavarNanam"
+  },
+  {
+   "key": "70",
+   "count": 205,
+   "name": "lakShmIsahasranAmastotram2"
+  },
+  {
+   "key": "71",
+   "count": 183,
+   "name": "stotra"
+  },
+  {
+   "key": "73",
+   "count": 1,
+   "name": "nAmAvaliH"
+  },
+  {
+   "key": "74",
+   "count": 98,
+   "name": "lakShmIstavaH"
+  },
+  {
+   "key": "75",
+   "count": 14,
+   "name": "lakShmIstutiH"
+  },
+  {
+   "key": "76",
+   "count": 19,
+   "name": "lakShmIstotram2"
+  },
+  {
+   "key": "77",
+   "count": 1,
+   "name": "devalaxmi"
+  },
+  {
+   "key": "78",
+   "count": 16,
+   "name": "lakShmIstotram"
+  },
+  {
+   "key": "79",
+   "count": 15,
+   "name": "lakShmIstotralopAmudrA"
+  },
+  {
+   "key": "80",
+   "count": 17,
+   "name": "sandhyAvalIkRRitaMlakShmIstotram"
+  },
+  {
+   "key": "81",
+   "count": 34,
+   "name": "lakShmIhayavadanamantramAlikAstutiH"
+  },
+  {
+   "key": "83",
+   "count": 21,
+   "name": "lakShmIproktaMpradoShakAleshivopAsanopadesham"
+  },
+  {
+   "key": "84",
+   "count": 24,
+   "name": "puruShottamaproktaMshrImahAlakShmImantrastotram"
+  },
+  {
+   "key": "85",
+   "count": 7,
+   "name": "devaiHkRRitaM1shrIlakShmIstotram"
+  },
+  {
+   "key": "86",
+   "count": 10,
+   "name": "shriistava"
+  },
+  {
+   "key": "87",
+   "count": 6,
+   "name": "shrIstava"
+  },
+  {
+   "key": "88",
+   "count": 13,
+   "name": "sAnkhyayogaghaTalakShmIvratam"
+  },
+  {
+   "key": "90",
+   "count": 19,
+   "name": "siddhilakShmIstotram"
+  }
+ ]
+}

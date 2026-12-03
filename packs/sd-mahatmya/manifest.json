@@ -1,0 +1,238 @@
+{
+ "id": "sd-mahatmya",
+ "title": "Mahatmya stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1165,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 60,
+   "name": "adhyAtmarAmAyaNamAhAtmyam"
+  },
+  {
+   "key": "2",
+   "count": 7,
+   "name": "sUtaproktaM1vAsudevamAhAtmyam"
+  },
+  {
+   "key": "3",
+   "count": 24,
+   "name": "sUtaproktaM2vAsudevamAhAtmyam"
+  },
+  {
+   "key": "4",
+   "count": 11,
+   "name": "atithisevAmAhAtmyam"
+  },
+  {
+   "key": "5",
+   "count": 22,
+   "name": "gurusevAmAhAtmyam"
+  },
+  {
+   "key": "6",
+   "count": 27,
+   "name": "puruShottamamAhAtmyam"
+  },
+  {
+   "key": "8",
+   "count": 38,
+   "name": "nRRisiMhatIrthAkhyAnavarNanam"
+  },
+  {
+   "key": "9",
+   "count": 10,
+   "name": "devImAhAtmyastotram"
+  },
+  {
+   "key": "10",
+   "count": 1,
+   "name": "aShTavinAyakamAhAtmyamarAThI"
+  },
+  {
+   "key": "11",
+   "count": 7,
+   "name": "gaNeshamAhAtmyam"
+  },
+  {
+   "key": "13",
+   "count": 12,
+   "name": "ShoDaShAkSharamantrajapamahAtmyastotram"
+  },
+  {
+   "key": "14",
+   "count": 13,
+   "name": "shrIsUktamahAtmyam"
+  },
+  {
+   "key": "16",
+   "count": 11,
+   "name": "sanatkumAraproktaMviShNumAhAtmyam"
+  },
+  {
+   "key": "17",
+   "count": 16,
+   "name": "bhIShmaproktaMviShNumAhAtmyavarNanam"
+  },
+  {
+   "key": "18",
+   "count": 20,
+   "name": "OMkAreshvaramahAtmyam"
+  },
+  {
+   "key": "19",
+   "count": 5,
+   "name": "avadhamahimA"
+  },
+  {
+   "key": "20",
+   "count": 26,
+   "name": "umAmaheshvaramAhAtmyam"
+  },
+  {
+   "key": "22",
+   "count": 44,
+   "name": "kurukShetramahAtmyam"
+  },
+  {
+   "key": "24",
+   "count": 5,
+   "name": "gangAmAhAtmyam1"
+  },
+  {
+   "key": "25",
+   "count": 29,
+   "name": "gangAmAhAtmyam2"
+  },
+  {
+   "key": "27",
+   "count": 11,
+   "name": "vaidyanAthasthalasyagayAkShetrasamaMmAhAtmyavarNanam"
+  },
+  {
+   "key": "28",
+   "count": 34,
+   "name": "ghusRRiNeshvaramahAtmyavarNanam"
+  },
+  {
+   "key": "30",
+   "count": 19,
+   "name": "tulasImAhAtmyastotram"
+  },
+  {
+   "key": "32",
+   "count": 9,
+   "name": "dhAnyavADikAkShetramAhAtmyam"
+  },
+  {
+   "key": "34",
+   "count": 18,
+   "name": "puShkareshvaralingashivakShetramahAtmyam"
+  },
+  {
+   "key": "35",
+   "count": 4,
+   "name": "mallArimAhAtmyam"
+  },
+  {
+   "key": "36",
+   "count": 7,
+   "name": "rAdhAmAhAtmyam"
+  },
+  {
+   "key": "38",
+   "count": 52,
+   "name": "rudrAkShamAhAtmyam"
+  },
+  {
+   "key": "39",
+   "count": 14,
+   "name": "viShNoHmAhAtmyam"
+  },
+  {
+   "key": "40",
+   "count": 67,
+   "name": "IshvaraproktaMvaidyanAthatIrthakShetramAhAtmyam"
+  },
+  {
+   "key": "41",
+   "count": 39,
+   "name": "vaidyanAthamAhAtmyavarNanam"
+  },
+  {
+   "key": "42",
+   "count": 9,
+   "name": "shakteHmAhAtmyam"
+  },
+  {
+   "key": "43",
+   "count": 10,
+   "name": "shankaramAhAtmyam"
+  },
+  {
+   "key": "45",
+   "count": 67,
+   "name": "skandaproktaMshatarudrIyamAhAtmyam2"
+  },
+  {
+   "key": "46",
+   "count": 47,
+   "name": "IshvaraproktaMshatarudrIyamAhAtmyam"
+  },
+  {
+   "key": "47",
+   "count": 144,
+   "name": "shAradAmAhAtmyam"
+  },
+  {
+   "key": "48",
+   "count": 71,
+   "name": "IshvaraproktaMshivalingapratiShThAmAhAtmyam"
+  },
+  {
+   "key": "49",
+   "count": 38,
+   "name": "IshvaraproktaMshivaShaDakSharamantramAhAtmyam"
+  },
+  {
+   "key": "51",
+   "count": 41,
+   "name": "shaileshamahAtmyavarNanam"
+  },
+  {
+   "key": "52",
+   "count": 5,
+   "name": "rAmajayarAmajayajayarAmamantramahAtmyam"
+  },
+  {
+   "key": "53",
+   "count": 6,
+   "name": "sarayUmAhAtmyam"
+  },
+  {
+   "key": "54",
+   "count": 49,
+   "name": "vaidyanAthasthalesiddhAmRRitatIrthamAhAtmyavarNanam"
+  },
+  {
+   "key": "55",
+   "count": 7,
+   "name": "sUryamAhAtmyam"
+  },
+  {
+   "key": "56",
+   "count": 9,
+   "name": "vyAsaproktaMharimAhAtmyam"
+  }
+ ]
+}

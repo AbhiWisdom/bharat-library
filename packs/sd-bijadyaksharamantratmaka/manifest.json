@@ -1,0 +1,113 @@
+{
+ "id": "sd-bijadyaksharamantratmaka",
+ "title": "Bijadyaksharamantratmaka stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 464,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "nrisimhAShTakam2"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "bAhuleyAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 10,
+   "name": "alternative"
+  },
+  {
+   "key": "4",
+   "count": 10,
+   "name": "alternative"
+  },
+  {
+   "key": "5",
+   "count": 5,
+   "name": "Anjaneyastotram2"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "guptasaptashatI"
+  },
+  {
+   "key": "8",
+   "count": 12,
+   "name": "tIvrachaNDikAstotram"
+  },
+  {
+   "key": "9",
+   "count": 5,
+   "name": "trailokyavijayavidyA"
+  },
+  {
+   "key": "12",
+   "count": 49,
+   "name": "panchamukha"
+  },
+  {
+   "key": "13",
+   "count": 12,
+   "name": "panchamukhivIrahanUmatkavacham"
+  },
+  {
+   "key": "15",
+   "count": 18,
+   "name": "pArshvanAthastavanam"
+  },
+  {
+   "key": "18",
+   "count": 4,
+   "name": "saprayogamahAvidyAstotram"
+  },
+  {
+   "key": "20",
+   "count": 1,
+   "name": "lAngUlopaniShat"
+  },
+  {
+   "key": "21",
+   "count": 25,
+   "name": "vanadurgopaniShat"
+  },
+  {
+   "key": "22",
+   "count": 37,
+   "name": "sharabhahRRidayam"
+  },
+  {
+   "key": "23",
+   "count": 23,
+   "name": "saptamukhiihanumatkavach"
+  },
+  {
+   "key": "24",
+   "count": 7,
+   "name": "sudarshanakavacha2"
+  },
+  {
+   "key": "26",
+   "count": 214,
+   "name": "stotranArAyaNaguru"
+  },
+  {
+   "key": "28",
+   "count": 6,
+   "name": "hanumatpancharatnastotram"
+  }
+ ]
+}

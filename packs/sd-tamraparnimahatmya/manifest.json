@@ -1,0 +1,128 @@
+{
+ "id": "sd-tamraparnimahatmya",
+ "title": "Tamraparnimahatmya stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 217,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 18,
+   "name": "agastyadvAdashanAmAvaliH"
+  },
+  {
+   "key": "2",
+   "count": 6,
+   "name": "agastyastotram3"
+  },
+  {
+   "key": "3",
+   "count": 5,
+   "name": "agastyakRRitaMmalayAtmajAstotram"
+  },
+  {
+   "key": "4",
+   "count": 10,
+   "name": "agastyakRRitaMrudrANIstotram"
+  },
+  {
+   "key": "5",
+   "count": 15,
+   "name": "agastyakRRitaM01shivastotram"
+  },
+  {
+   "key": "6",
+   "count": 11,
+   "name": "agastyakRRitaM02shivastotram"
+  },
+  {
+   "key": "7",
+   "count": 5,
+   "name": "vyAsakRRitaMkRRiShNastotram"
+  },
+  {
+   "key": "8",
+   "count": 11,
+   "name": "RRiShibhiHkRRitaMpArvatIstotram"
+  },
+  {
+   "key": "9",
+   "count": 11,
+   "name": "kumbhATakakRRitaMshivastotram"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "devAdibhiHkRRitaM5shivastotram"
+  },
+  {
+   "key": "11",
+   "count": 11,
+   "name": "devImalayajAkRRitaMshivastotram"
+  },
+  {
+   "key": "12",
+   "count": 13,
+   "name": "dharAdharakRRitaMshivastotram"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "pramodakRRitaMshivastotram"
+  },
+  {
+   "key": "14",
+   "count": 5,
+   "name": "maNigrIvakRRitaMshivastotram"
+  },
+  {
+   "key": "15",
+   "count": 11,
+   "name": "rAjnAkRRitaMshivastotram"
+  },
+  {
+   "key": "16",
+   "count": 4,
+   "name": "tAmraparNIstotram"
+  },
+  {
+   "key": "17",
+   "count": 5,
+   "name": "durvAsAkRRitaMtAmraparNIstotram"
+  },
+  {
+   "key": "18",
+   "count": 8,
+   "name": "aditikRRitaMmalayajAstotram"
+  },
+  {
+   "key": "19",
+   "count": 15,
+   "name": "adrirAjakRRitaMmahAdevIstotram"
+  },
+  {
+   "key": "20",
+   "count": 11,
+   "name": "ramAdevIkRRitaMviShNustotram"
+  },
+  {
+   "key": "21",
+   "count": 10,
+   "name": "shrutadhAmAkRRitaMviShNustotram"
+  },
+  {
+   "key": "22",
+   "count": 14,
+   "name": "sudarshanachakrakRRitaMviShNustotram"
+  }
+ ]
+}

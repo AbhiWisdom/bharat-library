@@ -1,0 +1,91 @@
+{
+ "id": "saundarananda",
+ "title": "Saundarānanda",
+ "group": "Bauddha & Jaina",
+ "format": "dcs",
+ "title_dev": "सौन्दरानन्द",
+ "note": "Chapters as annotated in the Digital Corpus of Sanskrit; some texts are a selection.",
+ "source": {
+  "title": "Digital Corpus of Sanskrit",
+  "url": "https://github.com/OliverHellwig/sanskrit",
+  "licence": "CC BY 4.0 — Digital Corpus of Sanskrit, Oliver Hellwig 2010–2024"
+ },
+ "public": true,
+ "verse_count": 1063,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 62
+  },
+  {
+   "key": "2",
+   "count": 65
+  },
+  {
+   "key": "3",
+   "count": 42
+  },
+  {
+   "key": "4",
+   "count": 46
+  },
+  {
+   "key": "5",
+   "count": 53
+  },
+  {
+   "key": "6",
+   "count": 49
+  },
+  {
+   "key": "7",
+   "count": 52
+  },
+  {
+   "key": "8",
+   "count": 62
+  },
+  {
+   "key": "9",
+   "count": 51
+  },
+  {
+   "key": "10",
+   "count": 64
+  },
+  {
+   "key": "11",
+   "count": 62
+  },
+  {
+   "key": "12",
+   "count": 43
+  },
+  {
+   "key": "13",
+   "count": 56
+  },
+  {
+   "key": "14",
+   "count": 52
+  },
+  {
+   "key": "15",
+   "count": 69
+  },
+  {
+   "key": "16",
+   "count": 98
+  },
+  {
+   "key": "17",
+   "count": 73
+  },
+  {
+   "key": "18",
+   "count": 64
+  }
+ ],
+ "complete": true
+}

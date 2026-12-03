@@ -1,0 +1,63 @@
+{
+ "id": "sd-shati",
+ "title": "Shati stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1367,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 301,
+   "name": "kamalA300"
+  },
+  {
+   "key": "2",
+   "count": 88,
+   "name": "bAlAtrishatI"
+  },
+  {
+   "key": "3",
+   "count": 145,
+   "name": "trishati"
+  },
+  {
+   "key": "4",
+   "count": 101,
+   "name": "lalitAtrishatyAntaram"
+  },
+  {
+   "key": "6",
+   "count": 59,
+   "name": "stotram"
+  },
+  {
+   "key": "8",
+   "count": 56,
+   "name": "stotram"
+  },
+  {
+   "key": "10",
+   "count": 15,
+   "name": "chidambaratrishatIstotranamAvaliH"
+  },
+  {
+   "key": "12",
+   "count": 301,
+   "name": "ambikA300"
+  },
+  {
+   "key": "13",
+   "count": 301,
+   "name": "shAradA300"
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "id": "sd-pushpashrivatsan",
+ "title": "Pushpashrivatsan stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1874,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 11,
+   "name": "kRiShNAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 8,
+   "name": "tArAnandagurvaShTakam"
+  },
+  {
+   "key": "3",
+   "count": 8,
+   "name": "tyAgabrahmagurvaShTakam"
+  },
+  {
+   "key": "4",
+   "count": 8,
+   "name": "dayAnandamangalAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "dayAnandAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 8,
+   "name": "ranganAthAShTakam2"
+  },
+  {
+   "key": "7",
+   "count": 8,
+   "name": "rAmamangalAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 47,
+   "name": "shrIkRiShNAShTottarashatanAmastotram"
+  },
+  {
+   "key": "9",
+   "count": 8,
+   "name": "sadgurutyAgarAjAShTakam"
+  },
+  {
+   "key": "10",
+   "count": 8,
+   "name": "sadgurushrItyAgabrahmamangalAShTakam"
+  },
+  {
+   "key": "11",
+   "count": 8,
+   "name": "sadgurumangalAShTakam"
+  },
+  {
+   "key": "12",
+   "count": 8,
+   "name": "sadgurumangalAShTakam2"
+  },
+  {
+   "key": "13",
+   "count": 8,
+   "name": "sadgurumangalAShTakam3"
+  },
+  {
+   "key": "14",
+   "count": 8,
+   "name": "jnAnalakShmIstotram"
+  },
+  {
+   "key": "16",
+   "count": 16,
+   "name": "shrIvidyAstotramPS"
+  },
+  {
+   "key": "17",
+   "count": 8,
+   "name": "aparAdhakShamA"
+  },
+  {
+   "key": "18",
+   "count": 11,
+   "name": "guruvandanam"
+  },
+  {
+   "key": "19",
+   "count": 12,
+   "name": "gurustutipramANikA"
+  },
+  {
+   "key": "20",
+   "count": 101,
+   "name": "tyAgabrahmapuShpAnjalI"
+  },
+  {
+   "key": "23",
+   "count": 379,
+   "name": "tyAgabrahmasahasrakam1merged"
+  },
+  {
+   "key": "24",
+   "count": 379,
+   "name": "tyAgabrahmasahasrakam1"
+  },
+  {
+   "key": "27",
+   "count": 84,
+   "name": "tyAgarAjasvAmisuprabhAtam"
+  },
+  {
+   "key": "28",
+   "count": 5,
+   "name": "dayAnandapanchakamPS"
+  },
+  {
+   "key": "30",
+   "count": 30,
+   "name": "sadgurushrItyAgabrahmasharaNAgatistotram"
+  },
+  {
+   "key": "32",
+   "count": 20,
+   "name": "himAlayastuti"
+  },
+  {
+   "key": "33",
+   "count": 6,
+   "name": "gaNeshapanchakam"
+  },
+  {
+   "key": "34",
+   "count": 8,
+   "name": "gaNeshvarapramANikA"
+  },
+  {
+   "key": "35",
+   "count": 12,
+   "name": "hanumatstavaH"
+  },
+  {
+   "key": "36",
+   "count": 19,
+   "name": "aShTAdashamahAlakShmIstotram"
+  },
+  {
+   "key": "37",
+   "count": 8,
+   "name": "jyotirlakShmIstotram"
+  },
+  {
+   "key": "38",
+   "count": 15,
+   "name": "mahalakshmIstotramPS"
+  },
+  {
+   "key": "39",
+   "count": 12,
+   "name": "sUryastutI"
+  },
+  {
+   "key": "40",
+   "count": 6,
+   "name": "mAtRipanchakam"
+  },
+  {
+   "key": "41",
+   "count": 5,
+   "name": "sItArAmapanchakam"
+  },
+  {
+   "key": "42",
+   "count": 11,
+   "name": "sarasvatImAnasapUjA"
+  },
+  {
+   "key": "43",
+   "count": 21,
+   "name": "kamalAmbAnavAvaraNastotram"
+  },
+  {
+   "key": "44",
+   "count": 36,
+   "name": "kamalAmbApanchadashAkSharIstotram"
+  },
+  {
+   "key": "45",
+   "count": 12,
+   "name": "gangApramANikA"
+  },
+  {
+   "key": "48",
+   "count": 25,
+   "name": "dharmasaMvardhanIstotram"
+  },
+  {
+   "key": "49",
+   "count": 15,
+   "name": "naTarAjastavaH"
+  },
+  {
+   "key": "50",
+   "count": 14,
+   "name": "rAmanavAvaraNastotram"
+  },
+  {
+   "key": "51",
+   "count": 255,
+   "name": "rAmasahasranAmAkSharapuShpAvaliH"
+  },
+  {
+   "key": "52",
+   "count": 127,
+   "name": "rAmAyaNasArashrIrAmastotram"
+  },
+  {
+   "key": "53",
+   "count": 10,
+   "name": "lakShmInRisiMhastotram"
+  },
+  {
+   "key": "54",
+   "count": 9,
+   "name": "varadarAjAShTakam"
+  },
+  {
+   "key": "55",
+   "count": 14,
+   "name": "shrInivAsastotramPS"
+  },
+  {
+   "key": "56",
+   "count": 9,
+   "name": "sadAshivapramANikA"
+  },
+  {
+   "key": "57",
+   "count": 16,
+   "name": "sarasvatIstotramPS"
+  },
+  {
+   "key": "58",
+   "count": 10,
+   "name": "subrahmaNyastava"
+  }
+ ]
+}

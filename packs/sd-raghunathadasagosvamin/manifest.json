@@ -1,0 +1,158 @@
+{
+ "id": "sd-raghunathadasagosvamin",
+ "title": "Raghunathadasagosvamin",
+ "title_dev": "",
+ "group": "Vedanta",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1407,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 8,
+   "name": "abhIShTaprArthanAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 4,
+   "name": "granthakartuHprArthanA"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "dAnanirvartanakuNDAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "navayuvadvandvadidRRikShAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 9,
+   "name": "navAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "rAdhAkuNDAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "shachIsUnvaShTakam"
+  },
+  {
+   "key": "8",
+   "count": 48,
+   "name": "rAdhikAShTottarashatanAmastotram"
+  },
+  {
+   "key": "9",
+   "count": 11,
+   "name": "utkaNThAdashakam"
+  },
+  {
+   "key": "10",
+   "count": 11,
+   "name": "govardhanavAsaprArthanAdashakam"
+  },
+  {
+   "key": "11",
+   "count": 11,
+   "name": "govardhanAshrayadashakam"
+  },
+  {
+   "key": "12",
+   "count": 14,
+   "name": "prArthanAshrayachaturdashakam"
+  },
+  {
+   "key": "13",
+   "count": 11,
+   "name": "svaniyamadashakam"
+  },
+  {
+   "key": "14",
+   "count": 12,
+   "name": "gaurAngastavakalpataruH"
+  },
+  {
+   "key": "15",
+   "count": 4,
+   "name": "raghunAthadAsagosvAminaHprArthanA"
+  },
+  {
+   "key": "16",
+   "count": 15,
+   "name": "gopAlarAjastotram"
+  },
+  {
+   "key": "17",
+   "count": 22,
+   "name": "madanagopAlastotram"
+  },
+  {
+   "key": "18",
+   "count": 12,
+   "name": "manaHshikShA"
+  },
+  {
+   "key": "19",
+   "count": 43,
+   "name": "rAdhAkRRiShNojjvalakusumakeliH"
+  },
+  {
+   "key": "20",
+   "count": 712,
+   "name": "stavAvalIsangraha"
+  },
+  {
+   "key": "21",
+   "count": 13,
+   "name": "abhIShTasUchanam"
+  },
+  {
+   "key": "22",
+   "count": 21,
+   "name": "prArthanAmRRitastotram"
+  },
+  {
+   "key": "23",
+   "count": 13,
+   "name": "premAmbhojamarandastavarAjaH"
+  },
+  {
+   "key": "24",
+   "count": 11,
+   "name": "rAdhikAyAHpremapUrAbhidhastotram"
+  },
+  {
+   "key": "25",
+   "count": 104,
+   "name": "vilApakusumAnjaliH"
+  },
+  {
+   "key": "26",
+   "count": 134,
+   "name": "vishAkhAnandAbhidhastotram"
+  },
+  {
+   "key": "27",
+   "count": 107,
+   "name": "vrajavilAsastavaH"
+  },
+  {
+   "key": "28",
+   "count": 21,
+   "name": "svasankalpaprakAshastotram"
+  }
+ ]
+}

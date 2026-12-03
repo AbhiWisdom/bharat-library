@@ -1,0 +1,143 @@
+{
+ "id": "sd-stavamritalahari",
+ "title": "Stavamritalahari stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 1014,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "1",
+   "count": 9,
+   "name": "kRRiShNakuNDAShTakam"
+  },
+  {
+   "key": "2",
+   "count": 9,
+   "name": "gangAnArAyaNadevAShTakam"
+  },
+  {
+   "key": "3",
+   "count": 9,
+   "name": "gurucharaNasmaraNAShTakam"
+  },
+  {
+   "key": "4",
+   "count": 9,
+   "name": "gurudevAShTakam"
+  },
+  {
+   "key": "5",
+   "count": 8,
+   "name": "gokulanandagovindadevAShTakam"
+  },
+  {
+   "key": "6",
+   "count": 9,
+   "name": "gopAladevAShTakam"
+  },
+  {
+   "key": "7",
+   "count": 9,
+   "name": "gopinAthadevAShTakam"
+  },
+  {
+   "key": "8",
+   "count": 9,
+   "name": "govardhanAShTakam"
+  },
+  {
+   "key": "9",
+   "count": 9,
+   "name": "govindadevAShTakam"
+  },
+  {
+   "key": "10",
+   "count": 9,
+   "name": "nandIshvarAShTakam"
+  },
+  {
+   "key": "11",
+   "count": 9,
+   "name": "narottamAShTakam"
+  },
+  {
+   "key": "12",
+   "count": 9,
+   "name": "paramaguruprabhuvarAShTakam"
+  },
+  {
+   "key": "13",
+   "count": 9,
+   "name": "madanagopAlAShTakam"
+  },
+  {
+   "key": "14",
+   "count": 10,
+   "name": "lokanAthaprabhuvarAShTakam"
+  },
+  {
+   "key": "15",
+   "count": 9,
+   "name": "shachInandanavijayAShTakam"
+  },
+  {
+   "key": "16",
+   "count": 525,
+   "name": "stavAmRRitalaharIsangraha"
+  },
+  {
+   "key": "17",
+   "count": 9,
+   "name": "svapnavilAsAmRRitAShTakam"
+  },
+  {
+   "key": "18",
+   "count": 9,
+   "name": "svayaMbhagavattvAShTakam"
+  },
+  {
+   "key": "19",
+   "count": 14,
+   "name": "rUpachintAmaNiH"
+  },
+  {
+   "key": "20",
+   "count": 32,
+   "name": "rAdhikAdhyAnAmRRitastotram"
+  },
+  {
+   "key": "21",
+   "count": 8,
+   "name": "anurAgavalliH"
+  },
+  {
+   "key": "22",
+   "count": 1,
+   "name": "gItAvalI2"
+  },
+  {
+   "key": "23",
+   "count": 72,
+   "name": "nikunjakelivirudAvalI"
+  },
+  {
+   "key": "24",
+   "count": 105,
+   "name": "suratakathAmRRitam"
+  },
+  {
+   "key": "25",
+   "count": 104,
+   "name": "sankalpakalpadrumaH"
+  }
+ ]
+}

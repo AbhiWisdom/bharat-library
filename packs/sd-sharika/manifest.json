@@ -1,0 +1,38 @@
+{
+ "id": "sd-sharika",
+ "title": "Sharika stotras",
+ "title_dev": "",
+ "group": "Bhakti & Stotra",
+ "format": "public e-text",
+ "complete": true,
+ "source": {
+  "title": "",
+  "url": "",
+  "licence": "Public domain (traditional text)"
+ },
+ "public": true,
+ "verse_count": 91,
+ "has_english": 0,
+ "chapters": [
+  {
+   "key": "2",
+   "count": 19,
+   "name": "shArikAstotram3"
+  },
+  {
+   "key": "3",
+   "count": 44,
+   "name": "shArikAkavacham"
+  },
+  {
+   "key": "5",
+   "count": 18,
+   "name": "shArikAsahasranAmAvalI"
+  },
+  {
+   "key": "6",
+   "count": 10,
+   "name": "shArikAstotram"
+  }
+ ]
+}
